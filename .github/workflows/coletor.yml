@@ -1,0 +1,41 @@
+name: Coletor F·L LAB Football
+
+on:
+  schedule:
+    - cron: "7 * * * *" # de hora a hora (minuto 7, fora do pico do GitHub)
+  workflow_dispatch: {} # botão manual em Actions > Coletor > Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coletor
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Sem segredos: os endpoints ESPN usados são públicos.
+      # Se um dia entrar uma fonte com chave (ex.: football-data.org),
+      # guardar a chave em Settings > Secrets and variables > Actions e
+      # passá-la aqui como env, por exemplo:
+      # env:
+      #   FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+      - name: Recolher dados
+        run: python3 coletor/coletar.py
+      - name: Publicar dados.json se mudou
+        run: |
+          if git diff --quiet -- dados.json; then
+            echo "dados.json sem alterações; nada a publicar."
+            exit 0
+          fi
+          git config user.name "fllab-coletor"
+          git config user.email "actions@github.com"
+          git add dados.json
+          git commit -m "Coletor: atualiza dados.json"
+          git push
