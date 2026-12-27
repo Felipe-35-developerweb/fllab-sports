@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T19:55:44+00:00",
+ "atualizado_em": "2026-12-27T20:14:14+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -94,7 +94,7 @@
      "golos_fora": 0,
      "estado": "in",
      "inicio_iso": "2026-12-27T19:00Z",
-     "detalhe": "HT"
+     "detalhe": "57'"
     }
    ],
    "tabela": [
