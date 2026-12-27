@@ -350,14 +350,16 @@ return h;
 function hojeH(){
 function jogo(comp,estado,a,b,ga,gb,gols){
 return '<div class="hjogo" data-teams="'+a+'|'+b+'"><div class="sc"><button class="favbtn" type="button" data-fav="'+a+'" aria-label="Favoritar '+a+'">☆</button><span>'+a+'</span><b>'+(ga===null?'x':ga+' – '+gb)+'</b><span>'+b+'</span><button class="favbtn" type="button" data-fav="'+b+'" aria-label="Favoritar '+b+'">☆</button><span class="st">'+estado+'</span></div>'+(gols?'<p class="gols">'+gols+'</p>':'')+'</div>'}
-var h='<h2>Hoje</h2><p class="hint">Domingo, 27/12/2026 · atualizado às 18:45, horários de Lisboa. Por agora a atualização é manual; a automática chega com o script de coleta — sem placar ao vivo até lá.</p>';
+var h='<h2>Hoje</h2><p class="hint">Domingo, 27/12/2026 · atualizado às 18:45, horários de Lisboa. Atualização automática de hora a hora pelo coletor; se falhar, fica o registo manual abaixo.</p>';
 h+='<div class="favbar"><button type="button" id="favfilter" aria-pressed="false">Só as minhas equipas</button><span class="hint" style="margin:0">Toque na estrela para guardar favoritos neste aparelho. Sem alertas por agora.</span></div>';
+h+='<div id="hoje-auto" hidden></div><div id="hoje-manual">';
 h+='<h2 style="font-size:20px;margin-top:22px">Premier League</h2>';
 h+=jogo('Premier League','Fim','Man. United','Nott. Forest',2,0,'');
 h+=jogo('Premier League','Fim','Coventry','Chelsea',1,3,'João Pedro 7\', 56\', 62\' · Mason-Clark 76\'');
 h+=jogo('Premier League','19:00','Crystal Palace','Arsenal',null,null,'O jogo que fecha a rodada.');
 h+='<h2 style="font-size:20px;margin-top:22px">Liga Portugal</h2>';
 h+=jogo('Liga Portugal','Fim','Santa Clara','Estrela',4,0,'Pedro Ferreira 43\', Fernando 58\', Pedro Pacheco 68\', Luan Patrick (autogolo) 85\'');
+h+='</div>';
 h+='<h2 style="font-size:20px;margin-top:26px">Copa Intercontinental</h2>';
 h+='<div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão mundial · 16/12</span><div class="t">PSG, campeão mundial</div><p>Na final de 16/12, o PSG venceu o Mamelodi Sundowns por 2 a 0, com golos de Ferran Torres (44\') e Quentin Ndjantou (87\').</p><p>O caminho: Palmeiras 2–1 Toluca a 09/12 e Palmeiras 0–0 Mamelodi Sundowns a 12/12, com o Sundowns a passar nos penáltis.</p></div>';
 return h}
@@ -417,6 +419,29 @@ var ff=$("#favfilter");
 if(ff)ff.addEventListener("click",function(){var on=ff.getAttribute("aria-pressed")!=="true";ff.setAttribute("aria-pressed",on);
 $$(".hjogo").forEach(function(j){var ts=j.dataset.teams.split("|");j.classList.toggle("hide",on&&favs.indexOf(ts[0])<0&&favs.indexOf(ts[1])<0)})});
 paint()})();
+/* Coletor automático: lê dados.json (gerado de hora a hora no GitHub).
+   Se falhar ou não houver jogos de hoje, fica o conteúdo manual. */
+(function(){
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function diaLisboa(d){return new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Lisbon",year:"numeric",month:"2-digit",day:"2-digit"}).format(d)}
+function horaLisboa(d){return new Intl.DateTimeFormat("pt-PT",{timeZone:"Europe/Lisbon",hour:"2-digit",minute:"2-digit",hour12:false}).format(d)}
+fetch("dados.json?v="+Math.floor(Date.now()/3600000)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+var hoje=diaLisboa(new Date()),html="",total=0;
+(d.competicoes||[]).forEach(function(c){
+var jogos=(c.jogos||[]).filter(function(j){return j.inicio_iso&&diaLisboa(new Date(j.inicio_iso))===hoje});
+if(!jogos.length)return;total+=jogos.length;
+html+='<h2 style="font-size:20px;margin-top:22px">'+esc(c.nome)+'</h2>';
+jogos.forEach(function(j){
+var estado=j.estado==="post"?"Fim":j.estado==="in"?(j.detalhe==="HT"?"Intervalo":esc(j.detalhe||"Ao vivo")):horaLisboa(new Date(j.inicio_iso));
+var placar=j.estado==="pre"?"x":esc(j.golos_casa)+" – "+esc(j.golos_fora);
+html+='<div class="hjogo" data-teams="'+esc(j.casa)+"|"+esc(j.fora)+'"><div class="sc"><span>'+esc(j.casa)+'</span><b>'+placar+'</b><span>'+esc(j.fora)+'</span><span class="st">'+estado+'</span></div></div>'})});
+if(!total)return;
+var quando=d.atualizado_em?horaLisboa(new Date(d.atualizado_em)):"";
+var auto=$("#hoje-auto"),manual=$("#hoje-manual");
+auto.innerHTML='<p class="hint">Dados automáticos · atualizado às '+quando+' (Lisboa)</p>'+html;
+auto.hidden=false;if(manual)manual.hidden=true;
+}).catch(function(){/* fallback: conteúdo manual já está na página */});
+})();
 capa();
 </script>
 </body>
