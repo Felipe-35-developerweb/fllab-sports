@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T07:59:06+00:00",
+ "atualizado_em": "2026-12-28T18:55:24+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -1141,20 +1141,20 @@
     {
      "casa": "Maritimo",
      "fora": "Braga",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 0,
+     "estado": "in",
      "inicio_iso": "2026-12-28T18:00Z",
-     "detalhe": "Scheduled"
+     "detalhe": "HT"
     },
     {
      "casa": "Gil Vicente",
      "fora": "Arouca",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 0,
+     "estado": "in",
      "inicio_iso": "2026-12-28T18:45Z",
-     "detalhe": "Scheduled"
+     "detalhe": "9'"
     },
     {
      "casa": "FC Porto",
