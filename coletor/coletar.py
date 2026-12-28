@@ -14,6 +14,7 @@ Regras de segurança dos dados:
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -28,6 +29,10 @@ except Exception:  # pragma: no cover
 
 BASE_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
 BASE_STANDINGS = "https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings"
+BASE_STATS = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/statistics"
+# Ligas com artilharia/assistências (endpoint statistics testado 28/12/2026)
+COM_STATS = {"eng.1","esp.1","ita.1","ger.1","fra.1","ned.1","por.1","bra.1",
+             "uefa.champions","uefa.europa","uefa.europa.conf"}
 
 # slug ESPN -> nome para mostrar no site (pt-BR, como o resto da página)
 COMPETICOES = [
@@ -148,10 +153,36 @@ def normalizar_tabela(standings):
             "v": stats.get("wins"),
             "e": stats.get("ties"),
             "d": stats.get("losses"),
+            "gf": stats.get("pointsFor"),
+            "ga": stats.get("pointsAgainst"),
+            "sg": stats.get("pointDifferential"),
             "pts": stats.get("points"),
         })
     tabela.sort(key=lambda r: (r["pos"] is None, r["pos"]))
     return tabela or None
+
+
+def normalizar_lideres(stats_json, chave, top=10):
+    for bloco in stats_json.get("stats") or []:
+        if bloco.get("name") != chave:
+            continue
+        lista = []
+        for item in (bloco.get("leaders") or [])[:top]:
+            atleta = item.get("athlete") or {}
+            equipa = (atleta.get("team") or {}).get("displayName")
+            nome = atleta.get("displayName")
+            valor = inteiro(item.get("value"))
+            if not nome or valor is None:
+                continue
+            # displayValue: "Matches: 17, Goals: 16"
+            jogos = None
+            m = re.search(r"Matches:\s*(\d+)", item.get("displayValue") or "")
+            if m:
+                jogos = int(m.group(1))
+            lista.append({"jogador": nome, "equipa": equipa,
+                          "valor": valor, "jogos": jogos})
+        return lista or None
+    return None
 
 
 def recolher_competicao(slug, nome, dias):
@@ -170,7 +201,16 @@ def recolher_competicao(slug, nome, dias):
         tabela = normalizar_tabela(buscar_json(BASE_STANDINGS.format(slug=slug)))
     except Exception:
         tabela = None  # tabela é bónus; jogos já vieram
-    return {"slug": slug, "nome": nome, "jogos": jogos, "tabela": tabela}
+    artilharia = assistencias = None
+    if slug in COM_STATS:
+        try:
+            stats = buscar_json(BASE_STATS.format(slug=slug))
+            artilharia = normalizar_lideres(stats, "goalsLeaders")
+            assistencias = normalizar_lideres(stats, "assistsLeaders")
+        except Exception:
+            pass  # líderes são bónus; falha parcial não deita o resto
+    return {"slug": slug, "nome": nome, "jogos": jogos, "tabela": tabela,
+            "artilharia": artilharia, "assistencias": assistencias}
 
 
 def main():
