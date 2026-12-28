@@ -167,6 +167,62 @@ button.ccard{cursor:pointer}
 .favbar button{background:none;border:1px solid var(--line);color:var(--tx);border-radius:20px;padding:6px 14px;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
 .favbar button[aria-pressed="true"]{border-color:var(--ac);color:var(--ac)}
 .hjogo.hide{display:none}
+
+/* ===== Resultados estilo app (Sofascore/365scores, identidade F·L) ===== */
+.comp{margin:22px 0 0}.comp-h{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+.chip{display:inline-block;font:700 10px Montserrat,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--bg);background:var(--ac);border-radius:20px;padding:4px 10px}
+.comp-h small{color:var(--mut);font-size:12px}
+.match{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 8px;display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center}
+.match .when{text-align:center;color:var(--mut);font:700 12px Montserrat,system-ui,sans-serif;line-height:1.25}
+.match .when .live{color:var(--l)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--l);margin-right:4px;animation:pulse 1.2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+.match .teams{min-width:0}
+.match .trow{display:flex;align-items:center;gap:8px;padding:2px 0;font-size:15px}
+.match .trow .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.match .trow.win .nm{font-weight:700}
+.match .trow.lose{color:var(--mut)}
+.match .score{font:800 19px Montserrat,system-ui,sans-serif;text-align:right;line-height:1.35}
+.match .score .lose{color:var(--mut);font-weight:600}
+.match .gols{grid-column:2/4;color:var(--mut);font-size:13px;margin:2px 0 0}
+.match.live{border-color:var(--l)}
+/* ===== Classificação estilo app ===== */
+.stand{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+.stand th{font:700 10px Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);text-align:right;padding:10px 6px;border-bottom:1px solid var(--line)}
+.stand th:nth-child(2){text-align:left}
+.stand td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line)}
+.stand td.tm{text-align:left;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+.stand td.pts{font:800 16px Montserrat,system-ui,sans-serif}
+.stand tr:last-child td{border-bottom:0}
+.stand td.pos{width:34px}
+.stand .zb{display:inline-block;min-width:22px;text-align:center;border-radius:6px;padding:2px 0;font-weight:700}
+.z-ucl{background:var(--ac);color:var(--bg)}.z-uel{background:var(--d);color:#10214f}.z-uecl{background:var(--w);color:#fff}
+.z-play{background:var(--track);color:var(--tx)}.z-rel{background:var(--l);color:#fff}
+@media (max-width:430px){.stand .hideS{display:none}.stand td.tm{max-width:104px}}
+/* ===== Artilharia / assistências / prémios ===== */
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.statgrid{grid-template-columns:1fr}}
+.statcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.statcard h3{font:800 17px Montserrat,system-ui,sans-serif;margin:4px 0 10px}
+.srow{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.srow:last-child{border-bottom:0}
+.srow .rk{font:800 15px Montserrat,system-ui,sans-serif;width:24px;text-align:center;color:var(--mut)}
+.srow.top1 .rk{color:var(--ac);font-size:19px}.srow.top2 .rk,.srow.top3 .rk{color:var(--d)}
+.srow .who{flex:1;min-width:0}.srow .who b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.srow .who small{color:var(--mut)}
+.srow .val{font:800 19px Montserrat,system-ui,sans-serif;color:var(--ac)}
+.award{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ac);border-radius:10px;padding:14px 16px;margin:0 0 10px}
+.award h3{font:800 18px Montserrat,system-ui,sans-serif;margin:4px 0 4px}
+.award p{margin:0;color:var(--mut);font-size:14px}
+.award .src{font-size:12px;margin-top:8px}
+/* ===== Globe Soccer na capa ===== */
+.globe{display:block;width:100%;text-align:left;cursor:pointer;color:#fff;border:0;border-radius:14px;padding:22px;margin-top:14px;position:relative;overflow:hidden;background:linear-gradient(135deg,#0d1a45,#3a2c05 70%,#8a6d1a);font:inherit}
+.globe::after{content:"";position:absolute;right:-40px;bottom:-70px;width:180px;height:180px;border:24px solid rgba(232,192,74,.3);border-radius:50%}
+.globe .kick{color:#e8c04a}
+.globe h2{font-size:27px;line-height:1.12;margin:8px 0;position:relative;z-index:1}
+.globe p{margin:0;color:#e6ddc4;font-size:15px;max-width:50ch;position:relative;z-index:1}
+.globe .cta{display:inline-block;margin-top:14px;font:700 13px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:3px solid #e8c04a;padding-bottom:2px;position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -182,12 +238,19 @@ button.ccard{cursor:pointer}
 <span class="cta">Ver as Supercopas →</span>
 </button>
 
-<div class="sec"><h2>Hoje</h2><small>atualizado 27/12 às 18:45</small></div>
+<button class="globe" type="button" data-go="Blog">
+<span class="kick">Globe Soccer Awards 2026 · Dubai, 28/12</span>
+<h2>Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu</h2>
+<p>Na 17ª edição da gala, Mbappé venceu Melhor Jogador do Ano, Melhor Avançado e artilheiro da La Liga. Yamal foi o MVP da temporada, Vitinha o melhor médio, João Félix o melhor do Médio Oriente e Cristiano Ronaldo recebeu o The Greatest Award.</p>
+<span class="cta">Ler a matéria no Blog →</span>
+</button>
+
+<div class="sec"><h2>Hoje</h2><small>atualizado 28/12</small></div>
 <div class="grid2">
-<button class="dcard" type="button" data-go="Hoje"><span class="kick">Resultados de hoje · 27/12</span><h3>United vence, João Pedro faz hat-trick, Santa Clara goleia</h3><p>Man. United 2–0 Nott. Forest, Coventry 1–3 Chelsea e Santa Clara 4–0 Estrela. Crystal Palace x Arsenal fecha o dia às 19:00.</p><span class="more">Ver todos os jogos de hoje →</span></button>
+<button class="dcard" type="button" data-go="Hoje"><span class="kick">Resultados · 27–28/12</span><h3>United vence, João Pedro faz hat-trick, Santa Clara goleia</h3><p>Man. United 2–0 Nott. Forest, Coventry 1–3 Chelsea e Santa Clara 4–0 Estrela. Crystal Palace x Arsenal fecha o dia às 19:00.</p><span class="more">Ver todos os jogos de hoje →</span></button>
 <button class="dcard" type="button" data-go="Hoje"><span class="kick">Copa Intercontinental · 16/12</span><h3>PSG campeão mundial</h3><p>Final vencida por 2–0 ao Mamelodi Sundowns, com golos de Ferran Torres e Quentin Ndjantou.</p><span class="more">Final e caminho →</span></button>
 </div>
-<div class="sec"><h2>Destaques</h2><small>atualizado a 27/12</small></div>
+<div class="sec"><h2>Destaques</h2><small>atualizado a 28/12</small></div>
 <div class="grid2">
 <button class="dcard" type="button" data-go="Premier League"><span class="kick">Premier League · Boxing Day</span><h3>Arsenal segura a liderança, City não descola</h3><p>Os Gunners lideram com 37 pontos; o Man. City venceu em Newcastle (2–1) e segue a três, com o Brighton logo atrás.</p><span class="more">Tabela completa →</span></button>
 <button class="dcard" type="button" data-go="NBA"><span class="kick">NBA · Natal</span><h3>Wembanyama faz 41 e cala o Garden</h3><p>Os Spurs venceram os Knicks por 93–91 no dia de Natal. Em Boston, os Celtics atropelaram o Heat por 131–85.</p><span class="more">Resultados e tabela →</span></button>
@@ -214,22 +277,22 @@ button.ccard{cursor:pointer}
 <nav class="grp" id="grp" aria-label="Secções"></nav>
 <nav class="tabs" role="tablist" id="tabs"><span class="ul" id="ul"></span></nav>
 <div id="panels"></div>
-<p class="note">Protótipo com dados fixos, atualizados até 27/12/2026 (Premier League até os jogos de 27/12 já terminados; só Crystal Palace x Arsenal, hoje às 19:00 de Lisboa, ainda por jogar). As abas sem dados esperam o script de coleta, que vai atualizar tudo sozinho.</p>
+<p class="note">Resultados, classificação, artilharia e assistências atualizam de hora a hora pelo coletor automático (ESPN); capa, Blog, Mercado, Podcast, NBA e F1 são editoriais. Horários de Lisboa.</p>
 </main>
 <script>
 var R=[["Shakhtar","Sporting",0,1],["Galatasaray","Stuttgart",2,0],["Atlético","Bayern",0,2],["Barcelona","Aston Villa",3,0],["Feyenoord","Inter",0,3],["Bodø/Glimt","Lille",0,0],["LASK","Slovan",4,0],["Man. United","Roma",3,2],["Villarreal","PSG",0,6]];
 var R2=[["AEK","Real Madrid",2,3],["Fenerbahçe","Liverpool",3,2],["Dortmund","Betis",2,1],["Porto","Napoli",4,1],["PSV","Brugge",1,2],["Leipzig","Man. City",2,3],["Lens","Como",1,9],["Slavia","Arsenal",1,2],["Viking","Sabah",4,1]];
-var PL=[["Arsenal",11,4,1,37],["Man. City",10,4,3,34],["Brighton",10,3,4,33],["Liverpool",8,6,3,30],["Aston Villa",7,7,3,28],["Leeds",7,6,4,27],["Brentford",6,8,3,26],["Chelsea",8,2,7,26],["Hull City",6,7,4,25],["Newcastle",7,4,6,25],["Tottenham",6,5,6,23],["Bournemouth",6,5,6,23],["Nott. Forest",4,6,7,18],["Everton",4,6,7,18],["Sunderland",4,5,8,17],["Coventry",5,1,11,16],["Man. United",3,5,9,14],["Fulham",2,7,8,13],["Ipswich",3,4,10,13],["Crystal Palace",3,3,10,12]];
+var PL=[["Arsenal",11,5,1,38],["Man. City",10,4,3,34],["Brighton",10,3,4,33],["Liverpool",8,6,3,30],["Aston Villa",7,7,3,28],["Leeds",7,6,4,27],["Brentford",6,8,3,26],["Chelsea",8,2,7,26],["Hull City",6,7,4,25],["Newcastle",7,4,6,25],["Tottenham",6,5,6,23],["Bournemouth",6,5,6,23],["Nott. Forest",4,6,7,18],["Everton",4,6,7,18],["Sunderland",4,5,8,17],["Coventry",5,1,11,16],["Man. United",3,5,9,14],["Fulham",2,7,8,13],["Ipswich",3,4,10,13],["Crystal Palace",3,4,10,13]];
 var LL=[["Barcelona",17,0,1,51],["Real Madrid",14,1,3,43],["Atlético",12,2,4,38],["Betis",9,4,4,31],["Sevilla",8,5,4,29],["Athletic",7,6,4,27],["Villarreal",8,3,6,27],["Real Sociedad",8,1,9,25],["Alavés",6,6,5,24],["Espanyol",5,6,6,21],["Rayo",6,3,8,21],["Racing",6,3,8,21],["Deportivo",4,7,6,19],["Osasuna",5,4,8,19],["Valencia",4,5,8,17],["Getafe",4,4,9,16],["Celta",2,8,7,14],["Levante",2,7,8,13],["Elche",2,6,9,12],["Málaga",0,5,12,5]];
 var SA=[["Lazio",13,3,0,42],["Inter",11,4,1,37],["Milan",10,5,1,35],["Roma",10,3,3,33],["Como",10,3,3,33],["Juventus",8,3,5,27],["Frosinone",8,3,5,27],["Bologna",7,4,5,25],["Atalanta",6,5,5,23],["Napoli",5,6,5,21],["Torino",5,4,7,19],["Monza",6,1,9,19],["Cagliari",5,2,9,17],["Genoa",5,2,9,17],["Sassuolo",4,3,9,15],["Lecce",4,1,11,13],["Fiorentina",3,3,10,12],["Udinese",3,3,10,12],["Venezia",3,2,11,11],["Parma",3,2,11,11]];
 var BL=[["Leverkusen",10,1,3,31],["Freiburg",9,3,2,30],["Dortmund",9,3,2,30],["Bayern",8,5,1,29],["Leipzig",8,1,5,25],["Augsburg",6,3,5,21],["Elversberg",6,2,6,20],["Frankfurt",5,5,4,20],["Hoffenheim",6,1,7,19],["Werder",5,4,5,19],["Köln",4,5,5,17],["Mainz",5,2,7,17],["Stuttgart",5,2,7,17],["HSV",5,2,7,17],["Paderborn",3,4,7,13],["Schalke",3,4,7,13],["Union Berlin",1,4,9,7],["Gladbach",1,3,10,6]];
 var L1=[["PSG",11,2,1,35],["Marseille",9,0,5,27],["Paris FC",7,3,4,24],["Lyon",7,2,5,23],["Monaco",6,5,3,23],["Rennes",7,2,5,23],["Lille",6,4,4,22],["Lorient",6,4,4,22],["Brest",6,3,5,21],["Lens",6,2,6,20],["Nice",6,2,6,20],["Toulouse",4,6,4,18],["Le Mans",3,6,5,15],["Troyes",4,2,8,14],["Strasbourg",4,1,9,13],["Auxerre",3,4,7,13],["Angers",3,2,9,11],["Le Havre",2,2,10,8]];
-var C=[{n:"Champions",cl:1},{n:"Europa League"},{n:"Conference"},{n:"Libertadores"},{n:"Sul-Americana"},{n:"Brasileirão"},{n:"Premier League",t:PL,z:3},{n:"La Liga",t:LL,z:3},{n:"Serie A",t:SA,z:3},{n:"Bundesliga",t:BL,z:2},{n:"Ligue 1",t:L1,z:2},{n:"Mercado",h:mercadoH},{n:"Blog",h:blogH}];
+var C=[{n:"Champions",cl:1,slug:"uefa.champions"},{n:"Europa League",slug:"uefa.europa"},{n:"Conference",slug:"uefa.europa.conf"},{n:"Libertadores"},{n:"Sul-Americana"},{n:"Brasileirão",slug:"bra.1"},{n:"Premier League",t:PL,z:3,slug:"eng.1"},{n:"La Liga",t:LL,z:3,slug:"esp.1"},{n:"Serie A",t:SA,z:3,slug:"ita.1"},{n:"Bundesliga",t:BL,z:2,slug:"ger.1"},{n:"Ligue 1",t:L1,z:2,slug:"fra.1"},{n:"Eredivisie",slug:"ned.1"},{n:"Liga Portugal",slug:"por.1"},{n:"Mercado",h:mercadoH},{n:"Blog",h:blogH}];
 var cupE="Chaveamento, jogos e resultados desta copa chegam aqui quando o script de coleta estiver ligado a ela.";
 C.splice(11,0,{n:"Copa da Inglaterra",e:cupE},{n:"Carabao Cup",e:cupE},{n:"Copa do Brasil",e:cupE},{n:"Coppa Italia",e:cupE},{n:"Copa da Alemanha",e:cupE},{n:"Copa del Rey",e:cupE},{n:"Copa da França",e:cupE},{n:"Taça de Portugal",e:cupE},{n:"Supercopas",e:"Community Shield, Supercopa da Espanha, Supercoppa Italiana, Supercopa da Alemanha, Troféu dos Campeões e Supercopa do Brasil entram aqui."});
-C.forEach(function(x,i){x.g=i<5?0:i<11?1:i<20?2:i==20?5:6});
+C.forEach(function(x,i){x.g=i<5?0:i<13?1:i<22?2:i==22?5:6});
 var BR=[["Flamengo",24,10,4,82],["Palmeiras",21,12,5,75],["Cruzeiro",22,6,10,72],["Fluminense",18,9,11,63],["Bahia",16,12,10,60],["Athletico-PR",16,10,12,58],["Santos",15,11,12,56],["Bragantino",15,8,15,53],["Vasco",15,8,15,53],["Atlético-MG",14,10,14,52],["São Paulo",13,10,15,49],["Coritiba",12,11,15,47],["Corinthians",12,11,15,47],["Vitória",12,8,18,44],["Mirassol",11,11,16,44],["Grêmio",11,11,16,44],["Botafogo",11,10,17,43],["Internacional",10,11,17,41],["Remo",7,11,20,32],["Chapecoense",5,10,23,25]];
-C[1].h=elH;C[12].h=carabaoH;C[13].h=cdbH;C[18].h=tacaH;C[19].h=superH;C[3].h=libH;C[4].h=sulH;C[5].h=brH;
+C[1].h=elH;C[14].h=carabaoH;C[15].h=cdbH;C[20].h=tacaH;C[21].h=superH;C[3].h=libH;C[4].h=sulH;C[5].h=brH;
 var NE=[["Celtics",23,8],["76ers",20,11],["Heat",20,11],["Hawks",18,12],["Pistons",18,13],["Magic",16,14],["Knicks",15,16],["Cavaliers",14,17],["Pacers",14,17],["Bulls",13,18],["Hornets",12,18],["Raptors",12,19],["Nets",12,19],["Wizards",12,20],["Bucks",5,27]];
 var NW=[["Spurs",27,6],["Lakers",23,8],["Rockets",22,8],["Grizzlies",22,11],["Timberwolves",21,11],["Mavericks",19,11],["Nuggets",17,12],["Trail Blazers",17,14],["Thunder",17,14],["Warriors",15,16],["Suns",15,16],["Jazz",8,24],["Pelicans",8,25],["Clippers",6,24],["Kings",4,25]];
 function nbaT(t){return t.map(function(r,k){var g=r[1]+r[2],d=k*40,c=k<6?" z1":"";return '<button class="row'+c+'" type="button"><div class="rg"><span class="p">'+(k+1)+'</span><span class="n">'+r[0]+'</span><div class="sb">'+seg("--w",r[1]/g*100,d)+seg("--l",r[2]/g*100,d+40)+'</div><span class="num cu" data-v="'+r[1]+'">'+r[1]+'</span></div><div class="det">'+r[1]+'V '+r[2]+'D · aproveitamento de '+Math.round(r[1]/g*100)+'%</div></button>'}).join("")}
@@ -237,7 +300,7 @@ var NG=[["27/12, 20:30","Rockets","Thunder","Jogo de domingo"],["28/12, 00:00","
 function nba(){var h3='<h2 style="font-size:20px;margin-top:20px">';return '<h2>Leste</h2><p class="hint">O número à direita são as vitórias. Toque em um time para ver o aproveitamento.</p>'+nbaT(NE)+'<h2>Oeste</h2>'+nbaT(NW)+'<p class="lg"><span><b style="background:var(--w)"></b>vitórias</span><span><b style="background:var(--l)"></b>derrotas</span><span><b style="background:var(--ac)"></b>playoffs diretos (top 6)</span></p><h2>NBA Cup</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Celtics, campeão da NBA Cup</div><p>O Boston bateu o San Antonio por 94 a 84 na final, sexta (11/12), no Hinkle Fieldhouse, em Indianápolis. O Jayson Tatum foi eleito o MVP do torneio, e o Paul George fez 22 pontos na decisão. O Wembanyama fez 30 pontos e 14 rebotes, e o Spurs perdeu a segunda final seguida da Cup. A final não conta na campanha da temporada regular.</p></div>'+res([["Celtics","Spurs",94,84]])+'<h2>Jogos da semana</h2><p class="hint">De domingo (20/12) a sábado (26/12), no horário de Lisboa. Os jogos da noite de domingo (27/12) estão em Próximos jogos.</p>'+h3+'Sábado, 26/12</h2>'+res([["Wizards","Trail Blazers",123,113],["Hawks","Hornets",107,111],["Jazz","Pacers",114,118],["Nets","Pelicans",113,110],["Magic","Raptors",94,84],["Bulls","Pistons",106,115],["Mavericks","Suns",117,109],["Clippers","Grizzlies",100,122]])+h3+'Natal, sexta 25/12</h2>'+res([["Knicks","Spurs",91,93],["Celtics","Heat",131,85],["Lakers","76ers",104,126],["Timberwolves","Thunder",107,114],["Warriors","Nuggets",108,116]])+h3+'Quinta, 24/12 (madrugada)</h2>'+res([["Hawks","Pistons",129,102],["Magic","Hornets",114,129],["Wizards","Cavaliers",112,125],["Celtics","Trail Blazers",107,104],["Nets","Spurs",90,94],["Heat","Bulls",110,143],["Knicks","Jazz",114,127],["76ers","Rockets",97,124],["Pelicans","Thunder",98,108],["Timberwolves","Bucks",104,96],["Pacers","Suns",111,82],["Raptors","Grizzlies",104,141],["Warriors","Clippers",109,114],["Lakers","Nuggets",110,132],["Kings","Mavericks",111,117]])+h3+'Quarta, 23/12</h2>'+res([["Wizards","Raptors",109,102],["Thunder","Pistons",117,127],["Warriors","Mavericks",118,128]])+h3+'Terça, 22/12</h2>'+res([["Hornets","76ers",107,96],["Magic","Kings",136,103],["Cavaliers","Knicks",107,100],["Heat","Bulls",128,122],["Nets","Trail Blazers",112,95],["Timberwolves","Suns",113,119],["Pelicans","Grizzlies",90,102],["Spurs","Bucks",118,103],["Lakers","Pacers",109,108],["Clippers","Nuggets",88,126]])+h3+'Segunda, 21/12</h2>'+res([["Hawks","Thunder",110,120],["Pelicans","Spurs",96,109],["Bucks","Warriors",101,116],["Celtics","Pistons",118,115],["Clippers","Pacers",124,132]])+h3+'Domingo, 20/12</h2>'+res([["Wizards","Nets",102,105],["Rockets","Raptors",106,108],["Grizzlies","Suns",96,105],["Cavaliers","Jazz",119,115],["Heat","Kings",119,107]])+h3+'Próximos jogos</h2>'+NG.map(function(g){return '<div class="m"><div class="mt"><span>'+g[1]+' x '+g[2]+'</span><small>'+g[0]+'</small></div><p class="hint" style="margin:6px 0 0">'+g[3]+'</p></div>'}).join("")}
 function f1(){var pd=[["1º Verstappen (Red Bull)","vitória"],["2º Piastri (McLaren)","+1.672"],["3º Antonelli (Mercedes)","+2.315"],["4º Russell (Mercedes)",""],["5º Norris (McLaren)",""]],st=[["Antonelli",442],["Verstappen",341],["Russell",294],["Norris",284],["Hamilton",283]];return '<h2>Temporada 2026 encerrada</h2><p class="hint">Kimi Antonelli é campeão de pilotos, com 101 pontos de vantagem sobre o Verstappen, e a Mercedes é campeã de construtores.</p><div class="m"><div class="mt"><span>Corridas disputadas</span><small>23 de 23</small></div><div class="pb">'+pseg("--ac",100,0)+'</div></div><h2>Abu Dhabi, corrida final (6/12)</h2><div class="m">'+pd.map(function(r){return '<div class="mt"><span>'+r[0]+'</span><small>'+r[1]+'</small></div>'}).join("")+'<p class="hint" style="margin:8px 0 0">O Verstappen passou o Piastri na penúltima volta e venceu a corrida, a última com o engenheiro Gianpiero Lambiase, que vai para a McLaren em 2027. O Antonelli, campeão, foi o terceiro. Uma punição ao Norris depois da corrida tirou da McLaren o terceiro lugar entre os construtores, que ficou com a Red Bull.</p></div><h2>Classificação final de pilotos</h2>'+st.map(function(v,i){return '<div class="m"><div class="mt"><span>'+v[0]+'</span><small>'+v[1]+' pts</small></div><div class="pb">'+pseg("--ac",v[1]/442*100,i*80)+'</div></div>'}).join("")+'<h2>Construtores</h2><div class="m"><div class="mt"><span>Mercedes</span><small>campeã</small></div></div><div class="m"><div class="mt"><span>Ferrari</span><small>2ª</small></div></div><div class="m"><div class="mt"><span>Red Bull</span><small>3ª, com 485 pontos</small></div></div>'}
 var UA=[["Grupo A1",[["França",4,1,1,10,6,13],["Bélgica",4,0,2,12,7,12],["Itália",3,1,2,12,10,10],["Türkiye",0,0,6,4,15,0]]],["Grupo A2",[["Alemanha",3,2,1,11,3,11],["Holanda",3,2,1,14,10,11],["Grécia",3,2,1,6,10,11],["Sérvia",0,0,6,4,12,0]]],["Grupo A3",[["Inglaterra",5,0,1,19,6,15],["Espanha",5,0,1,16,8,15],["Croácia",2,0,4,7,17,6],["Tchéquia",0,0,6,3,14,0]]],["Grupo A4",[["Portugal",5,0,1,13,10,15],["Noruega",3,0,3,12,11,9],["Dinamarca",3,0,3,13,11,9],["Gales",1,0,5,5,11,3]]]];
-function blogH(){return '<h2>Blog</h2><p class="hint">Notícias e análises com as nossas palavras e com as fontes citadas. Mais adiante, também a Copa do Mundo de 2030.</p><article class="m post"><small style="color:var(--mut)">25/12/2026 · NBA</small><div class="t">Natal da NBA: Wembanyama decide no Garden e Celtics vencem por 46</div><p>O dia de Natal teve cinco jogos e só um foi apertado: os Spurs venceram os Knicks por 93 a 91 em Nova York, com 41 pontos e 13 rebotes de Victor Wembanyama, 18 deles no último quarto. Em Boston, os Celtics atropelaram o Heat por 131 a 85, a 11ª vitória seguida, com 30 pontos de Jayson Tatum.</p><p>Em Los Angeles, LeBron James voltou à casa dos Lakers agora pelos 76ers e saiu com vitória por 126 a 104, com 24 pontos e 12 rebotes no seu 21º jogo de Natal. Thunder (114 a 107 nos Timberwolves) e Nuggets (116 a 108 nos Warriors) fecharam a rodada. Os Celtics lideram o Leste com 23-8 e os Spurs o Oeste com 27-6.</p><p class="hint">Fontes: USA Today, ESPN/Associated Press e Reuters.</p></article><article class="m post"><small style="color:var(--mut)">22/12/2026 · Serie A / Supercoppa</small><div class="t">Lazio de Gattuso: líder invicta, 6 no Frosinone e taça em San Siro</div><p>A Lazio passou o Natal no topo da Serie A sem perder: 13 vitórias e 3 empates em 16 jogos, 42 pontos, cinco à frente da Inter. Na sexta (18/12), fez 6 a 2 fora de casa no Frosinone, com dois gols de Nicolò Rovella, os primeiros dele pelo clube. O Frosinone, mesmo goleado, fecha o ano em 7º, com 27 pontos, empatado com a Juventus.</p><p>Quatro dias depois, em San Siro, a Lazio bateu a Inter por 2 a 1 e levantou a Supercoppa Italiana, com dois gols de Gustav Isaksen. É o primeiro troféu do clube desde 2019. A Serie A volta em 2 de janeiro, com Fiorentina x Lazio, e no dia 6 há Lazio x Inter pelo campeonato, no Olímpico.</p><p class="hint">Fontes: CBS Sports, Lega Serie A e LiveScore.</p></article><article class="m post"><small style="color:var(--mut)">08/12/2026 · Champions League</small><div class="t">Slavia atropela o Bayern: 19 anos sem vencer e 40 jogos sem derrota em casa</div><p>O Slavia Praga venceu o Bayern por 5 a 3 em Munique, na terça, sob neve, e conseguiu sua primeira vitória na Champions em 19 anos. O Ito abriu o placar para o Bayern aos cinco minutos, mas Jurásek e Kubiak (dois gols cada) viraram, e o Suleiman fez o quinto aos 78. É a primeira vez que um time faz cinco gols no Bayern na competição, e acabou uma invencibilidade de 13 anos e 40 jogos em casa. O Bayern está em 16º, com 8 pontos, sem o Kane, lesionado.</p><p>Na mesma noite, o Barcelona venceu o Manchester City por 2 a 1, com o Raphinha decidindo, e o PSG empatou em 1 a 1 no Villa, com gol de cabeça do Pacho aos 88 minutos, e segue invicto há 16 jogos na competição. Barça, Real e PSG já têm o mata-mata garantido.</p><p class="hint">Fontes: Reuters, Associated Press e Washington Post.</p></article><article class="m post"><small style="color:var(--mut)">06/12/2026 · La Liga</small><div class="t">Betis 6 x 5 Atlético: a maior loucura da La Liga em 76 anos</div><p>O Betis venceu o Atlético de Madrid por 6 a 5, no domingo, no Metropolitano, com um gol de Abde aos 98 minutos. Foram onze gols: o Atlético abriu 2 a 0, com Pubill e Giuliano Simeone, o Betis virou com Isco, Abde, Hernández e Deossa, e o Atlético voltou à frente com Baena, Jonathan David e Grimaldo, de pênalti. Aos 85, o Parrott empatou, e o Abde decidiu no fim.</p><p>O Atlético virou apenas o terceiro time da história da La Liga a marcar cinco gols e perder. Para um jogo com tantos gols, só se acha paralelo num Zaragoza x Espanyol de 1951. O resultado deixa o time do Simeone a 11 pontos do líder Barcelona.</p><p class="hint">Fontes: ESPN, BeIN Sports e El Tiempo.</p></article><article class="m post"><small style="color:var(--mut)">06/12/2026 · Copa do Brasil</small><div class="t">Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha</div><p>O Palmeiras bateu o Grêmio por 2 a 1 em Brasília e conquistou a Copa do Brasil pela quinta vez, na primeira final em jogo único da história do torneio. Flaco López, de pênalti, e Jhon Arias marcaram no primeiro tempo, o Wallace descontou, e o Vitor Roque foi expulso. Com o título, o time de Abel Ferreira iguala Grêmio e Flamengo, atrás só do Cruzeiro, e junta a taça à Libertadores conquistada oito dias antes.</p><p class="hint">Fontes: Lance!, Metrópoles e SBT News.</p></article><article class="m post"><small style="color:var(--mut)">28/11/2026 · Libertadores</small><div class="t">Palmeiras é tetracampeão da Libertadores e iguala o Flamengo</div><p>O Palmeiras venceu o Estudiantes por 1 a 0 no Centenário, em Montevidéu, e levantou a Libertadores pela quarta vez, depois de 1999, 2020 e 2021. O gol saiu aos seis minutos do segundo tempo, com Ramón Sosa, e o goleiro Carlos Miguel fez a defesa decisiva para segurar o resultado, numa final de poucas chances e nove cartões amarelos.</p><p>Com o título, o time de Abel Ferreira iguala o Flamengo como o brasileiro com mais Libertadores, e o Brasil chega a 26 conquistas, a maior marca entre os países. A taça também elevou para sete as vagas do Brasileirão na Libertadores de 2027.</p><p class="hint">Fontes: CBF, SBT News e CNN Brasil.</p></article><article class="m post"><small style="color:var(--mut)">Novembro de 2026 · Seleções</small><div class="t">CR7 deixa a seleção: o legado do maior da história de Portugal</div><p>Aos 41 anos, Cristiano Ronaldo anunciou por vídeo, em 5 de novembro, o adeus à seleção portuguesa. Disse que era hora de devolver a camisa 7 depois de 23 anos defendendo o país.</p><p>Os números falam alto: 234 jogos e 146 gols, o maior artilheiro da história do futebol de seleções, com a Euro 2016 e duas Ligas das Nações no currículo (2019 e a edição 2024/25).</p><p>A despedida teve um capítulo turbulento. Ele deixou a concentração em 30 de setembro, antes do jogo com a Dinamarca, e foi suspenso por 30 dias. Mesmo assim, a federação respondeu com gratidão eterna, e a camisa 7 agora espera um novo dono.</p><p>Portugal segue em frente sob o comando de Jorge Jesus: líder do grupo A4 com 15 pontos, campeão em título da Liga das Nações e de olho nas quartas de março.</p><p class="hint">Fontes: Agência Brasil, CNN Portugal e Jornal de Notícias.</p></article><article class="m post"><small style="color:var(--mut)">17/11/2026 · Liga das Nações</small><div class="t">Haaland tira a Noruega do sufoco e leva a seleção às quartas</div><p>A Dinamarca abriu 2 a 0 em 14 minutos, com Højlund e Højbjerg, mas a Noruega virou em Copenhague: Haaland descontou aos 37, o capitão Ødegaard empatou aos 83, e o próprio Haaland converteu um pênalti aos 96, por mão do Joachim Andersen.</p><p>Com 9 pontos, a Noruega ficou em segundo no grupo A4, atrás de Portugal. A Dinamarca também terminou com 9, mas perdeu no confronto direto: a Noruega venceu os dois jogos entre as seleções, ambos por 3 a 2.</p><p class="hint">Fontes: UEFA e Telecom Asia.</p></article><article class="m post"><small style="color:var(--mut)">15/11/2026 · Clubes</small><div class="t">Ronaldinho volta aos 46 anos e o Ravenna vence o derby por 2 a 0</div><p>Onze anos depois do último jogo oficial, Ronaldinho Gaúcho voltou a campo neste domingo. O Ravenna, da terceira divisão italiana, venceu o Forlì por 2 a 0 no Estádio Bruno Benelli, num derby que virou festa.</p><p>O técnico Mandorlini tinha dito que o craque entraria no segundo tempo, mas ele foi titular. Jogou 45 minutos, tocou 26 vezes na bola, quase serviu o companheiro Donati para um cabeceio (o goleiro do Forlì defendeu) e participou da jogada do primeiro gol.</p><p>Ao sair para o intervalo, passou diante da torcida visitante, sorriu e recebeu aplausos até dos rivais. Os 627 ingressos do setor do Forlì se esgotaram, e o Ravenna montou uma arquibancada provisória para receber o público.</p><p>Sobre a despedida, a imprensa italiana tratou como provável, mas ele deixou a porta aberta: se o presidente chamar, volta. O último jogo oficial antes deste foi em 26 de setembro de 2015, pelo Fluminense, contra o Goiás. Os relatos que li não citam gol dele, então o de número 300 fica para outra vez.</p><p class="hint">Fontes: Il Resto del Carlino, Calciomercato, Lance! e Exame.</p></article>'}
+function blogH(){return '<h2>Blog</h2><p class="hint">Notícias e análises com as nossas palavras e com as fontes citadas. Mais adiante, também a Copa do Mundo de 2030.</p><article class="m post" style="border-color:#c9a227"><small style="color:var(--mut)">28/12/2026 · Globe Soccer Awards</small><div class="t">Mbappé vence em Dubai: melhor do mundo, com troféu entregue por CR7</div><p>A 17ª edição do Globe Soccer Awards, nesta segunda-feira no Atlantis The Palm, em Dubai, coroou Kylian Mbappé como Melhor Jogador do Ano civil de 2026. O avançado do Real Madrid ainda levou Melhor Avançado e o prémio de artilheiro da La Liga 2025/26 — três troféus numa noite só. O momento da gala foi a entrega: quem passou o troféu principal a Mbappé foi Cristiano Ronaldo, que também saiu premiado com o The Greatest Award.</p><p>Para Mbappé, o prémio tem sabor de desforra: ele tinha perdido a Bola de Ouro da France Football para Harry Kane, e agora vence a votação que junta público e júri oficial do Globe Soccer, à frente de finalistas como Kane, Haaland, Messi e Lamine Yamal.</p><p>Yamal não saiu de mãos vazias: foi o MVP, o Melhor Jogador da temporada 2025/26, e ainda o Melhor da La Liga. O PSG dominou os prémios coletivos e de posição — Melhor Clube Masculino, Luis Enrique Melhor Treinador, Vitinha Melhor Médio e Hakimi Melhor Defensor. David Raya (Arsenal) foi o Melhor Guarda-redes, Pau Cubarsí a Revelação, Arda Güler levou o Prémio Maradona e também o melhor golo da La Liga, e João Félix foi eleito Melhor Jogador do Médio Oriente, à frente do companheiro de Al-Nassr Cristiano Ronaldo.</p><p>No feminino, Alexia Putellas foi a Melhor Jogadora e o Barcelona o Melhor Clube. Didier Drogba recebeu o prémio de Carreira, e Carlos Espí foi o Sub-23 da La Liga. Uma noite de gala com sotaque português forte: CR7, Vitinha, João Félix e Jorge Mendes, melhor agente, todos premiados.</p><p><b>Vencedores principais:</b> Melhor do Ano e Melhor Avançado — Mbappé · MVP da temporada e Melhor da La Liga — Yamal · The Greatest — Cristiano Ronaldo · Melhor Médio — Vitinha · Melhor Defensor — Hakimi · Melhor Guarda-redes — Raya · Revelação — Cubarsí · Prémio Maradona — Arda Güler · Médio Oriente — João Félix · Melhor Jogadora — Alexia Putellas · Clube masculino e Treinador — PSG e Luis Enrique · Clube feminino — Barcelona · Carreira — Drogba.</p><p class="hint">Fontes: <a href="https://www.livescore.com/en/news/football/ligue-1/globe-soccer-awards-mbapp-beats-kane-this-time-as-yamal-and-psg-win-while-chivu-and-fabregas-miss-out-goal/" target="_blank" rel="noopener">LiveScore</a>, <a href="https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv" target="_blank" rel="noopener">DAZN</a> e <a href="https://athlonsports.com/soccer/globe-soccer-awards-2026-winners-ronaldo-yamal-mbappe-win" target="_blank" rel="noopener">Athlon Sports</a>, 28/12/2026.</p></article><article class="m post"><small style="color:var(--mut)">25/12/2026 · NBA</small><div class="t">Natal da NBA: Wembanyama decide no Garden e Celtics vencem por 46</div><p>O dia de Natal teve cinco jogos e só um foi apertado: os Spurs venceram os Knicks por 93 a 91 em Nova York, com 41 pontos e 13 rebotes de Victor Wembanyama, 18 deles no último quarto. Em Boston, os Celtics atropelaram o Heat por 131 a 85, a 11ª vitória seguida, com 30 pontos de Jayson Tatum.</p><p>Em Los Angeles, LeBron James voltou à casa dos Lakers agora pelos 76ers e saiu com vitória por 126 a 104, com 24 pontos e 12 rebotes no seu 21º jogo de Natal. Thunder (114 a 107 nos Timberwolves) e Nuggets (116 a 108 nos Warriors) fecharam a rodada. Os Celtics lideram o Leste com 23-8 e os Spurs o Oeste com 27-6.</p><p class="hint">Fontes: USA Today, ESPN/Associated Press e Reuters.</p></article><article class="m post"><small style="color:var(--mut)">22/12/2026 · Serie A / Supercoppa</small><div class="t">Lazio de Gattuso: líder invicta, 6 no Frosinone e taça em San Siro</div><p>A Lazio passou o Natal no topo da Serie A sem perder: 13 vitórias e 3 empates em 16 jogos, 42 pontos, cinco à frente da Inter. Na sexta (18/12), fez 6 a 2 fora de casa no Frosinone, com dois gols de Nicolò Rovella, os primeiros dele pelo clube. O Frosinone, mesmo goleado, fecha o ano em 7º, com 27 pontos, empatado com a Juventus.</p><p>Quatro dias depois, em San Siro, a Lazio bateu a Inter por 2 a 1 e levantou a Supercoppa Italiana, com dois gols de Gustav Isaksen. É o primeiro troféu do clube desde 2019. A Serie A volta em 2 de janeiro, com Fiorentina x Lazio, e no dia 6 há Lazio x Inter pelo campeonato, no Olímpico.</p><p class="hint">Fontes: CBS Sports, Lega Serie A e LiveScore.</p></article><article class="m post"><small style="color:var(--mut)">08/12/2026 · Champions League</small><div class="t">Slavia atropela o Bayern: 19 anos sem vencer e 40 jogos sem derrota em casa</div><p>O Slavia Praga venceu o Bayern por 5 a 3 em Munique, na terça, sob neve, e conseguiu sua primeira vitória na Champions em 19 anos. O Ito abriu o placar para o Bayern aos cinco minutos, mas Jurásek e Kubiak (dois gols cada) viraram, e o Suleiman fez o quinto aos 78. É a primeira vez que um time faz cinco gols no Bayern na competição, e acabou uma invencibilidade de 13 anos e 40 jogos em casa. O Bayern está em 16º, com 8 pontos, sem o Kane, lesionado.</p><p>Na mesma noite, o Barcelona venceu o Manchester City por 2 a 1, com o Raphinha decidindo, e o PSG empatou em 1 a 1 no Villa, com gol de cabeça do Pacho aos 88 minutos, e segue invicto há 16 jogos na competição. Barça, Real e PSG já têm o mata-mata garantido.</p><p class="hint">Fontes: Reuters, Associated Press e Washington Post.</p></article><article class="m post"><small style="color:var(--mut)">06/12/2026 · La Liga</small><div class="t">Betis 6 x 5 Atlético: a maior loucura da La Liga em 76 anos</div><p>O Betis venceu o Atlético de Madrid por 6 a 5, no domingo, no Metropolitano, com um gol de Abde aos 98 minutos. Foram onze gols: o Atlético abriu 2 a 0, com Pubill e Giuliano Simeone, o Betis virou com Isco, Abde, Hernández e Deossa, e o Atlético voltou à frente com Baena, Jonathan David e Grimaldo, de pênalti. Aos 85, o Parrott empatou, e o Abde decidiu no fim.</p><p>O Atlético virou apenas o terceiro time da história da La Liga a marcar cinco gols e perder. Para um jogo com tantos gols, só se acha paralelo num Zaragoza x Espanyol de 1951. O resultado deixa o time do Simeone a 11 pontos do líder Barcelona.</p><p class="hint">Fontes: ESPN, BeIN Sports e El Tiempo.</p></article><article class="m post"><small style="color:var(--mut)">06/12/2026 · Copa do Brasil</small><div class="t">Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha</div><p>O Palmeiras bateu o Grêmio por 2 a 1 em Brasília e conquistou a Copa do Brasil pela quinta vez, na primeira final em jogo único da história do torneio. Flaco López, de pênalti, e Jhon Arias marcaram no primeiro tempo, o Wallace descontou, e o Vitor Roque foi expulso. Com o título, o time de Abel Ferreira iguala Grêmio e Flamengo, atrás só do Cruzeiro, e junta a taça à Libertadores conquistada oito dias antes.</p><p class="hint">Fontes: Lance!, Metrópoles e SBT News.</p></article><article class="m post"><small style="color:var(--mut)">28/11/2026 · Libertadores</small><div class="t">Palmeiras é tetracampeão da Libertadores e iguala o Flamengo</div><p>O Palmeiras venceu o Estudiantes por 1 a 0 no Centenário, em Montevidéu, e levantou a Libertadores pela quarta vez, depois de 1999, 2020 e 2021. O gol saiu aos seis minutos do segundo tempo, com Ramón Sosa, e o goleiro Carlos Miguel fez a defesa decisiva para segurar o resultado, numa final de poucas chances e nove cartões amarelos.</p><p>Com o título, o time de Abel Ferreira iguala o Flamengo como o brasileiro com mais Libertadores, e o Brasil chega a 26 conquistas, a maior marca entre os países. A taça também elevou para sete as vagas do Brasileirão na Libertadores de 2027.</p><p class="hint">Fontes: CBF, SBT News e CNN Brasil.</p></article><article class="m post"><small style="color:var(--mut)">Novembro de 2026 · Seleções</small><div class="t">CR7 deixa a seleção: o legado do maior da história de Portugal</div><p>Aos 41 anos, Cristiano Ronaldo anunciou por vídeo, em 5 de novembro, o adeus à seleção portuguesa. Disse que era hora de devolver a camisa 7 depois de 23 anos defendendo o país.</p><p>Os números falam alto: 234 jogos e 146 gols, o maior artilheiro da história do futebol de seleções, com a Euro 2016 e duas Ligas das Nações no currículo (2019 e a edição 2024/25).</p><p>A despedida teve um capítulo turbulento. Ele deixou a concentração em 30 de setembro, antes do jogo com a Dinamarca, e foi suspenso por 30 dias. Mesmo assim, a federação respondeu com gratidão eterna, e a camisa 7 agora espera um novo dono.</p><p>Portugal segue em frente sob o comando de Jorge Jesus: líder do grupo A4 com 15 pontos, campeão em título da Liga das Nações e de olho nas quartas de março.</p><p class="hint">Fontes: Agência Brasil, CNN Portugal e Jornal de Notícias.</p></article><article class="m post"><small style="color:var(--mut)">17/11/2026 · Liga das Nações</small><div class="t">Haaland tira a Noruega do sufoco e leva a seleção às quartas</div><p>A Dinamarca abriu 2 a 0 em 14 minutos, com Højlund e Højbjerg, mas a Noruega virou em Copenhague: Haaland descontou aos 37, o capitão Ødegaard empatou aos 83, e o próprio Haaland converteu um pênalti aos 96, por mão do Joachim Andersen.</p><p>Com 9 pontos, a Noruega ficou em segundo no grupo A4, atrás de Portugal. A Dinamarca também terminou com 9, mas perdeu no confronto direto: a Noruega venceu os dois jogos entre as seleções, ambos por 3 a 2.</p><p class="hint">Fontes: UEFA e Telecom Asia.</p></article><article class="m post"><small style="color:var(--mut)">15/11/2026 · Clubes</small><div class="t">Ronaldinho volta aos 46 anos e o Ravenna vence o derby por 2 a 0</div><p>Onze anos depois do último jogo oficial, Ronaldinho Gaúcho voltou a campo neste domingo. O Ravenna, da terceira divisão italiana, venceu o Forlì por 2 a 0 no Estádio Bruno Benelli, num derby que virou festa.</p><p>O técnico Mandorlini tinha dito que o craque entraria no segundo tempo, mas ele foi titular. Jogou 45 minutos, tocou 26 vezes na bola, quase serviu o companheiro Donati para um cabeceio (o goleiro do Forlì defendeu) e participou da jogada do primeiro gol.</p><p>Ao sair para o intervalo, passou diante da torcida visitante, sorriu e recebeu aplausos até dos rivais. Os 627 ingressos do setor do Forlì se esgotaram, e o Ravenna montou uma arquibancada provisória para receber o público.</p><p>Sobre a despedida, a imprensa italiana tratou como provável, mas ele deixou a porta aberta: se o presidente chamar, volta. O último jogo oficial antes deste foi em 26 de setembro de 2015, pelo Fluminense, contra o Goiás. Os relatos que li não citam gol dele, então o de número 300 fica para outra vez.</p><p class="hint">Fontes: Il Resto del Carlino, Calciomercato, Lance! e Exame.</p></article>'}
 var KO=[["Espanha","França"],["Holanda","Portugal"],["Noruega","Inglaterra"],["Bélgica","Alemanha"]];
 function bkH(){return '<h2>Fase final</h2><p class="hint">O sorteio saiu em 20/11. As quartas têm ida e volta: o primeiro time de cada cartão joga a ida em casa, de 25 a 27 de março, e a volta é de 28 a 30. Semifinais e final são jogos únicos, em junho, num só local.</p><div class="bk">'+KO.map(function(k,i){return '<div class="bq" style="grid-row:'+(i+1)+';transition-delay:'+(i*90)+'ms"><b>'+k[0]+'</b><span>x '+k[1]+'</span><small>ida 25-27/03 · volta 28-30/03</small></div>'}).join("")+'<div class="bs" style="grid-row:1 / span 2;transition-delay:450ms"><b>Semifinal 1</b><small>Espanha-França x Holanda-Portugal</small></div><div class="bs" style="grid-row:3 / span 2;transition-delay:520ms"><b>Semifinal 2</b><small>Noruega-Inglaterra x Bélgica-Alemanha</small></div><div class="bf" style="grid-row:1 / span 4;transition-delay:650ms"><b>Final</b><small>13/06/2027</small></div></div><h2 style="font-size:20px;margin-top:26px">Repescagem A/B</h2><p class="hint">Gales x Eslovênia e Irlanda x Croácia, nas mesmas datas de março. As outras duas chaves eu ainda não encontrei.</p>'}
 var MK=[["Transferências",[
@@ -315,8 +378,8 @@ var CENTRAL=[
 ["Serie A","21/12/2026","Serie A","Tabela atualizada até 27/12 neste site"],
 ["Bundesliga","20/12/2026","Bundesliga","Tabela neste site, pausa de inverno"],
 ["Ligue 1","13/12/2026","Ligue 1","Tabela neste site, pausa de inverno"],
-["Eredivisie","20/12/2026","","Tabela em breve"],
-["Liga Portugal","12/12/2026","","Tabela em breve"]
+["Eredivisie","20/12/2026","Eredivisie","Tabela automática neste site"],
+["Liga Portugal","12/12/2026","Liga Portugal","Tabela automática neste site"]
 ];
 function podcastH(){
 var h='<div class="pod">';
@@ -347,16 +410,37 @@ return h;
 }
 
 
+
+/* ===== Prémios individuais: corridas e jogadores do mês (fontes citadas) ===== */
+function premiosH(){
+var h='<h2>Prémios</h2><p class="hint">Corridas individuais da época e jogadores do mês mais recentes, só com factos confirmados e fonte citada. Atualizado a 28/12/2026.</p>';
+h+='<div class="sec"><h2>Chuteira de Ouro europeia</h2><small>21/12/2026</small></div>';
+h+='<div class="award"><span class="kick">ESM · golos de liga x coeficiente</span><h3>Raphinha dispara na frente</h3><p>1º Raphinha (Barcelona) — 24 golos na La Liga, 48 pontos. 2º Amin Chiakha (Rosenborg) — 23 golos, 34,5 pontos. 3º Mbappé (Real Madrid) — 17 golos, 34 pontos. Haaland (Man. City) é 7º, com 15 golos e 30 pontos a 21/12 — entretanto já fez o 16º na Premier League. Golos nas cinco grandes ligas valem 2 pontos; nas ligas 6ª–22ª, 1,5; nas restantes, 1.</p><p class="src">Fontes: <a href="https://ohmyfootball.com/news/3875/european-golden-shoe-2026-27-standings-raphinha-leads" target="_blank" rel="noopener">OhMyFootball</a> e <a href="http://keirradnedge.com/2026/12/23/golden-shoe-dec23/" target="_blank" rel="noopener">Keir Radnedge/ESM</a>, 21–23/12/2026.</p></div>';
+h+='<div class="sec"><h2>Luva de Ouro · Premier League</h2><small>após 26/12</small></div>';
+h+='<div class="award"><span class="kick">Clean sheets · Premier League</span><h3>Verbruggen lidera, Raya persegue</h3><p>1º Bart Verbruggen (Brighton) — 11 jogos sem sofrer golos. Depois, com 7: David Raya (Arsenal), Kelleher (Brentford), Kinsky (Tottenham) e Trafford (Leeds). Alisson (Liverpool) tem 6. Raya, melhor guarda-redes do mundo no Globe Soccer de hoje, venceu a Luva de Ouro nas últimas épocas — mas nesta está a quatro do líder. Nas outras ligas, a corrida a clean sheets por guarda-redes ainda não tem fonte pública fiável integrada; quando houver, entra aqui.</p><p class="src">Fontes: <a href="https://www.premierleague.com/en/news/4737165/premier-league-golden-glove-standings-2026-27" target="_blank" rel="noopener">Premier League</a> (23/12) e atualização após os jogos de 26/12/2026.</p></div>';
+h+='<div class="sec"><h2>Jogadores do mês</h2><small>novembro/2026</small></div>';
+var pm=[
+["Premier League","Florian Wirtz · Liverpool","2 golos e 3 assistências em 4 jogos de novembro; primeiro prémio dele na liga, anunciado a 11/12.","https://pitcharium.com/news/wirtz-named-premier-league-player-of-the-month-2026-12-11","Pitcharium"],
+["La Liga","Yassir Zabiri · Racing Santander","4 golos em 4 jogos em novembro, à frente de Yamal e Bellingham; anunciado a 04/12. Dezembro já tem cinco nomeados (Raphinha, Arda Güler, Isco, Toni Martínez e Laporte), vencedor ainda por anunciar.","https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real-madrid-stars-to-la-liga-player-of-the-month-award-43899049","OneFootball"],
+["Serie A","Donyell Malen · Roma","5 golos em novembro, incluindo quatro ao Parma; lidera a artilharia da Serie A.","https://www.siamolaroma.it/en/2026/12/10/malen-domina-e-la-serie-a-lo-premia-e-lui-il-miglior-giocatore-del-mese-di-novembre/","We Are Roma"],
+["Bundesliga","Niclas Füllkrug · Werder Bremen","Segundo mês seguido a vencer (outubro e novembro), anunciado a 10/12.","https://www.werder.de/en/news/first-team/2026-2027/fuellkrug-potm-november-111226","Werder Bremen"],
+["Ligue 1","Amine Gouiri · Marseille","Vencedor de novembro, anunciado a 11/12; decidiu o clássico com o Lyon.","https://www.u7buy.com/blog/fc-27-november-potm/?utm_source=distillintelligence.com&utm_medium=referral&utm_campaign=news_directory","resumo dos vencedores de novembro"],
+["Liga Portugal","Gabri Veiga · FC Porto","39,81% dos votos dos treinadores; Diogo Costa guarda-redes do mês e Farioli treinador do mês. Anunciado a 10/12.","https://foradejogo.pt/gabri-veiga-melhor-do-mes-liga-portugal/118973/","Fora de Jogo"]];
+h+=pm.map(function(x){return '<div class="award"><span class="kick">'+x[0]+'</span><h3>'+x[1]+'</h3><p>'+x[2]+'</p><p class="src">Fonte: <a href="'+x[3]+'" target="_blank" rel="noopener">'+x[4]+'</a>.</p></div>'}).join("");
+h+='<div class="sec"><h2>Globe Soccer Awards 2026</h2><small>Dubai · 28/12</small></div>';
+h+='<div class="award" style="border-left-color:#c9a227"><span class="kick">Gala de hoje</span><h3>Mbappé melhor do mundo, Yamal MVP da temporada</h3><p>Mbappé (Melhor do Ano, Melhor Avançado, artilheiro da La Liga), Yamal (MVP 2025/26 e Melhor da La Liga), Cristiano Ronaldo (The Greatest), Vitinha (Melhor Médio), Hakimi (Defensor), Raya (Guarda-redes), Cubarsí (Revelação), Arda Güler (Prémio Maradona), João Félix (Médio Oriente), Alexia Putellas (Melhor Jogadora), PSG e Luis Enrique (clube e treinador), Barcelona feminino e Drogba (Carreira).</p><p class="src">Matéria completa no <button type="button" data-go="Blog" style="background:none;border:0;color:var(--ac);font:inherit;font-weight:700;cursor:pointer;padding:0">Blog →</button></p></div>';
+return h}
+
 function hojeH(){
 function jogo(comp,estado,a,b,ga,gb,gols){
 return '<div class="hjogo" data-teams="'+a+'|'+b+'"><div class="sc"><button class="favbtn" type="button" data-fav="'+a+'" aria-label="Favoritar '+a+'">☆</button><span>'+a+'</span><b>'+(ga===null?'x':ga+' – '+gb)+'</b><span>'+b+'</span><button class="favbtn" type="button" data-fav="'+b+'" aria-label="Favoritar '+b+'">☆</button><span class="st">'+estado+'</span></div>'+(gols?'<p class="gols">'+gols+'</p>':'')+'</div>'}
-var h='<h2>Hoje</h2><p class="hint">Domingo, 27/12/2026 · atualizado às 18:45, horários de Lisboa. Atualização automática de hora a hora pelo coletor; se falhar, fica o registo manual abaixo.</p>';
+var h='<h2>Hoje</h2><p class="hint">Resultados de 27–28/12/2026, horários de Lisboa. Atualização automática de hora a hora pelo coletor; se falhar, fica o registo manual abaixo.</p>';
 h+='<div class="favbar"><button type="button" id="favfilter" aria-pressed="false">Só as minhas equipas</button><span class="hint" style="margin:0">Toque na estrela para guardar favoritos neste aparelho. Sem alertas por agora.</span></div>';
 h+='<div id="hoje-auto" hidden></div><div id="hoje-manual">';
 h+='<h2 style="font-size:20px;margin-top:22px">Premier League</h2>';
 h+=jogo('Premier League','Fim','Man. United','Nott. Forest',2,0,'');
 h+=jogo('Premier League','Fim','Coventry','Chelsea',1,3,'João Pedro 7\', 56\', 62\' · Mason-Clark 76\'');
-h+=jogo('Premier League','19:00','Crystal Palace','Arsenal',null,null,'O jogo que fecha a rodada.');
+h+=jogo('Premier League','Fim','Crystal Palace','Arsenal',1,1,'Empate que fecha a rodada; Arsenal vai a 38 pontos.');
 h+='<h2 style="font-size:20px;margin-top:22px">Liga Portugal</h2>';
 h+=jogo('Liga Portugal','Fim','Santa Clara','Estrela',4,0,'Pedro Ferreira 43\', Fernando 58\', Pedro Pacheco 68\', Luan Patrick (autogolo) 85\'');
 h+='</div>';
@@ -364,10 +448,10 @@ h+='<h2 style="font-size:20px;margin-top:26px">Copa Intercontinental</h2>';
 h+='<div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão mundial · 16/12</span><div class="t">PSG, campeão mundial</div><p>Na final de 16/12, o PSG venceu o Mamelodi Sundowns por 2 a 0, com golos de Ferran Torres (44\') e Quentin Ndjantou (87\').</p><p>O caminho: Palmeiras 2–1 Toluca a 09/12 e Palmeiras 0–0 Mamelodi Sundowns a 12/12, com o Sundowns a passar nos penáltis.</p></div>';
 return h}
 C.forEach(function(x){x.g++});
-C.push({n:"Hoje",g:0,h:hojeH});
+C.push({n:"Hoje",g:0,h:hojeH},{n:"Prémios",g:7,h:premiosH});
 function empty(x){return '<div class="empty"><strong>'+x.n+'</strong>'+(x.e||'Tabela, jogos e resultados chegam aqui quando o script de coleta estiver ligado a esta competição.')+'</div>'}
 $("#tabs").insertAdjacentHTML("beforeend",C.map(function(x,i){return '<button role="tab" aria-selected="false" data-t="'+i+'">'+x.n+'</button>'}).join(""));
-$("#panels").innerHTML=C.map(function(x,i){return '<section class="panel" id="p'+i+'">'+(x.cl?champ():x.t?table(x.t,x.z,x.tp):x.h?x.h():empty(x))+'</section>'}).join("");
+$("#panels").innerHTML=C.map(function(x,i){var base=x.cl?champ():x.t?table(x.t,x.z,x.tp):x.h?x.h():empty(x);var auto=x.slug?'<div class="auto-slot" data-slug="'+x.slug+'" data-nome="'+x.n+'"></div>':'';return '<section class="panel" id="p'+i+'">'+auto+'<div class="manual-slot">'+base+'</div></section>'}).join("");
 $$(".row").forEach(function(r){r.addEventListener("click",function(){r.classList.toggle("open")})});
 function countUp(el){var v=+el.dataset.v;if(calm||!v){el.textContent=v;return}var s=null;el.textContent=0;(function f(t){if(s===null)s=t;var p=Math.min((t-s)/800,1);el.textContent=Math.round(v*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(performance.now())}
 function show(i){var bs=$$("#tabs button");bs.forEach(function(b,k){b.setAttribute("aria-selected",k==i)});var b=bs[i],u=$("#ul");u.style.width=b.offsetWidth+"px";u.style.transform="translateX("+b.offsetLeft+"px)";b.scrollIntoView({inline:"center",block:"nearest",behavior:calm?"auto":"smooth"});
@@ -404,7 +488,7 @@ var LDS=[["Premier League",PL],["La Liga",LL],["Serie A",SA],["Bundesliga",BL],[
 $("#leaders").innerHTML=LDS.map(function(L){var r=L[1][0],j=r[1]+r[2]+r[3];return '<button class="lcard" type="button" data-go="'+L[0]+'"><small>'+L[0]+'</small><div class="who">'+r[0]+'</div><span class="pts">'+r[4]+' pts</span> <span class="sub2">· '+j+' jogos · '+r[1]+'V '+r[2]+'E '+r[3]+'D</span></button>'}).join("")
 +[["NBA · Leste",NE],["NBA · Oeste",NW]].map(function(L){var r=L[1][0];return '<button class="lcard" type="button" data-go="NBA"><small>'+L[0]+'</small><div class="who">'+r[0]+'</div><span class="pts">'+r[1]+' vitórias</span> <span class="sub2">· '+r[1]+'V '+r[2]+'D</span></button>'}).join("");
 $$("#leaders [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
-$("#next").innerHTML='<button class="m" type="button" data-go="Premier League"><div class="mt"><span>Crystal Palace x Arsenal</span><small>hoje · 19:00</small></div><p class="hint" style="margin:6px 0 0">Premier League — o jogo que fecha a rodada, horário de Lisboa.</p></button>'
+$("#next").innerHTML='<button class="m" type="button" data-go="Premier League"><div class="mt"><span>Crystal Palace 1–1 Arsenal</span><small>27/12 · Fim</small></div><p class="hint" style="margin:6px 0 0">Premier League — o jogo que fecha a rodada, horário de Lisboa.</p></button>'
 +NG.slice(0,4).map(function(g){return '<button class="m" type="button" data-go="NBA"><div class="mt"><span>'+g[1]+' x '+g[2]+'</span><small>'+g[0]+'</small></div><p class="hint" style="margin:6px 0 0">NBA · '+g[3]+'</p></button>'}).join("")
 +'<button class="m" type="button" data-go="Taça de Portugal"><div class="mt"><span>Taça de Portugal — restantes oitavos</span><small>31/12</small></div><p class="hint" style="margin:6px 0 0">Fecha-se a 5ª eliminatória no último dia do ano.</p></button>';
 $$("#next [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
@@ -414,32 +498,133 @@ $$("#next [data-go]").forEach(function(b){b.addEventListener("click",function(){
 try{favs=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(favs))}catch(e){}}
 function paint(){$$(".favbtn").forEach(function(b){var on=favs.indexOf(b.dataset.fav)>=0;b.classList.toggle("on",on);b.textContent=on?"★":"☆"})}
-$$(".favbtn").forEach(function(b){b.addEventListener("click",function(){var t=b.dataset.fav,i=favs.indexOf(t);if(i>=0)favs.splice(i,1);else favs.push(t);save();paint()})});
+$$(".favbtn").forEach(function(b){b.dataset.bound="1";b.addEventListener("click",function(){var t=b.dataset.fav,i=favs.indexOf(t);if(i>=0)favs.splice(i,1);else favs.push(t);save();paint()})});
 var ff=$("#favfilter");
 if(ff)ff.addEventListener("click",function(){var on=ff.getAttribute("aria-pressed")!=="true";ff.setAttribute("aria-pressed",on);
 $$(".hjogo").forEach(function(j){var ts=j.dataset.teams.split("|");j.classList.toggle("hide",on&&favs.indexOf(ts[0])<0&&favs.indexOf(ts[1])<0)})});
-paint()})();
+window.__paintFavs=paint;document.addEventListener("click",function(e){var b=e.target.closest?e.target.closest(".favbtn"):null;if(!b||b.dataset.bound)return;var t=b.dataset.fav,i=favs.indexOf(t);if(i>=0)favs.splice(i,1);else favs.push(t);save();paint()});paint()})();
 /* Coletor automático: lê dados.json (gerado de hora a hora no GitHub).
-   Se falhar ou não houver jogos de hoje, fica o conteúdo manual. */
+   Hoje + faixa da capa + classificação/artilharia/assistências por liga.
+   Se falhar, fica o conteúdo manual. */
 (function(){
-function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function esc(t){return String(t==null?"":t).replace(/[&<>\"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function diaLisboa(d){return new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Lisbon",year:"numeric",month:"2-digit",day:"2-digit"}).format(d)}
 function horaLisboa(d){return new Intl.DateTimeFormat("pt-PT",{timeZone:"Europe/Lisbon",hour:"2-digit",minute:"2-digit",hour12:false}).format(d)}
+function dataLisboa(d){return new Intl.DateTimeFormat("pt-PT",{timeZone:"Europe/Lisbon",day:"2-digit",month:"2-digit"}).format(d)}
+var CURTO={"Manchester United":"Man. United","Manchester City":"Man. City","Brighton & Hove Albion":"Brighton","Tottenham Hotspur":"Tottenham","Newcastle United":"Newcastle","Nottingham Forest":"Nott. Forest","AFC Bournemouth":"Bournemouth","Coventry City":"Coventry","Leeds United":"Leeds","Hull City":"Hull City","FC Porto":"Porto","Sporting CP":"Sporting","SL Benfica":"Benfica","Benfica":"Benfica","AS Roma":"Roma","Bayer Leverkusen":"Leverkusen","RB Leipzig":"Leipzig","Stade Rennais":"Rennes","FC Groningen":"Groningen","Ajax Amsterdam":"Ajax","PSV Eindhoven":"PSV","AS Monaco":"Monaco","NEC Nijmegen":"N.E.C.","FC Nordsjælland":"Nordsjælland"};
+function curto(n){return CURTO[n]||n}
+function estadoJogo(j){
+ if(j.estado==="post")return"Fim";
+ if(j.estado==="in")return j.detalhe==="HT"?"Intervalo":(j.detalhe||"Ao vivo");
+ return horaLisboa(new Date(j.inicio_iso))}
+function matchCard(j,comp){
+ var live=j.estado==="in",fim=j.estado==="post";
+ var gc=j.golos_casa,gf=j.golos_fora;
+ var wc=fim&&gc>gf,wf=fim&&gf>gc;
+ var when=live?'<span class="live"><span class="dot"></span>'+esc(estadoJogo(j))+'</span>':esc(estadoJogo(j))+(j.estado==="pre"?'<br><span style="font-weight:500">'+dataLisboa(new Date(j.inicio_iso))+'</span>':'');
+ var sc=j.estado==="pre"?'<div>–</div><div>–</div>':'<div class="'+(wf?"lose":"")+'">'+esc(gc)+'</div><div class="'+(wc?"lose":"")+'">'+esc(gf)+'</div>';
+ return '<div class="match hjogo'+(live?" live":"")+'" data-teams="'+esc(curto(j.casa))+'|'+esc(curto(j.fora))+'">'
+ +'<div class="when">'+when+'</div><div class="teams">'
+ +'<div class="trow'+(wc?" win":wf?" lose":"")+'"><button class="favbtn" type="button" data-fav="'+esc(curto(j.casa))+'" aria-label="Favoritar '+esc(curto(j.casa))+'">☆</button><span class="nm">'+esc(curto(j.casa))+'</span></div>'
+ +'<div class="trow'+(wf?" win":wc?" lose":"")+'"><button class="favbtn" type="button" data-fav="'+esc(curto(j.fora))+'" aria-label="Favoritar '+esc(curto(j.fora))+'">☆</button><span class="nm">'+esc(curto(j.fora))+'</span></div>'
+ +'</div><div class="score">'+sc+'</div></div>'}
+var ZONAS={
+"eng.1":[[4,"z-ucl","Champions"],[5,"z-uel","Europa League"],[6,"z-uecl","Conference"]],
+"esp.1":[[4,"z-ucl","Champions"],[5,"z-uel","Europa League"],[6,"z-uecl","Conference"]],
+"ita.1":[[4,"z-ucl","Champions"],[5,"z-uel","Europa League"],[6,"z-uecl","Conference"]],
+"ger.1":[[4,"z-ucl","Champions"],[5,"z-uel","Europa League"],[6,"z-uecl","Conference"]],
+"fra.1":[[3,"z-ucl","Champions"],[4,"z-ucl","Pré-Champions"],[5,"z-uel","Europa League"],[6,"z-uecl","Conference"]],
+"ned.1":[[2,"z-ucl","Champions"],[3,"z-uel","Europa League"],[5,"z-uecl","Conference"]],
+"por.1":[[2,"z-ucl","Champions"],[3,"z-uel","Europa League"],[4,"z-uecl","Conference"]],
+"bra.1":[[6,"z-ucl","Libertadores"],[12,"z-uel","Sul-Americana"]],
+"uefa.champions":[[8,"z-ucl","Oitavas direto"],[24,"z-play","Playoff"]],
+"uefa.europa":[[8,"z-ucl","Oitavas direto"],[24,"z-play","Playoff"]],
+"uefa.europa.conf":[[8,"z-ucl","Oitavas direto"],[24,"z-play","Playoff"]]};
+var DESCIDA={"eng.1":3,"esp.1":3,"ita.1":3,"ger.1":2,"fra.1":2,"ned.1":2,"por.1":2,"bra.1":4};
+function zonaClasse(slug,pos,total){
+ var zs=ZONAS[slug]||[],cls="";
+ for(var i=0;i<zs.length;i++){if(pos<=zs[i][0]){cls=zs[i][1];break}}
+ var des=DESCIDA[slug];
+ if(des&&pos>total-des)cls="z-rel";
+ if(slug.indexOf("uefa.")===0&&pos>24)cls="z-rel";
+ return cls}
+function legenda(slug){
+ var zs=ZONAS[slug]||[],h=zs.map(function(z){return '<span><b class="'+z[1]+'" style="display:inline-block;width:10px;height:10px;border-radius:2px"></b> '+z[2]+'</span>'}).join("");
+ if(DESCIDA[slug])h+='<span><b class="z-rel" style="display:inline-block;width:10px;height:10px;border-radius:2px"></b> Descida</span>';
+ if(slug.indexOf("uefa.")===0)h+='<span><b class="z-rel" style="display:inline-block;width:10px;height:10px;border-radius:2px"></b> Eliminado</span>';
+ return h?'<p class="lg">'+h+'</p>':""}
+function standHTML(c,quando){
+ var t=c.tabela;if(!t||!t.length)return"";
+ var h='<div class="sec"><h2>Classificação</h2><small>automático · '+quando+'</small></div>';
+ h+='<table class="stand"><thead><tr><th>#</th><th>Equipa</th><th>J</th><th class="hideS">V</th><th class="hideS">E</th><th class="hideS">D</th><th>SG</th><th>Pts</th></tr></thead><tbody>';
+ h+=t.map(function(r){
+  var cls=zonaClasse(c.slug,r.pos,t.length);
+  var sg=r.sg==null?"–":(r.sg>0?"+"+r.sg:r.sg);
+  return '<tr><td class="pos"><span class="zb '+cls+'">'+r.pos+'</span></td><td class="tm">'+esc(curto(r.equipa))+'</td><td>'+esc(r.j)+'</td><td class="hideS">'+esc(r.v)+'</td><td class="hideS">'+esc(r.e)+'</td><td class="hideS">'+esc(r.d)+'</td><td>'+sg+'</td><td class="pts">'+esc(r.pts)+'</td></tr>'}).join("");
+ h+='</tbody></table>'+legenda(c.slug);
+ return h}
+function leadersHTML(c){
+ function card(titulo,lista,unidade){
+  if(!lista||!lista.length)return '<div class="statcard"><span class="kick">'+titulo+'</span><h3>'+titulo+'</h3><p class="hint">Indisponível nesta competição por agora.</p></div>';
+  return '<div class="statcard"><span class="kick">'+titulo+'</span><h3>'+titulo+'</h3>'+lista.map(function(x,i){
+   return '<div class="srow top'+(i+1)+'"><span class="rk">'+(i+1)+'</span><span class="who"><b>'+esc(x.jogador)+'</b><small>'+esc(curto(x.equipa||""))+(x.jogos?' · '+x.jogos+' jogos':'')+'</small></span><span class="val">'+esc(x.valor)+'</span></div>'}).join("")+'</div>'}
+ if(!c.artilharia&&!c.assistencias)return"";
+ return '<div class="sec"><h2>Artilharia e assistências</h2><small>top 10 · automático</small></div><div class="statgrid">'
+ +card("Artilharia",c.artilharia)+card("Assistências",c.assistencias)+'</div>'}
 fetch("dados.json?v="+Math.floor(Date.now()/3600000)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-var hoje=diaLisboa(new Date()),html="",total=0;
+var hoje=diaLisboa(new Date()),ontem=diaLisboa(new Date(Date.now()-864e5));
+var quando=d.atualizado_em?horaLisboa(new Date(d.atualizado_em))+" (Lisboa)":"";
+var porSlug={};(d.competicoes||[]).forEach(function(c){porSlug[c.slug]=c});
+/* Hoje: jogos de hoje; se não houver, os de ontem terminados + próximos */
+var html="",total=0,strip=[];
 (d.competicoes||[]).forEach(function(c){
-var jogos=(c.jogos||[]).filter(function(j){return j.inicio_iso&&diaLisboa(new Date(j.inicio_iso))===hoje});
-if(!jogos.length)return;total+=jogos.length;
-html+='<h2 style="font-size:20px;margin-top:22px">'+esc(c.nome)+'</h2>';
-jogos.forEach(function(j){
-var estado=j.estado==="post"?"Fim":j.estado==="in"?(j.detalhe==="HT"?"Intervalo":esc(j.detalhe||"Ao vivo")):horaLisboa(new Date(j.inicio_iso));
-var placar=j.estado==="pre"?"x":esc(j.golos_casa)+" – "+esc(j.golos_fora);
-html+='<div class="hjogo" data-teams="'+esc(j.casa)+"|"+esc(j.fora)+'"><div class="sc"><span>'+esc(j.casa)+'</span><b>'+placar+'</b><span>'+esc(j.fora)+'</span><span class="st">'+estado+'</span></div></div>'})});
-if(!total)return;
-var quando=d.atualizado_em?horaLisboa(new Date(d.atualizado_em)):"";
-var auto=$("#hoje-auto"),manual=$("#hoje-manual");
-auto.innerHTML='<p class="hint">Dados automáticos · atualizado às '+quando+' (Lisboa)</p>'+html;
-auto.hidden=false;if(manual)manual.hidden=true;
+ var jogos=(c.jogos||[]).filter(function(j){return j.inicio_iso&&diaLisboa(new Date(j.inicio_iso))===hoje});
+ if(!jogos.length)return;total+=jogos.length;
+ html+='<div class="comp"><div class="comp-h"><span class="chip">'+esc(c.nome)+'</span><small>'+jogos.length+(jogos.length===1?" jogo":" jogos")+'</small></div>'
+ +jogos.map(function(j){return matchCard(j,c.nome)}).join("")+'</div>'});
+if(total){
+ var auto=$("#hoje-auto"),manual=$("#hoje-manual");
+ auto.innerHTML='<p class="hint">Dados automáticos · atualizado às '+quando+'</p>'+html;
+ auto.hidden=false;if(manual)manual.hidden=true;
+ if(window.__paintFavs)window.__paintFavs();
+}
+/* Faixa da capa: últimos terminados (ontem+hoje) e ao vivo */
+(d.competicoes||[]).forEach(function(c){
+ (c.jogos||[]).forEach(function(j){
+  var dia=j.inicio_iso?diaLisboa(new Date(j.inicio_iso)):"";
+  if((dia===hoje||dia===ontem)&&(j.estado==="post"||j.estado==="in"))
+   strip.push({c:c.nome,j:j})})});
+strip.sort(function(a,b){return (b.j.estado==="in")-(a.j.estado==="in")||String(b.j.inicio_iso).localeCompare(String(a.j.inicio_iso))});
+if(strip.length){
+ $("#strip").innerHTML=strip.slice(0,14).map(function(x){
+  var j=x.j,wc=j.golos_casa>j.golos_fora,wf=j.golos_fora>j.golos_casa;
+  var st=j.estado==="in"?'<span class="live" style="color:var(--l)"><span class="dot"></span>'+esc(estadoJogo(j))+'</span>':esc(x.c);
+  return '<button class="scard" type="button" data-go="Hoje"><small>'+st+'</small>'
+  +'<span class="ln"><span class="'+(wc?"wn":"")+'">'+esc(curto(j.casa))+'</span><b>'+esc(j.golos_casa)+'</b></span>'
+  +'<span class="ln"><span class="'+(wf?"wn":"")+'">'+esc(curto(j.fora))+'</span><b>'+esc(j.golos_fora)+'</b></span></button>'}).join("");
+ $$("#strip [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
+}
+/* Classificação + líderes nas abas de liga */
+$$(".auto-slot").forEach(function(slot){
+ var c=porSlug[slot.dataset.slug];if(!c)return;
+ var h=standHTML(c,quando)+leadersHTML(c);
+ if(!h)return;
+ slot.innerHTML=h;
+ var manual=slot.parentElement.querySelector(".manual-slot");
+ var tab=C.find(function(x){return x.slug===c.slug});
+ if(manual&&tab&&tab.t&&c.tabela)manual.hidden=true; /* tabela manual substituída */
+ if(manual&&tab&&!tab.t&&!tab.h&&!tab.cl)manual.hidden=true; /* aba nova só com coletor */
+});
+/* Líderes da capa a partir do coletor */
+var ordem=[["eng.1","Premier League"],["esp.1","La Liga"],["ita.1","Serie A"],["ger.1","Bundesliga"],["fra.1","Ligue 1"],["por.1","Liga Portugal"],["ned.1","Eredivisie"]];
+var cards=ordem.filter(function(o){return porSlug[o[0]]&&porSlug[o[0]].tabela&&porSlug[o[0]].tabela.length})
+ .map(function(o){var r=porSlug[o[0]].tabela[0];
+  return '<button class="lcard" type="button" data-go="'+o[1]+'"><small>'+o[1]+'</small><div class="who">'+esc(curto(r.equipa))+'</div><span class="pts">'+esc(r.pts)+' pontos</span> <span class="sub2">· '+esc(r.j)+' jogos</span></button>'});
+if(cards.length){
+ var nbaCards=$$("#leaders .lcard").filter(function(b){return b.dataset.go==="NBA"}).map(function(b){return b.outerHTML}).join("");
+ $("#leaders").innerHTML=cards.join("")+nbaCards;
+ $$("#leaders [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
+}
 }).catch(function(){/* fallback: conteúdo manual já está na página */});
 })();
 capa();

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T18:55:24+00:00",
+ "atualizado_em": "2026-12-28T21:41:22+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -69,6 +69,9 @@
      "v": 11,
      "e": 5,
      "d": 1,
+     "gf": 29,
+     "ga": 15,
+     "sg": 14,
      "pts": 38
     },
     {
@@ -78,6 +81,9 @@
      "v": 10,
      "e": 4,
      "d": 3,
+     "gf": 34,
+     "ga": 22,
+     "sg": 12,
      "pts": 34
     },
     {
@@ -87,6 +93,9 @@
      "v": 10,
      "e": 3,
      "d": 4,
+     "gf": 36,
+     "ga": 11,
+     "sg": 25,
      "pts": 33
     },
     {
@@ -96,6 +105,9 @@
      "v": 8,
      "e": 6,
      "d": 3,
+     "gf": 24,
+     "ga": 17,
+     "sg": 7,
      "pts": 30
     },
     {
@@ -105,6 +117,9 @@
      "v": 7,
      "e": 7,
      "d": 3,
+     "gf": 31,
+     "ga": 23,
+     "sg": 8,
      "pts": 28
     },
     {
@@ -114,6 +129,9 @@
      "v": 7,
      "e": 6,
      "d": 4,
+     "gf": 22,
+     "ga": 14,
+     "sg": 8,
      "pts": 27
     },
     {
@@ -123,6 +141,9 @@
      "v": 6,
      "e": 8,
      "d": 3,
+     "gf": 29,
+     "ga": 17,
+     "sg": 12,
      "pts": 26
     },
     {
@@ -132,6 +153,9 @@
      "v": 8,
      "e": 2,
      "d": 7,
+     "gf": 33,
+     "ga": 30,
+     "sg": 3,
      "pts": 26
     },
     {
@@ -141,6 +165,9 @@
      "v": 6,
      "e": 7,
      "d": 4,
+     "gf": 23,
+     "ga": 17,
+     "sg": 6,
      "pts": 25
     },
     {
@@ -150,6 +177,9 @@
      "v": 7,
      "e": 4,
      "d": 6,
+     "gf": 26,
+     "ga": 23,
+     "sg": 3,
      "pts": 25
     },
     {
@@ -159,6 +189,9 @@
      "v": 6,
      "e": 5,
      "d": 6,
+     "gf": 18,
+     "ga": 17,
+     "sg": 1,
      "pts": 23
     },
     {
@@ -168,6 +201,9 @@
      "v": 6,
      "e": 5,
      "d": 6,
+     "gf": 22,
+     "ga": 23,
+     "sg": -1,
      "pts": 23
     },
     {
@@ -177,6 +213,9 @@
      "v": 4,
      "e": 6,
      "d": 7,
+     "gf": 17,
+     "ga": 23,
+     "sg": -6,
      "pts": 18
     },
     {
@@ -186,6 +225,9 @@
      "v": 4,
      "e": 6,
      "d": 7,
+     "gf": 18,
+     "ga": 25,
+     "sg": -7,
      "pts": 18
     },
     {
@@ -195,6 +237,9 @@
      "v": 4,
      "e": 5,
      "d": 8,
+     "gf": 16,
+     "ga": 25,
+     "sg": -9,
      "pts": 17
     },
     {
@@ -204,6 +249,9 @@
      "v": 5,
      "e": 1,
      "d": 11,
+     "gf": 18,
+     "ga": 37,
+     "sg": -19,
      "pts": 16
     },
     {
@@ -213,6 +261,9 @@
      "v": 3,
      "e": 5,
      "d": 9,
+     "gf": 23,
+     "ga": 35,
+     "sg": -12,
      "pts": 14
     },
     {
@@ -222,6 +273,9 @@
      "v": 2,
      "e": 7,
      "d": 8,
+     "gf": 15,
+     "ga": 27,
+     "sg": -12,
      "pts": 13
     },
     {
@@ -231,6 +285,9 @@
      "v": 3,
      "e": 4,
      "d": 10,
+     "gf": 23,
+     "ga": 39,
+     "sg": -16,
      "pts": 13
     },
     {
@@ -240,7 +297,134 @@
      "v": 3,
      "e": 4,
      "d": 10,
+     "gf": 18,
+     "ga": 35,
+     "sg": -17,
      "pts": 13
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Erling Haaland",
+     "equipa": "Manchester City",
+     "valor": 16,
+     "jogos": 17
+    },
+    {
+     "jogador": "Nicolas Jackson",
+     "equipa": "Aston Villa",
+     "valor": 10,
+     "jogos": 16
+    },
+    {
+     "jogador": "Dominic Calvert-Lewin",
+     "equipa": "Leeds United",
+     "valor": 9,
+     "jogos": 17
+    },
+    {
+     "jogador": "Harvey Barnes",
+     "equipa": "Newcastle United",
+     "valor": 8,
+     "jogos": 17
+    },
+    {
+     "jogador": "Alysson",
+     "equipa": "Aston Villa",
+     "valor": 8,
+     "jogos": 15
+    },
+    {
+     "jogador": "João Pedro",
+     "equipa": "Chelsea",
+     "valor": 8,
+     "jogos": 8
+    },
+    {
+     "jogador": "Thierno Barry",
+     "equipa": "Everton",
+     "valor": 7,
+     "jogos": 17
+    },
+    {
+     "jogador": "Kai Havertz",
+     "equipa": "Arsenal",
+     "valor": 7,
+     "jogos": 17
+    },
+    {
+     "jogador": "Bruno Fernandes",
+     "equipa": "Manchester United",
+     "valor": 7,
+     "jogos": 16
+    },
+    {
+     "jogador": "Alexander Isak",
+     "equipa": "Liverpool",
+     "valor": 7,
+     "jogos": 16
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Johan Manzambi",
+     "equipa": "Aston Villa",
+     "valor": 8,
+     "jogos": 14
+    },
+    {
+     "jogador": "Maxim De Cuyper",
+     "equipa": "Brighton & Hove Albion",
+     "valor": 6,
+     "jogos": 17
+    },
+    {
+     "jogador": "Florian Wirtz",
+     "equipa": "Liverpool",
+     "valor": 6,
+     "jogos": 17
+    },
+    {
+     "jogador": "Josko Gvardiol",
+     "equipa": "Manchester City",
+     "valor": 6,
+     "jogos": 17
+    },
+    {
+     "jogador": "Declan Rice",
+     "equipa": "Arsenal",
+     "valor": 6,
+     "jogos": 16
+    },
+    {
+     "jogador": "Evanilson",
+     "equipa": "AFC Bournemouth",
+     "valor": 5,
+     "jogos": 17
+    },
+    {
+     "jogador": "John McGinn",
+     "equipa": "Aston Villa",
+     "valor": 5,
+     "jogos": 17
+    },
+    {
+     "jogador": "Pedro Neto",
+     "equipa": "Chelsea",
+     "valor": 5,
+     "jogos": 17
+    },
+    {
+     "jogador": "Bruno Fernandes",
+     "equipa": "Manchester United",
+     "valor": 5,
+     "jogos": 16
+    },
+    {
+     "jogador": "Bradley Barcola",
+     "equipa": "Liverpool",
+     "valor": 5,
+     "jogos": 13
     }
    ]
   },
@@ -256,6 +440,9 @@
      "v": 17,
      "e": 0,
      "d": 1,
+     "gf": 71,
+     "ga": 18,
+     "sg": 53,
      "pts": 51
     },
     {
@@ -265,6 +452,9 @@
      "v": 14,
      "e": 1,
      "d": 3,
+     "gf": 47,
+     "ga": 14,
+     "sg": 33,
      "pts": 43
     },
     {
@@ -274,6 +464,9 @@
      "v": 12,
      "e": 2,
      "d": 4,
+     "gf": 39,
+     "ga": 22,
+     "sg": 17,
      "pts": 38
     },
     {
@@ -283,6 +476,9 @@
      "v": 9,
      "e": 4,
      "d": 4,
+     "gf": 29,
+     "ga": 25,
+     "sg": 4,
      "pts": 31
     },
     {
@@ -292,6 +488,9 @@
      "v": 8,
      "e": 5,
      "d": 4,
+     "gf": 32,
+     "ga": 23,
+     "sg": 9,
      "pts": 29
     },
     {
@@ -301,6 +500,9 @@
      "v": 7,
      "e": 6,
      "d": 4,
+     "gf": 28,
+     "ga": 18,
+     "sg": 10,
      "pts": 27
     },
     {
@@ -310,6 +512,9 @@
      "v": 8,
      "e": 3,
      "d": 6,
+     "gf": 29,
+     "ga": 21,
+     "sg": 8,
      "pts": 27
     },
     {
@@ -319,6 +524,9 @@
      "v": 8,
      "e": 1,
      "d": 9,
+     "gf": 28,
+     "ga": 37,
+     "sg": -9,
      "pts": 25
     },
     {
@@ -328,6 +536,9 @@
      "v": 6,
      "e": 6,
      "d": 5,
+     "gf": 27,
+     "ga": 24,
+     "sg": 3,
      "pts": 24
     },
     {
@@ -337,6 +548,9 @@
      "v": 5,
      "e": 6,
      "d": 6,
+     "gf": 19,
+     "ga": 17,
+     "sg": 2,
      "pts": 21
     },
     {
@@ -346,6 +560,9 @@
      "v": 6,
      "e": 3,
      "d": 8,
+     "gf": 21,
+     "ga": 32,
+     "sg": -11,
      "pts": 21
     },
     {
@@ -355,6 +572,9 @@
      "v": 6,
      "e": 3,
      "d": 8,
+     "gf": 25,
+     "ga": 40,
+     "sg": -15,
      "pts": 21
     },
     {
@@ -364,6 +584,9 @@
      "v": 4,
      "e": 7,
      "d": 6,
+     "gf": 20,
+     "ga": 27,
+     "sg": -7,
      "pts": 19
     },
     {
@@ -373,6 +596,9 @@
      "v": 5,
      "e": 4,
      "d": 8,
+     "gf": 17,
+     "ga": 32,
+     "sg": -15,
      "pts": 19
     },
     {
@@ -382,6 +608,9 @@
      "v": 4,
      "e": 5,
      "d": 8,
+     "gf": 15,
+     "ga": 25,
+     "sg": -10,
      "pts": 17
     },
     {
@@ -391,6 +620,9 @@
      "v": 4,
      "e": 4,
      "d": 9,
+     "gf": 9,
+     "ga": 26,
+     "sg": -17,
      "pts": 16
     },
     {
@@ -400,6 +632,9 @@
      "v": 2,
      "e": 8,
      "d": 7,
+     "gf": 14,
+     "ga": 21,
+     "sg": -7,
      "pts": 14
     },
     {
@@ -409,6 +644,9 @@
      "v": 2,
      "e": 7,
      "d": 8,
+     "gf": 22,
+     "ga": 31,
+     "sg": -9,
      "pts": 13
     },
     {
@@ -418,6 +656,9 @@
      "v": 2,
      "e": 6,
      "d": 9,
+     "gf": 17,
+     "ga": 28,
+     "sg": -11,
      "pts": 12
     },
     {
@@ -427,7 +668,134 @@
      "v": 0,
      "e": 5,
      "d": 12,
+     "gf": 15,
+     "ga": 43,
+     "sg": -28,
      "pts": 5
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Raphinha",
+     "equipa": "Barcelona",
+     "valor": 24,
+     "jogos": 17
+    },
+    {
+     "jogador": "Kylian Mbappé",
+     "equipa": "Real Madrid",
+     "valor": 17,
+     "jogos": 18
+    },
+    {
+     "jogador": "Yassir Zabiri",
+     "equipa": "Racing Santander",
+     "valor": 13,
+     "jogos": 17
+    },
+    {
+     "jogador": "Lamine Yamal",
+     "equipa": "Barcelona",
+     "valor": 12,
+     "jogos": 15
+    },
+    {
+     "jogador": "Ante Budimir",
+     "equipa": "Osasuna",
+     "valor": 10,
+     "jogos": 17
+    },
+    {
+     "jogador": "Fermín López",
+     "equipa": "Barcelona",
+     "valor": 10,
+     "jogos": 15
+    },
+    {
+     "jogador": "Roberto Fernández",
+     "equipa": "Espanyol",
+     "valor": 9,
+     "jogos": 17
+    },
+    {
+     "jogador": "Adrián Niño",
+     "equipa": "Málaga",
+     "valor": 9,
+     "jogos": 13
+    },
+    {
+     "jogador": "Alejandro Grimaldo",
+     "equipa": "Atlético Madrid",
+     "valor": 8,
+     "jogos": 17
+    },
+    {
+     "jogador": "Georges Mikautadze",
+     "equipa": "Villarreal",
+     "valor": 8,
+     "jogos": 17
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Lamine Yamal",
+     "equipa": "Barcelona",
+     "valor": 11,
+     "jogos": 15
+    },
+    {
+     "jogador": "Arda Güler",
+     "equipa": "Real Madrid",
+     "valor": 8,
+     "jogos": 18
+    },
+    {
+     "jogador": "Javi Hernandez",
+     "equipa": "Espanyol",
+     "valor": 7,
+     "jogos": 17
+    },
+    {
+     "jogador": "Alberto Moleiro",
+     "equipa": "Villarreal",
+     "valor": 7,
+     "jogos": 17
+    },
+    {
+     "jogador": "Jude Bellingham",
+     "equipa": "Real Madrid",
+     "valor": 6,
+     "jogos": 17
+    },
+    {
+     "jogador": "Ángel Pérez",
+     "equipa": "Alavés",
+     "valor": 6,
+     "jogos": 16
+    },
+    {
+     "jogador": "Álex Berenguer",
+     "equipa": "Athletic Club",
+     "valor": 6,
+     "jogos": 16
+    },
+    {
+     "jogador": "Fermín López",
+     "equipa": "Barcelona",
+     "valor": 6,
+     "jogos": 15
+    },
+    {
+     "jogador": "Julián Álvarez",
+     "equipa": "Atlético Madrid",
+     "valor": 6,
+     "jogos": 12
+    },
+    {
+     "jogador": "Iñigo Vicente",
+     "equipa": "Racing Santander",
+     "valor": 5,
+     "jogos": 17
     }
    ]
   },
@@ -443,6 +811,9 @@
      "v": 13,
      "e": 3,
      "d": 0,
+     "gf": 40,
+     "ga": 15,
+     "sg": 25,
      "pts": 42
     },
     {
@@ -452,6 +823,9 @@
      "v": 11,
      "e": 4,
      "d": 1,
+     "gf": 48,
+     "ga": 25,
+     "sg": 23,
      "pts": 37
     },
     {
@@ -461,6 +835,9 @@
      "v": 10,
      "e": 5,
      "d": 1,
+     "gf": 32,
+     "ga": 16,
+     "sg": 16,
      "pts": 35
     },
     {
@@ -470,6 +847,9 @@
      "v": 10,
      "e": 3,
      "d": 3,
+     "gf": 41,
+     "ga": 17,
+     "sg": 24,
      "pts": 33
     },
     {
@@ -479,6 +859,9 @@
      "v": 10,
      "e": 3,
      "d": 3,
+     "gf": 26,
+     "ga": 14,
+     "sg": 12,
      "pts": 33
     },
     {
@@ -488,6 +871,9 @@
      "v": 8,
      "e": 3,
      "d": 5,
+     "gf": 27,
+     "ga": 17,
+     "sg": 10,
      "pts": 27
     },
     {
@@ -497,6 +883,9 @@
      "v": 8,
      "e": 3,
      "d": 5,
+     "gf": 37,
+     "ga": 32,
+     "sg": 5,
      "pts": 27
     },
     {
@@ -506,6 +895,9 @@
      "v": 7,
      "e": 4,
      "d": 5,
+     "gf": 22,
+     "ga": 18,
+     "sg": 4,
      "pts": 25
     },
     {
@@ -515,6 +907,9 @@
      "v": 6,
      "e": 5,
      "d": 5,
+     "gf": 30,
+     "ga": 29,
+     "sg": 1,
      "pts": 23
     },
     {
@@ -524,6 +919,9 @@
      "v": 5,
      "e": 6,
      "d": 5,
+     "gf": 22,
+     "ga": 18,
+     "sg": 4,
      "pts": 21
     },
     {
@@ -533,6 +931,9 @@
      "v": 5,
      "e": 4,
      "d": 7,
+     "gf": 22,
+     "ga": 25,
+     "sg": -3,
      "pts": 19
     },
     {
@@ -542,6 +943,9 @@
      "v": 6,
      "e": 1,
      "d": 9,
+     "gf": 26,
+     "ga": 31,
+     "sg": -5,
      "pts": 19
     },
     {
@@ -551,6 +955,9 @@
      "v": 5,
      "e": 2,
      "d": 9,
+     "gf": 11,
+     "ga": 22,
+     "sg": -11,
      "pts": 17
     },
     {
@@ -560,6 +967,9 @@
      "v": 5,
      "e": 2,
      "d": 9,
+     "gf": 15,
+     "ga": 27,
+     "sg": -12,
      "pts": 17
     },
     {
@@ -569,6 +979,9 @@
      "v": 4,
      "e": 3,
      "d": 9,
+     "gf": 22,
+     "ga": 34,
+     "sg": -12,
      "pts": 15
     },
     {
@@ -578,6 +991,9 @@
      "v": 4,
      "e": 1,
      "d": 11,
+     "gf": 15,
+     "ga": 33,
+     "sg": -18,
      "pts": 13
     },
     {
@@ -587,6 +1003,9 @@
      "v": 3,
      "e": 3,
      "d": 10,
+     "gf": 21,
+     "ga": 34,
+     "sg": -13,
      "pts": 12
     },
     {
@@ -596,6 +1015,9 @@
      "v": 3,
      "e": 3,
      "d": 10,
+     "gf": 18,
+     "ga": 33,
+     "sg": -15,
      "pts": 12
     },
     {
@@ -605,6 +1027,9 @@
      "v": 3,
      "e": 2,
      "d": 11,
+     "gf": 11,
+     "ga": 28,
+     "sg": -17,
      "pts": 11
     },
     {
@@ -614,7 +1039,134 @@
      "v": 3,
      "e": 2,
      "d": 11,
+     "gf": 12,
+     "ga": 30,
+     "sg": -18,
      "pts": 11
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Donyell Malen",
+     "equipa": "AS Roma",
+     "valor": 14,
+     "jogos": 15
+    },
+    {
+     "jogador": "Gustavo Varela",
+     "equipa": "Monza",
+     "valor": 13,
+     "jogos": 15
+    },
+    {
+     "jogador": "Nikola Krstovic",
+     "equipa": "Atalanta",
+     "valor": 11,
+     "jogos": 16
+    },
+    {
+     "jogador": "Marcus Thuram",
+     "equipa": "Internazionale",
+     "valor": 10,
+     "jogos": 14
+    },
+    {
+     "jogador": "Pio Esposito",
+     "equipa": "Internazionale",
+     "valor": 9,
+     "jogos": 16
+    },
+    {
+     "jogador": "Antonio Raimondo",
+     "equipa": "Frosinone",
+     "valor": 9,
+     "jogos": 13
+    },
+    {
+     "jogador": "Tasos Douvikas",
+     "equipa": "Como",
+     "valor": 7,
+     "jogos": 16
+    },
+    {
+     "jogador": "Mateo Pellegrino",
+     "equipa": "Fiorentina",
+     "valor": 7,
+     "jogos": 16
+    },
+    {
+     "jogador": "Tijjani Noslin",
+     "equipa": "Lazio",
+     "valor": 7,
+     "jogos": 15
+    },
+    {
+     "jogador": "Christian Pulisic",
+     "equipa": "AC Milan",
+     "valor": 7,
+     "jogos": 13
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Nicola Zalewski",
+     "equipa": "Atalanta",
+     "valor": 8,
+     "jogos": 14
+    },
+    {
+     "jogador": "Mattia Zaccagni",
+     "equipa": "Lazio",
+     "valor": 7,
+     "jogos": 14
+    },
+    {
+     "jogador": "Juan Miranda",
+     "equipa": "Bologna",
+     "valor": 6,
+     "jogos": 13
+    },
+    {
+     "jogador": "Adrien Rabiot",
+     "equipa": "AC Milan",
+     "valor": 6,
+     "jogos": 12
+    },
+    {
+     "jogador": "Federico Dimarco",
+     "equipa": "Internazionale",
+     "valor": 5,
+     "jogos": 16
+    },
+    {
+     "jogador": "Nico Paz",
+     "equipa": "Como",
+     "valor": 5,
+     "jogos": 15
+    },
+    {
+     "jogador": "Tijjani Noslin",
+     "equipa": "Lazio",
+     "valor": 5,
+     "jogos": 15
+    },
+    {
+     "jogador": "Gvidas Gineitis",
+     "equipa": "Torino",
+     "valor": 5,
+     "jogos": 15
+    },
+    {
+     "jogador": "Farès Ghedjemis",
+     "equipa": "Frosinone",
+     "valor": 5,
+     "jogos": 14
+    },
+    {
+     "jogador": "Alessio Zerbin",
+     "equipa": "Frosinone",
+     "valor": 5,
+     "jogos": 14
     }
    ]
   },
@@ -630,6 +1182,9 @@
      "v": 10,
      "e": 1,
      "d": 3,
+     "gf": 36,
+     "ga": 20,
+     "sg": 16,
      "pts": 31
     },
     {
@@ -639,6 +1194,9 @@
      "v": 9,
      "e": 3,
      "d": 2,
+     "gf": 30,
+     "ga": 15,
+     "sg": 15,
      "pts": 30
     },
     {
@@ -648,6 +1206,9 @@
      "v": 9,
      "e": 3,
      "d": 2,
+     "gf": 23,
+     "ga": 13,
+     "sg": 10,
      "pts": 30
     },
     {
@@ -657,6 +1218,9 @@
      "v": 8,
      "e": 5,
      "d": 1,
+     "gf": 34,
+     "ga": 13,
+     "sg": 21,
      "pts": 29
     },
     {
@@ -666,6 +1230,9 @@
      "v": 8,
      "e": 1,
      "d": 5,
+     "gf": 38,
+     "ga": 23,
+     "sg": 15,
      "pts": 25
     },
     {
@@ -675,6 +1242,9 @@
      "v": 6,
      "e": 3,
      "d": 5,
+     "gf": 34,
+     "ga": 27,
+     "sg": 7,
      "pts": 21
     },
     {
@@ -684,6 +1254,9 @@
      "v": 6,
      "e": 2,
      "d": 6,
+     "gf": 27,
+     "ga": 28,
+     "sg": -1,
      "pts": 20
     },
     {
@@ -693,6 +1266,9 @@
      "v": 5,
      "e": 5,
      "d": 4,
+     "gf": 23,
+     "ga": 29,
+     "sg": -6,
      "pts": 20
     },
     {
@@ -702,6 +1278,9 @@
      "v": 6,
      "e": 1,
      "d": 7,
+     "gf": 25,
+     "ga": 25,
+     "sg": 0,
      "pts": 19
     },
     {
@@ -711,6 +1290,9 @@
      "v": 5,
      "e": 4,
      "d": 5,
+     "gf": 25,
+     "ga": 25,
+     "sg": 0,
      "pts": 19
     },
     {
@@ -720,6 +1302,9 @@
      "v": 4,
      "e": 5,
      "d": 5,
+     "gf": 22,
+     "ga": 20,
+     "sg": 2,
      "pts": 17
     },
     {
@@ -729,6 +1314,9 @@
      "v": 5,
      "e": 2,
      "d": 7,
+     "gf": 27,
+     "ga": 30,
+     "sg": -3,
      "pts": 17
     },
     {
@@ -738,6 +1326,9 @@
      "v": 5,
      "e": 2,
      "d": 7,
+     "gf": 22,
+     "ga": 25,
+     "sg": -3,
      "pts": 17
     },
     {
@@ -747,6 +1338,9 @@
      "v": 5,
      "e": 2,
      "d": 7,
+     "gf": 14,
+     "ga": 29,
+     "sg": -15,
      "pts": 17
     },
     {
@@ -756,6 +1350,9 @@
      "v": 3,
      "e": 4,
      "d": 7,
+     "gf": 19,
+     "ga": 24,
+     "sg": -5,
      "pts": 13
     },
     {
@@ -765,6 +1362,9 @@
      "v": 3,
      "e": 4,
      "d": 7,
+     "gf": 11,
+     "ga": 22,
+     "sg": -11,
      "pts": 13
     },
     {
@@ -774,6 +1374,9 @@
      "v": 1,
      "e": 4,
      "d": 9,
+     "gf": 12,
+     "ga": 37,
+     "sg": -25,
      "pts": 7
     },
     {
@@ -783,7 +1386,134 @@
      "v": 1,
      "e": 3,
      "d": 10,
+     "gf": 19,
+     "ga": 36,
+     "sg": -17,
      "pts": 6
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Patrik Schick",
+     "equipa": "Bayer Leverkusen",
+     "valor": 14,
+     "jogos": 13
+    },
+    {
+     "jogador": "Niclas Füllkrug",
+     "equipa": "Werder Bremen",
+     "valor": 11,
+     "jogos": 14
+    },
+    {
+     "jogador": "Phillip Tietz",
+     "equipa": "Mainz",
+     "valor": 9,
+     "jogos": 14
+    },
+    {
+     "jogador": "Igor Matanovic",
+     "equipa": "SC Freiburg",
+     "valor": 8,
+     "jogos": 14
+    },
+    {
+     "jogador": "Younes Ebnoutalib",
+     "equipa": "Eintracht Frankfurt",
+     "valor": 8,
+     "jogos": 14
+    },
+    {
+     "jogador": "Michael Gregoritsch",
+     "equipa": "FC Augsburg",
+     "valor": 8,
+     "jogos": 13
+    },
+    {
+     "jogador": "Christopher Nkunku",
+     "equipa": "RB Leipzig",
+     "valor": 8,
+     "jogos": 12
+    },
+    {
+     "jogador": "Felix Nmecha",
+     "equipa": "Borussia Dortmund",
+     "valor": 7,
+     "jogos": 13
+    },
+    {
+     "jogador": "Said El Mala",
+     "equipa": "FC Cologne",
+     "valor": 7,
+     "jogos": 13
+    },
+    {
+     "jogador": "Yuito Suzuki",
+     "equipa": "SC Freiburg",
+     "valor": 7,
+     "jogos": 13
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Antonio Nusa",
+     "equipa": "RB Leipzig",
+     "valor": 8,
+     "jogos": 14
+    },
+    {
+     "jogador": "Harry Kane",
+     "equipa": "Bayern Munich",
+     "valor": 8,
+     "jogos": 10
+    },
+    {
+     "jogador": "Fabian Rieder",
+     "equipa": "FC Augsburg",
+     "valor": 6,
+     "jogos": 14
+    },
+    {
+     "jogador": "Marco Grüll",
+     "equipa": "Werder Bremen",
+     "valor": 6,
+     "jogos": 12
+    },
+    {
+     "jogador": "Ibrahim Maza",
+     "equipa": "Bayer Leverkusen",
+     "valor": 5,
+     "jogos": 13
+    },
+    {
+     "jogador": "Albert Grønbaek",
+     "equipa": "Hamburg SV",
+     "valor": 5,
+     "jogos": 13
+    },
+    {
+     "jogador": "Brajan Gruda",
+     "equipa": "RB Leipzig",
+     "valor": 5,
+     "jogos": 12
+    },
+    {
+     "jogador": "Aleix García",
+     "equipa": "Bayer Leverkusen",
+     "valor": 4,
+     "jogos": 14
+    },
+    {
+     "jogador": "Miguel Gutiérrez",
+     "equipa": "Bayer Leverkusen",
+     "valor": 4,
+     "jogos": 14
+    },
+    {
+     "jogador": "Lukas Petkov",
+     "equipa": "SV Elversberg",
+     "valor": 4,
+     "jogos": 14
     }
    ]
   },
@@ -799,6 +1529,9 @@
      "v": 11,
      "e": 2,
      "d": 1,
+     "gf": 31,
+     "ga": 12,
+     "sg": 19,
      "pts": 35
     },
     {
@@ -808,6 +1541,9 @@
      "v": 9,
      "e": 0,
      "d": 5,
+     "gf": 29,
+     "ga": 18,
+     "sg": 11,
      "pts": 27
     },
     {
@@ -817,6 +1553,9 @@
      "v": 7,
      "e": 3,
      "d": 4,
+     "gf": 21,
+     "ga": 13,
+     "sg": 8,
      "pts": 24
     },
     {
@@ -826,6 +1565,9 @@
      "v": 7,
      "e": 2,
      "d": 5,
+     "gf": 20,
+     "ga": 15,
+     "sg": 5,
      "pts": 23
     },
     {
@@ -835,6 +1577,9 @@
      "v": 6,
      "e": 5,
      "d": 3,
+     "gf": 21,
+     "ga": 18,
+     "sg": 3,
      "pts": 23
     },
     {
@@ -844,6 +1589,9 @@
      "v": 7,
      "e": 2,
      "d": 5,
+     "gf": 32,
+     "ga": 30,
+     "sg": 2,
      "pts": 23
     },
     {
@@ -853,6 +1601,9 @@
      "v": 6,
      "e": 4,
      "d": 4,
+     "gf": 16,
+     "ga": 13,
+     "sg": 3,
      "pts": 22
     },
     {
@@ -862,6 +1613,9 @@
      "v": 6,
      "e": 4,
      "d": 4,
+     "gf": 14,
+     "ga": 11,
+     "sg": 3,
      "pts": 22
     },
     {
@@ -871,6 +1625,9 @@
      "v": 6,
      "e": 3,
      "d": 5,
+     "gf": 23,
+     "ga": 17,
+     "sg": 6,
      "pts": 21
     },
     {
@@ -880,6 +1637,9 @@
      "v": 6,
      "e": 2,
      "d": 6,
+     "gf": 25,
+     "ga": 20,
+     "sg": 5,
      "pts": 20
     },
     {
@@ -889,6 +1649,9 @@
      "v": 6,
      "e": 2,
      "d": 6,
+     "gf": 22,
+     "ga": 19,
+     "sg": 3,
      "pts": 20
     },
     {
@@ -898,6 +1661,9 @@
      "v": 4,
      "e": 6,
      "d": 4,
+     "gf": 20,
+     "ga": 20,
+     "sg": 0,
      "pts": 18
     },
     {
@@ -907,6 +1673,9 @@
      "v": 3,
      "e": 6,
      "d": 5,
+     "gf": 17,
+     "ga": 24,
+     "sg": -7,
      "pts": 15
     },
     {
@@ -916,6 +1685,9 @@
      "v": 4,
      "e": 2,
      "d": 8,
+     "gf": 13,
+     "ga": 24,
+     "sg": -11,
      "pts": 14
     },
     {
@@ -925,6 +1697,9 @@
      "v": 4,
      "e": 1,
      "d": 9,
+     "gf": 21,
+     "ga": 27,
+     "sg": -6,
      "pts": 13
     },
     {
@@ -934,6 +1709,9 @@
      "v": 3,
      "e": 4,
      "d": 7,
+     "gf": 16,
+     "ga": 29,
+     "sg": -13,
      "pts": 13
     },
     {
@@ -943,6 +1721,9 @@
      "v": 3,
      "e": 2,
      "d": 9,
+     "gf": 13,
+     "ga": 30,
+     "sg": -17,
      "pts": 11
     },
     {
@@ -952,7 +1733,134 @@
      "v": 2,
      "e": 2,
      "d": 10,
+     "gf": 14,
+     "ga": 28,
+     "sg": -14,
      "pts": 8
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Esteban Lepaul",
+     "equipa": "Stade Rennais",
+     "valor": 12,
+     "jogos": 11
+    },
+    {
+     "jogador": "Amine Gouiri",
+     "equipa": "Marseille",
+     "valor": 11,
+     "jogos": 14
+    },
+    {
+     "jogador": "Lassine Sinayoko",
+     "equipa": "Paris FC",
+     "valor": 9,
+     "jogos": 13
+    },
+    {
+     "jogador": "Elye Wahi",
+     "equipa": "Nice",
+     "valor": 9,
+     "jogos": 13
+    },
+    {
+     "jogador": "Cameron Archer",
+     "equipa": "AJ Auxerre",
+     "valor": 7,
+     "jogos": 12
+    },
+    {
+     "jogador": "Boulaye Dia",
+     "equipa": "Stade Rennais",
+     "valor": 7,
+     "jogos": 12
+    },
+    {
+     "jogador": "Ludovic Ajorque",
+     "equipa": "Brest",
+     "valor": 6,
+     "jogos": 14
+    },
+    {
+     "jogador": "Louis Mafouta",
+     "equipa": "Le Mans",
+     "valor": 6,
+     "jogos": 14
+    },
+    {
+     "jogador": "Josh Maja",
+     "equipa": "Le Havre AC",
+     "valor": 6,
+     "jogos": 14
+    },
+    {
+     "jogador": "Ferran Torres",
+     "equipa": "Paris Saint-Germain",
+     "valor": 6,
+     "jogos": 14
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Florian Thauvin",
+     "equipa": "Lens",
+     "valor": 9,
+     "jogos": 14
+    },
+    {
+     "jogador": "Cristian Cásseres Jr.",
+     "equipa": "Toulouse",
+     "valor": 6,
+     "jogos": 14
+    },
+    {
+     "jogador": "Mahamadou Nagida",
+     "equipa": "Stade Rennais",
+     "valor": 5,
+     "jogos": 14
+    },
+    {
+     "jogador": "Lassine Sinayoko",
+     "equipa": "Paris FC",
+     "valor": 5,
+     "jogos": 13
+    },
+    {
+     "jogador": "Amine Gouiri",
+     "equipa": "Marseille",
+     "valor": 4,
+     "jogos": 14
+    },
+    {
+     "jogador": "Jonathan Clauss",
+     "equipa": "Nice",
+     "valor": 4,
+     "jogos": 14
+    },
+    {
+     "jogador": "Gessime Yassine",
+     "equipa": "Strasbourg",
+     "valor": 4,
+     "jogos": 14
+    },
+    {
+     "jogador": "Corentin Tolisso",
+     "equipa": "Lyon",
+     "valor": 4,
+     "jogos": 14
+    },
+    {
+     "jogador": "Zachary Athekame",
+     "equipa": "Lyon",
+     "valor": 3,
+     "jogos": 14
+    },
+    {
+     "jogador": "Branco van den Boomen",
+     "equipa": "Angers",
+     "valor": 3,
+     "jogos": 14
     }
    ]
   },
@@ -968,6 +1876,9 @@
      "v": 13,
      "e": 2,
      "d": 2,
+     "gf": 55,
+     "ga": 18,
+     "sg": 37,
      "pts": 41
     },
     {
@@ -977,6 +1888,9 @@
      "v": 10,
      "e": 6,
      "d": 1,
+     "gf": 42,
+     "ga": 17,
+     "sg": 25,
      "pts": 36
     },
     {
@@ -986,6 +1900,9 @@
      "v": 10,
      "e": 4,
      "d": 3,
+     "gf": 34,
+     "ga": 19,
+     "sg": 15,
      "pts": 34
     },
     {
@@ -995,6 +1912,9 @@
      "v": 10,
      "e": 3,
      "d": 3,
+     "gf": 39,
+     "ga": 17,
+     "sg": 22,
      "pts": 33
     },
     {
@@ -1004,6 +1924,9 @@
      "v": 9,
      "e": 3,
      "d": 5,
+     "gf": 34,
+     "ga": 22,
+     "sg": 12,
      "pts": 30
     },
     {
@@ -1013,6 +1936,9 @@
      "v": 7,
      "e": 5,
      "d": 5,
+     "gf": 45,
+     "ga": 32,
+     "sg": 13,
      "pts": 26
     },
     {
@@ -1022,6 +1948,9 @@
      "v": 6,
      "e": 6,
      "d": 5,
+     "gf": 23,
+     "ga": 25,
+     "sg": -2,
      "pts": 24
     },
     {
@@ -1031,6 +1960,9 @@
      "v": 6,
      "e": 5,
      "d": 6,
+     "gf": 28,
+     "ga": 26,
+     "sg": 2,
      "pts": 23
     },
     {
@@ -1040,6 +1972,9 @@
      "v": 6,
      "e": 5,
      "d": 6,
+     "gf": 40,
+     "ga": 39,
+     "sg": 1,
      "pts": 23
     },
     {
@@ -1049,6 +1984,9 @@
      "v": 5,
      "e": 6,
      "d": 6,
+     "gf": 27,
+     "ga": 37,
+     "sg": -10,
      "pts": 21
     },
     {
@@ -1058,6 +1996,9 @@
      "v": 6,
      "e": 2,
      "d": 8,
+     "gf": 23,
+     "ga": 34,
+     "sg": -11,
      "pts": 20
     },
     {
@@ -1067,6 +2008,9 @@
      "v": 5,
      "e": 4,
      "d": 8,
+     "gf": 33,
+     "ga": 37,
+     "sg": -4,
      "pts": 19
     },
     {
@@ -1076,6 +2020,9 @@
      "v": 5,
      "e": 4,
      "d": 8,
+     "gf": 28,
+     "ga": 44,
+     "sg": -16,
      "pts": 19
     },
     {
@@ -1085,6 +2032,9 @@
      "v": 4,
      "e": 5,
      "d": 8,
+     "gf": 17,
+     "ga": 29,
+     "sg": -12,
      "pts": 17
     },
     {
@@ -1094,6 +2044,9 @@
      "v": 4,
      "e": 4,
      "d": 8,
+     "gf": 26,
+     "ga": 40,
+     "sg": -14,
      "pts": 16
     },
     {
@@ -1103,6 +2056,9 @@
      "v": 3,
      "e": 5,
      "d": 9,
+     "gf": 23,
+     "ga": 34,
+     "sg": -11,
      "pts": 14
     },
     {
@@ -1112,6 +2068,9 @@
      "v": 2,
      "e": 4,
      "d": 10,
+     "gf": 19,
+     "ga": 35,
+     "sg": -16,
      "pts": 10
     },
     {
@@ -1121,7 +2080,134 @@
      "v": 1,
      "e": 5,
      "d": 11,
+     "gf": 14,
+     "ga": 45,
+     "sg": -31,
      "pts": 8
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Thom Van Bergen",
+     "equipa": "FC Groningen",
+     "valor": 13,
+     "jogos": 17
+    },
+    {
+     "jogador": "Brynjólfur Willumsson",
+     "equipa": "FC Groningen",
+     "valor": 12,
+     "jogos": 17
+    },
+    {
+     "jogador": "Sven Mijnans",
+     "equipa": "PSV Eindhoven",
+     "valor": 10,
+     "jogos": 13
+    },
+    {
+     "jogador": "Sören Tengstedt",
+     "equipa": "Go Ahead Eagles",
+     "valor": 9,
+     "jogos": 17
+    },
+    {
+     "jogador": "Milan Zonneveld",
+     "equipa": "Sparta Rotterdam",
+     "valor": 9,
+     "jogos": 16
+    },
+    {
+     "jogador": "Julian Brandt",
+     "equipa": "Ajax Amsterdam",
+     "valor": 9,
+     "jogos": 16
+    },
+    {
+     "jogador": "Tolu Arokodare",
+     "equipa": "Ajax Amsterdam",
+     "valor": 9,
+     "jogos": 16
+    },
+    {
+     "jogador": "Wout Weghorst",
+     "equipa": "FC Twente",
+     "valor": 9,
+     "jogos": 15
+    },
+    {
+     "jogador": "Rafik El Arguioui",
+     "equipa": "SC Cambuur",
+     "valor": 8,
+     "jogos": 17
+    },
+    {
+     "jogador": "Mexx Meerdink",
+     "equipa": "AZ Alkmaar",
+     "valor": 8,
+     "jogos": 17
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Oscar Gloukh",
+     "equipa": "Ajax Amsterdam",
+     "valor": 9,
+     "jogos": 17
+    },
+    {
+     "jogador": "Sondre Ørjasaeter",
+     "equipa": "FC Twente",
+     "valor": 9,
+     "jogos": 15
+    },
+    {
+     "jogador": "Irakli Yegoian",
+     "equipa": "Excelsior",
+     "valor": 7,
+     "jogos": 16
+    },
+    {
+     "jogador": "Givairo Read",
+     "equipa": "Feyenoord Rotterdam",
+     "valor": 6,
+     "jogos": 17
+    },
+    {
+     "jogador": "Levi Smans",
+     "equipa": "Heerenveen",
+     "valor": 6,
+     "jogos": 14
+    },
+    {
+     "jogador": "Thom Van Bergen",
+     "equipa": "FC Groningen",
+     "valor": 5,
+     "jogos": 17
+    },
+    {
+     "jogador": "Jacob Trenskow",
+     "equipa": "Heerenveen",
+     "valor": 5,
+     "jogos": 17
+    },
+    {
+     "jogador": "Rafik El Arguioui",
+     "equipa": "SC Cambuur",
+     "valor": 5,
+     "jogos": 17
+    },
+    {
+     "jogador": "Mathis Suray",
+     "equipa": "Go Ahead Eagles",
+     "valor": 5,
+     "jogos": 17
+    },
+    {
+     "jogador": "Mateo Chávez",
+     "equipa": "AZ Alkmaar",
+     "valor": 5,
+     "jogos": 17
     }
    ]
   },
@@ -1142,28 +2228,28 @@
      "casa": "Maritimo",
      "fora": "Braga",
      "golos_casa": 0,
-     "golos_fora": 0,
-     "estado": "in",
+     "golos_fora": 2,
+     "estado": "post",
      "inicio_iso": "2026-12-28T18:00Z",
-     "detalhe": "HT"
+     "detalhe": "FT"
     },
     {
      "casa": "Gil Vicente",
      "fora": "Arouca",
-     "golos_casa": 0,
-     "golos_fora": 0,
-     "estado": "in",
+     "golos_casa": 1,
+     "golos_fora": 1,
+     "estado": "post",
      "inicio_iso": "2026-12-28T18:45Z",
-     "detalhe": "9'"
+     "detalhe": "FT"
     },
     {
      "casa": "FC Porto",
      "fora": "C.D. Nacional",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 2,
+     "golos_fora": 1,
+     "estado": "in",
      "inicio_iso": "2026-12-28T20:45Z",
-     "detalhe": "Scheduled"
+     "detalhe": "HT"
     },
     {
      "casa": "Casa Pia",
@@ -1192,6 +2278,9 @@
      "v": 14,
      "e": 1,
      "d": 0,
+     "gf": 38,
+     "ga": 12,
+     "sg": 26,
      "pts": 43
     },
     {
@@ -1201,6 +2290,9 @@
      "v": 13,
      "e": 1,
      "d": 1,
+     "gf": 46,
+     "ga": 14,
+     "sg": 32,
      "pts": 40
     },
     {
@@ -1210,6 +2302,9 @@
      "v": 10,
      "e": 3,
      "d": 2,
+     "gf": 34,
+     "ga": 16,
+     "sg": 18,
      "pts": 33
     },
     {
@@ -1219,34 +2314,46 @@
      "v": 8,
      "e": 5,
      "d": 3,
+     "gf": 25,
+     "ga": 13,
+     "sg": 12,
      "pts": 29
     },
     {
      "pos": 5,
-     "equipa": "Gil Vicente",
-     "j": 15,
-     "v": 7,
+     "equipa": "Braga",
+     "j": 16,
+     "v": 8,
      "e": 3,
      "d": 5,
-     "pts": 24
+     "gf": 24,
+     "ga": 19,
+     "sg": 5,
+     "pts": 27
     },
     {
      "pos": 6,
-     "equipa": "Braga",
-     "j": 15,
+     "equipa": "Gil Vicente",
+     "j": 16,
      "v": 7,
-     "e": 3,
+     "e": 4,
      "d": 5,
-     "pts": 24
+     "gf": 16,
+     "ga": 15,
+     "sg": 1,
+     "pts": 25
     },
     {
      "pos": 7,
      "equipa": "Arouca",
-     "j": 15,
+     "j": 16,
      "v": 6,
-     "e": 5,
+     "e": 6,
      "d": 4,
-     "pts": 23
+     "gf": 18,
+     "ga": 14,
+     "sg": 4,
+     "pts": 24
     },
     {
      "pos": 8,
@@ -1255,6 +2362,9 @@
      "v": 6,
      "e": 3,
      "d": 6,
+     "gf": 20,
+     "ga": 22,
+     "sg": -2,
      "pts": 21
     },
     {
@@ -1264,6 +2374,9 @@
      "v": 5,
      "e": 3,
      "d": 7,
+     "gf": 21,
+     "ga": 21,
+     "sg": 0,
      "pts": 18
     },
     {
@@ -1273,6 +2386,9 @@
      "v": 4,
      "e": 5,
      "d": 6,
+     "gf": 23,
+     "ga": 25,
+     "sg": -2,
      "pts": 17
     },
     {
@@ -1282,6 +2398,9 @@
      "v": 5,
      "e": 2,
      "d": 8,
+     "gf": 15,
+     "ga": 25,
+     "sg": -10,
      "pts": 17
     },
     {
@@ -1291,6 +2410,9 @@
      "v": 4,
      "e": 4,
      "d": 7,
+     "gf": 18,
+     "ga": 27,
+     "sg": -9,
      "pts": 16
     },
     {
@@ -1300,6 +2422,9 @@
      "v": 3,
      "e": 6,
      "d": 6,
+     "gf": 15,
+     "ga": 15,
+     "sg": 0,
      "pts": 15
     },
     {
@@ -1309,6 +2434,9 @@
      "v": 3,
      "e": 6,
      "d": 7,
+     "gf": 22,
+     "ga": 31,
+     "sg": -9,
      "pts": 15
     },
     {
@@ -1318,6 +2446,9 @@
      "v": 3,
      "e": 3,
      "d": 9,
+     "gf": 15,
+     "ga": 32,
+     "sg": -17,
      "pts": 12
     },
     {
@@ -1327,15 +2458,21 @@
      "v": 2,
      "e": 5,
      "d": 8,
+     "gf": 10,
+     "ga": 25,
+     "sg": -15,
      "pts": 11
     },
     {
      "pos": 17,
      "equipa": "Maritimo",
-     "j": 14,
+     "j": 15,
      "v": 2,
      "e": 3,
-     "d": 9,
+     "d": 10,
+     "gf": 14,
+     "ga": 31,
+     "sg": -17,
      "pts": 9
     },
     {
@@ -1345,7 +2482,134 @@
      "v": 1,
      "e": 3,
      "d": 10,
+     "gf": 9,
+     "ga": 26,
+     "sg": -17,
      "pts": 6
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Vangelis Pavlidis",
+     "equipa": "Benfica",
+     "valor": 18,
+     "jogos": 15
+    },
+    {
+     "jogador": "Luis Suárez",
+     "equipa": "Sporting CP",
+     "valor": 9,
+     "jogos": 15
+    },
+    {
+     "jogador": "Gianluca Prestianni",
+     "equipa": "Benfica",
+     "valor": 8,
+     "jogos": 15
+    },
+    {
+     "jogador": "Georgios Koutsias",
+     "equipa": "FC Famalicao",
+     "valor": 8,
+     "jogos": 15
+    },
+    {
+     "jogador": "Barbero",
+     "equipa": "Arouca",
+     "valor": 8,
+     "jogos": 15
+    },
+    {
+     "jogador": "Borja Sainz",
+     "equipa": "FC Porto",
+     "valor": 8,
+     "jogos": 15
+    },
+    {
+     "jogador": "Pau Víctor",
+     "equipa": "Braga",
+     "valor": 7,
+     "jogos": 15
+    },
+    {
+     "jogador": "Gabri Veiga",
+     "equipa": "FC Porto",
+     "valor": 7,
+     "jogos": 15
+    },
+    {
+     "jogador": "Leandro Antonetti",
+     "equipa": "Estrela",
+     "valor": 6,
+     "jogos": 16
+    },
+    {
+     "jogador": "André Clóvis",
+     "equipa": "Académico de Viseu",
+     "valor": 6,
+     "jogos": 15
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Pepê",
+     "equipa": "FC Porto",
+     "valor": 8,
+     "jogos": 15
+    },
+    {
+     "jogador": "Näis Djouahra",
+     "equipa": "Arouca",
+     "valor": 6,
+     "jogos": 15
+    },
+    {
+     "jogador": "Chiquinho",
+     "equipa": "Alverca",
+     "valor": 6,
+     "jogos": 12
+    },
+    {
+     "jogador": "Vangelis Pavlidis",
+     "equipa": "Benfica",
+     "valor": 5,
+     "jogos": 15
+    },
+    {
+     "jogador": "Cihan Kahraman",
+     "equipa": "Académico de Viseu",
+     "valor": 5,
+     "jogos": 15
+    },
+    {
+     "jogador": "Gabri Veiga",
+     "equipa": "FC Porto",
+     "valor": 5,
+     "jogos": 15
+    },
+    {
+     "jogador": "Andreas Schjelderup",
+     "equipa": "Benfica",
+     "valor": 5,
+     "jogos": 15
+    },
+    {
+     "jogador": "Gianluca Prestianni",
+     "equipa": "Benfica",
+     "valor": 4,
+     "jogos": 15
+    },
+    {
+     "jogador": "Iván Fresneda",
+     "equipa": "Sporting CP",
+     "valor": 4,
+     "jogos": 15
+    },
+    {
+     "jogador": "Geny Catamo",
+     "equipa": "Sporting CP",
+     "valor": 4,
+     "jogos": 15
     }
    ]
   },
@@ -1361,6 +2625,9 @@
      "v": 24,
      "e": 10,
      "d": 4,
+     "gf": 76,
+     "ga": 33,
+     "sg": 43,
      "pts": 82
     },
     {
@@ -1370,6 +2637,9 @@
      "v": 21,
      "e": 12,
      "d": 5,
+     "gf": 65,
+     "ga": 30,
+     "sg": 35,
      "pts": 75
     },
     {
@@ -1379,6 +2649,9 @@
      "v": 22,
      "e": 6,
      "d": 10,
+     "gf": 63,
+     "ga": 52,
+     "sg": 11,
      "pts": 72
     },
     {
@@ -1388,6 +2661,9 @@
      "v": 18,
      "e": 9,
      "d": 11,
+     "gf": 58,
+     "ga": 45,
+     "sg": 13,
      "pts": 63
     },
     {
@@ -1397,6 +2673,9 @@
      "v": 16,
      "e": 12,
      "d": 10,
+     "gf": 54,
+     "ga": 48,
+     "sg": 6,
      "pts": 60
     },
     {
@@ -1406,6 +2685,9 @@
      "v": 16,
      "e": 10,
      "d": 12,
+     "gf": 57,
+     "ga": 51,
+     "sg": 6,
      "pts": 58
     },
     {
@@ -1415,6 +2697,9 @@
      "v": 15,
      "e": 11,
      "d": 12,
+     "gf": 58,
+     "ga": 53,
+     "sg": 5,
      "pts": 56
     },
     {
@@ -1424,6 +2709,9 @@
      "v": 15,
      "e": 8,
      "d": 15,
+     "gf": 48,
+     "ga": 43,
+     "sg": 5,
      "pts": 53
     },
     {
@@ -1433,6 +2721,9 @@
      "v": 15,
      "e": 8,
      "d": 15,
+     "gf": 52,
+     "ga": 52,
+     "sg": 0,
      "pts": 53
     },
     {
@@ -1442,6 +2733,9 @@
      "v": 14,
      "e": 10,
      "d": 14,
+     "gf": 46,
+     "ga": 45,
+     "sg": 1,
      "pts": 52
     },
     {
@@ -1451,6 +2745,9 @@
      "v": 13,
      "e": 10,
      "d": 15,
+     "gf": 44,
+     "ga": 43,
+     "sg": 1,
      "pts": 49
     },
     {
@@ -1460,6 +2757,9 @@
      "v": 12,
      "e": 11,
      "d": 15,
+     "gf": 47,
+     "ga": 44,
+     "sg": 3,
      "pts": 47
     },
     {
@@ -1469,6 +2769,9 @@
      "v": 12,
      "e": 11,
      "d": 15,
+     "gf": 44,
+     "ga": 55,
+     "sg": -11,
      "pts": 47
     },
     {
@@ -1478,6 +2781,9 @@
      "v": 12,
      "e": 8,
      "d": 18,
+     "gf": 44,
+     "ga": 60,
+     "sg": -16,
      "pts": 44
     },
     {
@@ -1487,6 +2793,9 @@
      "v": 11,
      "e": 11,
      "d": 16,
+     "gf": 42,
+     "ga": 50,
+     "sg": -8,
      "pts": 44
     },
     {
@@ -1496,6 +2805,9 @@
      "v": 11,
      "e": 11,
      "d": 16,
+     "gf": 42,
+     "ga": 50,
+     "sg": -8,
      "pts": 44
     },
     {
@@ -1505,6 +2817,9 @@
      "v": 11,
      "e": 10,
      "d": 17,
+     "gf": 48,
+     "ga": 64,
+     "sg": -16,
      "pts": 43
     },
     {
@@ -1514,6 +2829,9 @@
      "v": 10,
      "e": 11,
      "d": 17,
+     "gf": 44,
+     "ga": 52,
+     "sg": -8,
      "pts": 41
     },
     {
@@ -1523,6 +2841,9 @@
      "v": 7,
      "e": 11,
      "d": 20,
+     "gf": 42,
+     "ga": 67,
+     "sg": -25,
      "pts": 32
     },
     {
@@ -1532,7 +2853,134 @@
      "v": 5,
      "e": 10,
      "d": 23,
+     "gf": 37,
+     "ga": 74,
+     "sg": -37,
      "pts": 25
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Pedro",
+     "equipa": "Flamengo",
+     "valor": 21,
+     "jogos": 38
+    },
+    {
+     "jogador": "Kevin Viveros",
+     "equipa": "Athletico Paranaense",
+     "valor": 21,
+     "jogos": 32
+    },
+    {
+     "jogador": "Kaio Jorge",
+     "equipa": "Cruzeiro",
+     "valor": 16,
+     "jogos": 30
+    },
+    {
+     "jogador": "Gabriel Barbosa",
+     "equipa": "Santos",
+     "valor": 16,
+     "jogos": 30
+    },
+    {
+     "jogador": "Samuel Lino",
+     "equipa": "Flamengo",
+     "valor": 14,
+     "jogos": 37
+    },
+    {
+     "jogador": "Renê",
+     "equipa": "Vitória",
+     "valor": 13,
+     "jogos": 30
+    },
+    {
+     "jogador": "Jonathan Calleri",
+     "equipa": "São Paulo",
+     "valor": 12,
+     "jogos": 31
+    },
+    {
+     "jogador": "Carlos Vinícius",
+     "equipa": "Grêmio",
+     "valor": 11,
+     "jogos": 36
+    },
+    {
+     "jogador": "Matheus Pereira",
+     "equipa": "Cruzeiro",
+     "valor": 11,
+     "jogos": 34
+    },
+    {
+     "jogador": "Luciano Juba",
+     "equipa": "Bahia",
+     "valor": 11,
+     "jogos": 34
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Josué Pesqueira",
+     "equipa": "Coritiba",
+     "valor": 12,
+     "jogos": 35
+    },
+    {
+     "jogador": "Andreas Pereira",
+     "equipa": "Palmeiras",
+     "valor": 10,
+     "jogos": 35
+    },
+    {
+     "jogador": "Samuel Lino",
+     "equipa": "Flamengo",
+     "valor": 9,
+     "jogos": 37
+    },
+    {
+     "jogador": "Jorge Carrascal",
+     "equipa": "Flamengo",
+     "valor": 9,
+     "jogos": 31
+    },
+    {
+     "jogador": "Rodrigo Garro",
+     "equipa": "Corinthians",
+     "valor": 8,
+     "jogos": 34
+    },
+    {
+     "jogador": "Giovanni Augusto",
+     "equipa": "Chapecoense",
+     "valor": 8,
+     "jogos": 28
+    },
+    {
+     "jogador": "Erick",
+     "equipa": "Vitória",
+     "valor": 7,
+     "jogos": 36
+    },
+    {
+     "jogador": "Matheus Pereira",
+     "equipa": "Cruzeiro",
+     "valor": 7,
+     "jogos": 34
+    },
+    {
+     "jogador": "José Manuel López",
+     "equipa": "Palmeiras",
+     "valor": 7,
+     "jogos": 33
+    },
+    {
+     "jogador": "João Cruz",
+     "equipa": "Athletico Paranaense",
+     "valor": 7,
+     "jogos": 31
     }
    ]
   },
@@ -1548,6 +2996,9 @@
      "v": 6,
      "e": 0,
      "d": 0,
+     "gf": 22,
+     "ga": 10,
+     "sg": 12,
      "pts": 18
     },
     {
@@ -1557,6 +3008,9 @@
      "v": 5,
      "e": 0,
      "d": 1,
+     "gf": 20,
+     "ga": 8,
+     "sg": 12,
      "pts": 15
     },
     {
@@ -1566,6 +3020,9 @@
      "v": 4,
      "e": 2,
      "d": 0,
+     "gf": 23,
+     "ga": 8,
+     "sg": 15,
      "pts": 14
     },
     {
@@ -1575,6 +3032,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 20,
+     "ga": 6,
+     "sg": 14,
      "pts": 13
     },
     {
@@ -1584,6 +3044,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 10,
+     "ga": 6,
+     "sg": 4,
      "pts": 13
     },
     {
@@ -1593,6 +3056,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 10,
+     "ga": 7,
+     "sg": 3,
      "pts": 13
     },
     {
@@ -1602,6 +3068,9 @@
      "v": 4,
      "e": 0,
      "d": 2,
+     "gf": 18,
+     "ga": 12,
+     "sg": 6,
      "pts": 12
     },
     {
@@ -1611,6 +3080,9 @@
      "v": 3,
      "e": 2,
      "d": 1,
+     "gf": 10,
+     "ga": 6,
+     "sg": 4,
      "pts": 11
     },
     {
@@ -1620,6 +3092,9 @@
      "v": 3,
      "e": 2,
      "d": 1,
+     "gf": 11,
+     "ga": 8,
+     "sg": 3,
      "pts": 11
     },
     {
@@ -1629,6 +3104,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 13,
+     "ga": 8,
+     "sg": 5,
      "pts": 10
     },
     {
@@ -1638,6 +3116,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 15,
+     "ga": 11,
+     "sg": 4,
      "pts": 10
     },
     {
@@ -1647,6 +3128,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 12,
+     "ga": 12,
+     "sg": 0,
      "pts": 10
     },
     {
@@ -1656,6 +3140,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 11,
+     "ga": 8,
+     "sg": 3,
      "pts": 9
     },
     {
@@ -1665,6 +3152,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 9,
+     "ga": 8,
+     "sg": 1,
      "pts": 9
     },
     {
@@ -1674,6 +3164,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 12,
+     "ga": 12,
+     "sg": 0,
      "pts": 9
     },
     {
@@ -1683,6 +3176,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 13,
+     "ga": 16,
+     "sg": -3,
      "pts": 9
     },
     {
@@ -1692,6 +3188,9 @@
      "v": 2,
      "e": 3,
      "d": 1,
+     "gf": 9,
+     "ga": 13,
+     "sg": -4,
      "pts": 9
     },
     {
@@ -1701,6 +3200,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 16,
+     "ga": 12,
+     "sg": 4,
      "pts": 8
     },
     {
@@ -1710,6 +3212,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 7,
+     "ga": 6,
+     "sg": 1,
      "pts": 8
     },
     {
@@ -1719,6 +3224,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 11,
+     "ga": 11,
+     "sg": 0,
      "pts": 8
     },
     {
@@ -1728,6 +3236,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 7,
+     "ga": 5,
+     "sg": 2,
      "pts": 7
     },
     {
@@ -1737,6 +3248,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 12,
+     "ga": 12,
+     "sg": 0,
      "pts": 7
     },
     {
@@ -1746,6 +3260,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 7,
+     "ga": 7,
+     "sg": 0,
      "pts": 7
     },
     {
@@ -1755,6 +3272,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 12,
+     "ga": 14,
+     "sg": -2,
      "pts": 7
     },
     {
@@ -1764,6 +3284,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 10,
+     "ga": 14,
+     "sg": -4,
      "pts": 7
     },
     {
@@ -1773,6 +3296,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 9,
+     "ga": 13,
+     "sg": -4,
      "pts": 7
     },
     {
@@ -1782,6 +3308,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 7,
+     "ga": 11,
+     "sg": -4,
      "pts": 7
     },
     {
@@ -1791,6 +3320,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 5,
+     "ga": 13,
+     "sg": -8,
      "pts": 7
     },
     {
@@ -1800,6 +3332,9 @@
      "v": 1,
      "e": 3,
      "d": 2,
+     "gf": 12,
+     "ga": 10,
+     "sg": 2,
      "pts": 6
     },
     {
@@ -1809,6 +3344,9 @@
      "v": 2,
      "e": 0,
      "d": 4,
+     "gf": 9,
+     "ga": 19,
+     "sg": -10,
      "pts": 6
     },
     {
@@ -1818,6 +3356,9 @@
      "v": 1,
      "e": 2,
      "d": 3,
+     "gf": 5,
+     "ga": 10,
+     "sg": -5,
      "pts": 5
     },
     {
@@ -1827,6 +3368,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 10,
+     "ga": 13,
+     "sg": -3,
      "pts": 4
     },
     {
@@ -1836,6 +3380,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 8,
+     "ga": 15,
+     "sg": -7,
      "pts": 4
     },
     {
@@ -1845,6 +3392,9 @@
      "v": 1,
      "e": 0,
      "d": 5,
+     "gf": 6,
+     "ga": 15,
+     "sg": -9,
      "pts": 3
     },
     {
@@ -1854,6 +3404,9 @@
      "v": 1,
      "e": 0,
      "d": 5,
+     "gf": 7,
+     "ga": 18,
+     "sg": -11,
      "pts": 3
     },
     {
@@ -1863,7 +3416,134 @@
      "v": 0,
      "e": 0,
      "d": 6,
+     "gf": 1,
+     "ga": 22,
+     "sg": -21,
      "pts": 0
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Kylian Mbappé",
+     "equipa": "Real Madrid",
+     "valor": 8,
+     "jogos": 6
+    },
+    {
+     "jogador": "Nicolo Tresoldi",
+     "equipa": "Club Brugge",
+     "valor": 6,
+     "jogos": 6
+    },
+    {
+     "jogador": "Luis Suárez",
+     "equipa": "Sporting CP",
+     "valor": 6,
+     "jogos": 6
+    },
+    {
+     "jogador": "Tasos Douvikas",
+     "equipa": "Como",
+     "valor": 6,
+     "jogos": 6
+    },
+    {
+     "jogador": "Erling Haaland",
+     "equipa": "Manchester City",
+     "valor": 6,
+     "jogos": 5
+    },
+    {
+     "jogador": "Donyell Malen",
+     "equipa": "AS Roma",
+     "valor": 5,
+     "jogos": 6
+    },
+    {
+     "jogador": "Serhou Guirassy",
+     "equipa": "Borussia Dortmund",
+     "valor": 5,
+     "jogos": 6
+    },
+    {
+     "jogador": "Raphinha",
+     "equipa": "Barcelona",
+     "valor": 5,
+     "jogos": 5
+    },
+    {
+     "jogador": "Bruno Fernandes",
+     "equipa": "Manchester United",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Alexey Batrakov",
+     "equipa": "Galatasaray",
+     "valor": 4,
+     "jogos": 6
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Nico Paz",
+     "equipa": "Como",
+     "valor": 5,
+     "jogos": 6
+    },
+    {
+     "jogador": "Zlatko Tripic",
+     "equipa": "Viking FK",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Lamine Yamal",
+     "equipa": "Barcelona",
+     "valor": 4,
+     "jogos": 4
+    },
+    {
+     "jogador": "Arda Güler",
+     "equipa": "Real Madrid",
+     "valor": 4,
+     "jogos": 4
+    },
+    {
+     "jogador": "Brahim Díaz",
+     "equipa": "Real Madrid",
+     "valor": 4,
+     "jogos": 4
+    },
+    {
+     "jogador": "Carlos Forbs",
+     "equipa": "Club Brugge",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Florian Thauvin",
+     "equipa": "Lens",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Matìas Soulè",
+     "equipa": "AS Roma",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Rio Ngumoha",
+     "equipa": "Liverpool",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Maghnes Akliouche",
+     "equipa": "Paris Saint-Germain",
+     "valor": 3,
+     "jogos": 6
     }
    ]
   },
@@ -1879,6 +3559,9 @@
      "v": 5,
      "e": 1,
      "d": 0,
+     "gf": 20,
+     "ga": 6,
+     "sg": 14,
      "pts": 16
     },
     {
@@ -1888,6 +3571,9 @@
      "v": 5,
      "e": 0,
      "d": 1,
+     "gf": 14,
+     "ga": 1,
+     "sg": 13,
      "pts": 15
     },
     {
@@ -1897,6 +3583,9 @@
      "v": 5,
      "e": 0,
      "d": 1,
+     "gf": 19,
+     "ga": 8,
+     "sg": 11,
      "pts": 15
     },
     {
@@ -1906,6 +3595,9 @@
      "v": 5,
      "e": 0,
      "d": 1,
+     "gf": 15,
+     "ga": 6,
+     "sg": 9,
      "pts": 15
     },
     {
@@ -1915,6 +3607,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 12,
+     "ga": 5,
+     "sg": 7,
      "pts": 13
     },
     {
@@ -1924,6 +3619,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 14,
+     "ga": 12,
+     "sg": 2,
      "pts": 13
     },
     {
@@ -1933,6 +3631,9 @@
      "v": 3,
      "e": 3,
      "d": 0,
+     "gf": 14,
+     "ga": 6,
+     "sg": 8,
      "pts": 12
     },
     {
@@ -1942,6 +3643,9 @@
      "v": 4,
      "e": 0,
      "d": 2,
+     "gf": 12,
+     "ga": 6,
+     "sg": 6,
      "pts": 12
     },
     {
@@ -1951,6 +3655,9 @@
      "v": 3,
      "e": 2,
      "d": 1,
+     "gf": 7,
+     "ga": 6,
+     "sg": 1,
      "pts": 11
     },
     {
@@ -1960,6 +3667,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 13,
+     "ga": 8,
+     "sg": 5,
      "pts": 10
     },
     {
@@ -1969,6 +3679,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 13,
+     "ga": 13,
+     "sg": 0,
      "pts": 10
     },
     {
@@ -1978,6 +3691,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 6,
+     "ga": 8,
+     "sg": -2,
      "pts": 10
     },
     {
@@ -1987,6 +3703,9 @@
      "v": 2,
      "e": 3,
      "d": 1,
+     "gf": 13,
+     "ga": 9,
+     "sg": 4,
      "pts": 9
     },
     {
@@ -1996,6 +3715,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 11,
+     "ga": 9,
+     "sg": 2,
      "pts": 9
     },
     {
@@ -2005,6 +3727,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 10,
+     "ga": 8,
+     "sg": 2,
      "pts": 9
     },
     {
@@ -2014,6 +3739,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 10,
+     "ga": 9,
+     "sg": 1,
      "pts": 9
     },
     {
@@ -2023,6 +3751,9 @@
      "v": 2,
      "e": 3,
      "d": 1,
+     "gf": 7,
+     "ga": 7,
+     "sg": 0,
      "pts": 9
     },
     {
@@ -2032,6 +3763,9 @@
      "v": 2,
      "e": 3,
      "d": 1,
+     "gf": 8,
+     "ga": 9,
+     "sg": -1,
      "pts": 9
     },
     {
@@ -2041,6 +3775,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 11,
+     "ga": 14,
+     "sg": -3,
      "pts": 9
     },
     {
@@ -2050,6 +3787,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 13,
+     "ga": 8,
+     "sg": 5,
      "pts": 8
     },
     {
@@ -2059,6 +3799,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 7,
+     "ga": 7,
+     "sg": 0,
      "pts": 8
     },
     {
@@ -2068,6 +3811,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 5,
+     "ga": 8,
+     "sg": -3,
      "pts": 8
     },
     {
@@ -2077,6 +3823,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 6,
+     "ga": 8,
+     "sg": -2,
      "pts": 7
     },
     {
@@ -2086,6 +3835,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 4,
+     "ga": 7,
+     "sg": -3,
      "pts": 7
     },
     {
@@ -2095,6 +3847,9 @@
      "v": 2,
      "e": 0,
      "d": 4,
+     "gf": 10,
+     "ga": 14,
+     "sg": -4,
      "pts": 6
     },
     {
@@ -2104,6 +3859,9 @@
      "v": 1,
      "e": 3,
      "d": 2,
+     "gf": 6,
+     "ga": 10,
+     "sg": -4,
      "pts": 6
     },
     {
@@ -2113,6 +3871,9 @@
      "v": 2,
      "e": 0,
      "d": 4,
+     "gf": 9,
+     "ga": 14,
+     "sg": -5,
      "pts": 6
     },
     {
@@ -2122,6 +3883,9 @@
      "v": 2,
      "e": 0,
      "d": 4,
+     "gf": 7,
+     "ga": 13,
+     "sg": -6,
      "pts": 6
     },
     {
@@ -2131,6 +3895,9 @@
      "v": 1,
      "e": 2,
      "d": 3,
+     "gf": 7,
+     "ga": 10,
+     "sg": -3,
      "pts": 5
     },
     {
@@ -2140,6 +3907,9 @@
      "v": 1,
      "e": 2,
      "d": 3,
+     "gf": 6,
+     "ga": 15,
+     "sg": -9,
      "pts": 5
     },
     {
@@ -2149,6 +3919,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 8,
+     "ga": 11,
+     "sg": -3,
      "pts": 4
     },
     {
@@ -2158,6 +3931,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 6,
+     "ga": 9,
+     "sg": -3,
      "pts": 4
     },
     {
@@ -2167,6 +3943,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 4,
+     "ga": 10,
+     "sg": -6,
      "pts": 4
     },
     {
@@ -2176,6 +3955,9 @@
      "v": 0,
      "e": 3,
      "d": 3,
+     "gf": 5,
+     "ga": 13,
+     "sg": -8,
      "pts": 3
     },
     {
@@ -2185,6 +3967,9 @@
      "v": 0,
      "e": 1,
      "d": 5,
+     "gf": 3,
+     "ga": 15,
+     "sg": -12,
      "pts": 1
     },
     {
@@ -2194,7 +3979,134 @@
      "v": 0,
      "e": 0,
      "d": 6,
+     "gf": 6,
+     "ga": 19,
+     "sg": -13,
      "pts": 0
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Bryan Linssen",
+     "equipa": "NEC Nijmegen",
+     "valor": 6,
+     "jogos": 6
+    },
+    {
+     "jogador": "Camilo Durán",
+     "equipa": "Celtic",
+     "valor": 5,
+     "jogos": 6
+    },
+    {
+     "jogador": "Randal Kolo Muani",
+     "equipa": "Juventus",
+     "valor": 5,
+     "jogos": 6
+    },
+    {
+     "jogador": "Alphadjo Cissè",
+     "equipa": "AC Milan",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Taxiarchis Fountas",
+     "equipa": "OFI Crete",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Oumar Diakité",
+     "equipa": "SK Sturm Graz",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Fisnik Asllani",
+     "equipa": "TSG Hoffenheim",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Dion Drena Beljo",
+     "equipa": "Dinamo Zagreb",
+     "valor": 4,
+     "jogos": 5
+    },
+    {
+     "jogador": "Christophe Kabongo",
+     "equipa": "Viktoria Plzen",
+     "valor": 4,
+     "jogos": 5
+    },
+    {
+     "jogador": "Rayan",
+     "equipa": "AFC Bournemouth",
+     "valor": 4,
+     "jogos": 5
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Mikel Oyarzabal",
+     "equipa": "Real Sociedad",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Omari Hutchinson",
+     "equipa": "AC Milan",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Nicolaos Athanasiou",
+     "equipa": "OFI Crete",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Louis Patris",
+     "equipa": "Union St.-Gilloise",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Javier Vazquez",
+     "equipa": "Torreense",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Kristoffer Zachariassen",
+     "equipa": "Ferencvaros",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Tim Lemperle",
+     "equipa": "TSG Hoffenheim",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Junior Olaitan",
+     "equipa": "Besiktas",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Randal Kolo Muani",
+     "equipa": "Juventus",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Andrej Kramaric",
+     "equipa": "TSG Hoffenheim",
+     "valor": 3,
+     "jogos": 5
     }
    ]
   },
@@ -2210,6 +4122,9 @@
      "v": 5,
      "e": 1,
      "d": 0,
+     "gf": 18,
+     "ga": 5,
+     "sg": 13,
      "pts": 16
     },
     {
@@ -2219,6 +4134,9 @@
      "v": 5,
      "e": 0,
      "d": 1,
+     "gf": 11,
+     "ga": 7,
+     "sg": 4,
      "pts": 15
     },
     {
@@ -2228,6 +4146,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 17,
+     "ga": 7,
+     "sg": 10,
      "pts": 13
     },
     {
@@ -2237,6 +4158,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 14,
+     "ga": 7,
+     "sg": 7,
      "pts": 13
     },
     {
@@ -2246,6 +4170,9 @@
      "v": 4,
      "e": 1,
      "d": 1,
+     "gf": 8,
+     "ga": 3,
+     "sg": 5,
      "pts": 13
     },
     {
@@ -2255,6 +4182,9 @@
      "v": 3,
      "e": 3,
      "d": 0,
+     "gf": 12,
+     "ga": 3,
+     "sg": 9,
      "pts": 12
     },
     {
@@ -2264,6 +4194,9 @@
      "v": 4,
      "e": 0,
      "d": 2,
+     "gf": 11,
+     "ga": 6,
+     "sg": 5,
      "pts": 12
     },
     {
@@ -2273,6 +4206,9 @@
      "v": 4,
      "e": 0,
      "d": 2,
+     "gf": 10,
+     "ga": 5,
+     "sg": 5,
      "pts": 12
     },
     {
@@ -2282,6 +4218,9 @@
      "v": 3,
      "e": 2,
      "d": 1,
+     "gf": 15,
+     "ga": 8,
+     "sg": 7,
      "pts": 11
     },
     {
@@ -2291,6 +4230,9 @@
      "v": 3,
      "e": 2,
      "d": 1,
+     "gf": 11,
+     "ga": 6,
+     "sg": 5,
      "pts": 11
     },
     {
@@ -2300,6 +4242,9 @@
      "v": 3,
      "e": 2,
      "d": 1,
+     "gf": 10,
+     "ga": 8,
+     "sg": 2,
      "pts": 11
     },
     {
@@ -2309,6 +4254,9 @@
      "v": 3,
      "e": 2,
      "d": 1,
+     "gf": 7,
+     "ga": 5,
+     "sg": 2,
      "pts": 11
     },
     {
@@ -2318,6 +4266,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 13,
+     "ga": 9,
+     "sg": 4,
      "pts": 10
     },
     {
@@ -2327,6 +4278,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 10,
+     "ga": 6,
+     "sg": 4,
      "pts": 10
     },
     {
@@ -2336,6 +4290,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 9,
+     "ga": 9,
+     "sg": 0,
      "pts": 10
     },
     {
@@ -2345,6 +4302,9 @@
      "v": 3,
      "e": 1,
      "d": 2,
+     "gf": 9,
+     "ga": 9,
+     "sg": 0,
      "pts": 10
     },
     {
@@ -2354,6 +4314,9 @@
      "v": 3,
      "e": 0,
      "d": 3,
+     "gf": 14,
+     "ga": 7,
+     "sg": 7,
      "pts": 9
     },
     {
@@ -2363,6 +4326,9 @@
      "v": 2,
      "e": 3,
      "d": 1,
+     "gf": 6,
+     "ga": 3,
+     "sg": 3,
      "pts": 9
     },
     {
@@ -2372,6 +4338,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 8,
+     "ga": 8,
+     "sg": 0,
      "pts": 8
     },
     {
@@ -2381,6 +4350,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 6,
+     "ga": 6,
+     "sg": 0,
      "pts": 8
     },
     {
@@ -2390,6 +4362,9 @@
      "v": 2,
      "e": 2,
      "d": 2,
+     "gf": 9,
+     "ga": 10,
+     "sg": -1,
      "pts": 8
     },
     {
@@ -2399,6 +4374,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 10,
+     "ga": 9,
+     "sg": 1,
      "pts": 7
     },
     {
@@ -2408,6 +4386,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 9,
+     "ga": 10,
+     "sg": -1,
      "pts": 7
     },
     {
@@ -2417,6 +4398,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 7,
+     "ga": 9,
+     "sg": -2,
      "pts": 7
     },
     {
@@ -2426,6 +4410,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 5,
+     "ga": 7,
+     "sg": -2,
      "pts": 7
     },
     {
@@ -2435,6 +4422,9 @@
      "v": 2,
      "e": 1,
      "d": 3,
+     "gf": 3,
+     "ga": 8,
+     "sg": -5,
      "pts": 7
     },
     {
@@ -2444,6 +4434,9 @@
      "v": 1,
      "e": 3,
      "d": 2,
+     "gf": 10,
+     "ga": 11,
+     "sg": -1,
      "pts": 6
     },
     {
@@ -2453,6 +4446,9 @@
      "v": 1,
      "e": 2,
      "d": 3,
+     "gf": 4,
+     "ga": 11,
+     "sg": -7,
      "pts": 5
     },
     {
@@ -2462,6 +4458,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 3,
+     "ga": 7,
+     "sg": -4,
      "pts": 4
     },
     {
@@ -2471,6 +4470,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 5,
+     "ga": 11,
+     "sg": -6,
      "pts": 4
     },
     {
@@ -2480,6 +4482,9 @@
      "v": 1,
      "e": 1,
      "d": 4,
+     "gf": 4,
+     "ga": 11,
+     "sg": -7,
      "pts": 4
     },
     {
@@ -2489,6 +4494,9 @@
      "v": 1,
      "e": 0,
      "d": 5,
+     "gf": 6,
+     "ga": 14,
+     "sg": -8,
      "pts": 3
     },
     {
@@ -2498,6 +4506,9 @@
      "v": 1,
      "e": 0,
      "d": 5,
+     "gf": 5,
+     "ga": 14,
+     "sg": -9,
      "pts": 3
     },
     {
@@ -2507,6 +4518,9 @@
      "v": 1,
      "e": 0,
      "d": 5,
+     "gf": 4,
+     "ga": 17,
+     "sg": -13,
      "pts": 3
     },
     {
@@ -2516,6 +4530,9 @@
      "v": 1,
      "e": 0,
      "d": 5,
+     "gf": 4,
+     "ga": 18,
+     "sg": -14,
      "pts": 3
     },
     {
@@ -2525,7 +4542,134 @@
      "v": 0,
      "e": 1,
      "d": 5,
+     "gf": 3,
+     "ga": 16,
+     "sg": -13,
      "pts": 1
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Ibrahim Adel",
+     "equipa": "FC Nordsjælland",
+     "valor": 6,
+     "jogos": 6
+    },
+    {
+     "jogador": "Niklas Castro",
+     "equipa": "SK Brann",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Edan Diop",
+     "equipa": "AS Monaco",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Santiago Godoy",
+     "equipa": "CSKA Sofia",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Noah Holm",
+     "equipa": "SK Brann",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Gianluca Scamacca",
+     "equipa": "Atalanta",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Ibrahim Osman",
+     "equipa": "Brighton & Hove Albion",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Éderson",
+     "equipa": "Atalanta",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Mohamed Elyounoussi",
+     "equipa": "F.C. København",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Samed Bazdar",
+     "equipa": "Sint-Truidense",
+     "valor": 3,
+     "jogos": 6
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Stefano Sensi",
+     "equipa": "CSKA Sofia",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Ibrahim Adel",
+     "equipa": "FC Nordsjælland",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Alexandru Cicaldau",
+     "equipa": "Universitatea Craiova",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Pau Víctor",
+     "equipa": "Braga",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Vladimir Lucic",
+     "equipa": "Red Star Belgrade",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Ibrahim Osman",
+     "equipa": "Brighton & Hove Albion",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Andrews Tetteh",
+     "equipa": "Panathinaikos",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Carlos Mora",
+     "equipa": "Universitatea Craiova",
+     "valor": 3,
+     "jogos": 5
+    },
+    {
+     "jogador": "Víctor Gómez",
+     "equipa": "Braga",
+     "valor": 3,
+     "jogos": 5
+    },
+    {
+     "jogador": "Mohamed Salah",
+     "equipa": "Trabzonspor",
+     "valor": 3,
+     "jogos": 5
     }
    ]
   },
@@ -2533,61 +4677,81 @@
    "slug": "conmebol.libertadores",
    "nome": "Libertadores",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "conmebol.sudamericana",
    "nome": "Sul-Americana",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "fifa.intercontinental_cup",
    "nome": "Copa Intercontinental",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "eng.fa",
    "nome": "Copa da Inglaterra",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "eng.league_cup",
    "nome": "Carabao Cup",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "por.taca.portugal",
    "nome": "Taça de Portugal",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "esp.copa_del_rey",
    "nome": "Copa del Rey",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "ita.coppa_italia",
    "nome": "Coppa Italia",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "ger.dfb_pokal",
    "nome": "Copa da Alemanha",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "fra.coupe_de_france",
    "nome": "Copa da França",
    "jogos": [],
-   "tabela": null
+   "tabela": null,
+   "artilharia": null,
+   "assistencias": null
   }
  ],
  "erros": []
