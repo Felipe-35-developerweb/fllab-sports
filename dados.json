@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T21:41:22+00:00",
+ "atualizado_em": "2026-12-28T21:52:28+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -2249,7 +2249,7 @@
      "golos_fora": 1,
      "estado": "in",
      "inicio_iso": "2026-12-28T20:45Z",
-     "detalhe": "HT"
+     "detalhe": "47'"
     },
     {
      "casa": "Casa Pia",
