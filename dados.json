@@ -1,74 +1,11 @@
 {
- "atualizado_em": "2026-12-27T20:14:14+00:00",
+ "atualizado_em": "2026-12-28T00:57:18+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
    "slug": "eng.1",
    "nome": "Premier League",
    "jogos": [
-    {
-     "casa": "Aston Villa",
-     "fora": "Leeds United",
-     "golos_casa": 2,
-     "golos_fora": 0,
-     "estado": "post",
-     "inicio_iso": "2026-12-26T12:30Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Everton",
-     "fora": "Sunderland",
-     "golos_casa": 0,
-     "golos_fora": 2,
-     "estado": "post",
-     "inicio_iso": "2026-12-26T15:00Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Fulham",
-     "fora": "Brighton & Hove Albion",
-     "golos_casa": 0,
-     "golos_fora": 4,
-     "estado": "post",
-     "inicio_iso": "2026-12-26T15:00Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Ipswich Town",
-     "fora": "Brentford",
-     "golos_casa": 0,
-     "golos_fora": 0,
-     "estado": "post",
-     "inicio_iso": "2026-12-26T15:00Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Tottenham Hotspur",
-     "fora": "AFC Bournemouth",
-     "golos_casa": 1,
-     "golos_fora": 0,
-     "estado": "post",
-     "inicio_iso": "2026-12-26T15:00Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Hull City",
-     "fora": "Liverpool",
-     "golos_casa": 1,
-     "golos_fora": 1,
-     "estado": "post",
-     "inicio_iso": "2026-12-26T17:30Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Newcastle United",
-     "fora": "Manchester City",
-     "golos_casa": 1,
-     "golos_fora": 2,
-     "estado": "post",
-     "inicio_iso": "2026-12-26T20:00Z",
-     "detalhe": "FT"
-    },
     {
      "casa": "Coventry City",
      "fora": "Chelsea",
@@ -90,22 +27,49 @@
     {
      "casa": "Crystal Palace",
      "fora": "Arsenal",
-     "golos_casa": 0,
-     "golos_fora": 0,
-     "estado": "in",
+     "golos_casa": 1,
+     "golos_fora": 1,
+     "estado": "post",
      "inicio_iso": "2026-12-27T19:00Z",
-     "detalhe": "57'"
+     "detalhe": "FT"
+    },
+    {
+     "casa": "Hull City",
+     "fora": "Leeds United",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-29T19:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Tottenham Hotspur",
+     "fora": "Brighton & Hove Albion",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-29T19:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Everton",
+     "fora": "Manchester City",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-29T20:15Z",
+     "detalhe": "Scheduled"
     }
    ],
    "tabela": [
     {
      "pos": 1,
      "equipa": "Arsenal",
-     "j": 16,
+     "j": 17,
      "v": 11,
-     "e": 4,
+     "e": 5,
      "d": 1,
-     "pts": 37
+     "pts": 38
     },
     {
      "pos": 2,
@@ -262,7 +226,7 @@
     },
     {
      "pos": 19,
-     "equipa": "Ipswich Town",
+     "equipa": "Crystal Palace",
      "j": 17,
      "v": 3,
      "e": 4,
@@ -271,12 +235,12 @@
     },
     {
      "pos": 20,
-     "equipa": "Crystal Palace",
-     "j": 16,
+     "equipa": "Ipswich Town",
+     "j": 17,
      "v": 3,
-     "e": 3,
+     "e": 4,
      "d": 10,
-     "pts": 12
+     "pts": 13
     }
    ]
   },
@@ -1199,6 +1163,24 @@
      "golos_fora": null,
      "estado": "pre",
      "inicio_iso": "2026-12-28T20:45Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Casa Pia",
+     "fora": "FC Famalicao",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-29T18:45Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Benfica",
+     "fora": "Sporting CP",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-29T20:45Z",
      "detalhe": "Scheduled"
     }
    ],
