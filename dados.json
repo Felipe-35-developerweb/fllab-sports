@@ -1,38 +1,11 @@
 {
- "atualizado_em": "2026-12-28T21:52:28+00:00",
+ "atualizado_em": "2026-12-29T02:20:19+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
    "slug": "eng.1",
    "nome": "Premier League",
    "jogos": [
-    {
-     "casa": "Coventry City",
-     "fora": "Chelsea",
-     "golos_casa": 1,
-     "golos_fora": 3,
-     "estado": "post",
-     "inicio_iso": "2026-12-27T14:00Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Manchester United",
-     "fora": "Nottingham Forest",
-     "golos_casa": 2,
-     "golos_fora": 0,
-     "estado": "post",
-     "inicio_iso": "2026-12-27T16:30Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Crystal Palace",
-     "fora": "Arsenal",
-     "golos_casa": 1,
-     "golos_fora": 1,
-     "estado": "post",
-     "inicio_iso": "2026-12-27T19:00Z",
-     "detalhe": "FT"
-    },
     {
      "casa": "Hull City",
      "fora": "Leeds United",
@@ -58,6 +31,69 @@
      "golos_fora": null,
      "estado": "pre",
      "inicio_iso": "2026-12-29T20:15Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Coventry City",
+     "fora": "Brentford",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T19:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Crystal Palace",
+     "fora": "AFC Bournemouth",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T19:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Fulham",
+     "fora": "Arsenal",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T19:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Manchester United",
+     "fora": "Sunderland",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T19:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Newcastle United",
+     "fora": "Nottingham Forest",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T19:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Aston Villa",
+     "fora": "Liverpool",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T20:15Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Ipswich Town",
+     "fora": "Chelsea",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T20:15Z",
      "detalhe": "Scheduled"
     }
    ],
@@ -2216,15 +2252,6 @@
    "nome": "Liga Portugal",
    "jogos": [
     {
-     "casa": "Santa Clara",
-     "fora": "Estrela",
-     "golos_casa": 4,
-     "golos_fora": 0,
-     "estado": "post",
-     "inicio_iso": "2026-12-27T15:30Z",
-     "detalhe": "FT"
-    },
-    {
      "casa": "Maritimo",
      "fora": "Braga",
      "golos_casa": 0,
@@ -2245,11 +2272,11 @@
     {
      "casa": "FC Porto",
      "fora": "C.D. Nacional",
-     "golos_casa": 2,
+     "golos_casa": 3,
      "golos_fora": 1,
-     "estado": "in",
+     "estado": "post",
      "inicio_iso": "2026-12-28T20:45Z",
-     "detalhe": "47'"
+     "detalhe": "FT"
     },
     {
      "casa": "Casa Pia",
@@ -2268,20 +2295,29 @@
      "estado": "pre",
      "inicio_iso": "2026-12-29T20:45Z",
      "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Estoril",
+     "fora": "Alverca",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-30T20:15Z",
+     "detalhe": "Scheduled"
     }
    ],
    "tabela": [
     {
      "pos": 1,
      "equipa": "FC Porto",
-     "j": 15,
-     "v": 14,
+     "j": 16,
+     "v": 15,
      "e": 1,
      "d": 0,
-     "gf": 38,
-     "ga": 12,
-     "sg": 26,
-     "pts": 43
+     "gf": 41,
+     "ga": 13,
+     "sg": 28,
+     "pts": 46
     },
     {
      "pos": 2,
@@ -2394,13 +2430,13 @@
     {
      "pos": 11,
      "equipa": "C.D. Nacional",
-     "j": 15,
+     "j": 16,
      "v": 5,
      "e": 2,
-     "d": 8,
-     "gf": 15,
-     "ga": 25,
-     "sg": -10,
+     "d": 9,
+     "gf": 16,
+     "ga": 28,
+     "sg": -12,
      "pts": 17
     },
     {
