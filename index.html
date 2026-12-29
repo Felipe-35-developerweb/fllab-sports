@@ -505,6 +505,88 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:
 .top5{margin-bottom:20px}
 .ultimas{margin-top:36px}
 .note{font-size:13px;line-height:1.6}
+
+/* ===== Padrões premium com parcimónia (29/12/2026): micro-interações, reveal
+   suave e números grandes. Só transform/opacity; sem 3D, sem vídeo, sem
+   scroll-jacking. Conteúdo visível sem JS (a classe js-rv só entra com JS). */
+.artcard,.bloco-foto,.lcard,.scard,.hero-fixo,.podcall{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.ph img{transition:transform .5s ease}
+.titulos .t,.ult-lista .t{transition:color .2s ease,transform .2s ease}
+.vertudo,.grp button,.tabs button{transition:color .2s ease,background-color .2s ease,border-color .2s ease}
+@media(hover:hover) and (pointer:fine){
+.artcard:hover,.bloco-foto:hover,.lcard:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(7,18,36,.14);border-color:var(--ac)}
+.scard:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(7,18,36,.12)}
+.hero-fixo:hover{transform:translateY(-2px)}
+.podcall:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(7,18,36,.28)}
+.artcard:hover .ph img,.bloco-foto:hover .ph img{transform:scale(1.04)}
+.hero-fixo:hover .ph img{transform:scale(1.03)}
+.titulos a:hover .t,.titulos button:hover .t,.ult-lista a:hover .t{color:var(--ac-tx);transform:translateX(3px)}
+}
+.artcard:active,.bloco-foto:active,.lcard:active,.scard:active,.podcall:active{transform:translateY(-1px) scale(.995)}
+.artcard:focus-visible,.bloco-foto:focus-visible,.lcard:focus-visible,.scard:focus-visible,.hero-fixo:focus-visible,.podcall:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+html.js-rv .rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+html.js-rv .rv.in{opacity:1;transform:none}
+html.js-rv .secundarias .artcard:nth-child(2){transition-delay:.07s}
+html.js-rv .secundarias .artcard:nth-child(3){transition-delay:.14s}
+/* Artilharia/líderes: o número manda (comparativo desportivo, dados reais) */
+.statcard .srow .val{font:900 27px/1 Archivo,Montserrat,sans-serif;color:var(--ac-tx);letter-spacing:-.01em}
+.lcard .pts{font:900 24px/1.1 Archivo,Montserrat,sans-serif;color:var(--ac-tx)}
+.lcard .sub2{display:block;margin-top:2px}
+/* Sobre + números do site */
+.sobre{margin-top:40px;border-top:3px solid var(--fr);padding-top:18px}
+.sobre .kick{color:var(--ac-tx)}
+.sobre h2{font:900 clamp(26px,5.4vw,38px)/1.08 Archivo,Montserrat,sans-serif;letter-spacing:-.015em;margin:8px 0 12px;max-width:16em}
+.sobre h2 em{font-style:normal;color:var(--ac-tx)}
+.sobre p{font-size:16px;line-height:1.6;color:var(--mut);margin:0 0 12px;max-width:44em}
+.sobre p b{color:var(--tx)}
+.sobre-nums{list-style:none;margin:22px 0 6px;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sobre-nums li{background:var(--card);padding:18px 16px 14px}
+.sobre-nums .num{display:block;font:900 clamp(38px,9vw,56px)/1 Archivo,Montserrat,sans-serif;letter-spacing:-.02em;color:var(--tx)}
+.sobre-nums li:nth-child(odd) .num{color:var(--ac-tx)}
+.sobre-nums .lab{display:block;margin-top:7px;font-size:12.5px;line-height:1.45;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+@media(min-width:760px){.sobre-nums{grid-template-columns:repeat(3,1fr)}}
+.sobre .sobre-nota{font-size:13px;margin-top:12px}
+@media(prefers-reduced-motion:reduce){
+.artcard,.bloco-foto,.lcard,.scard,.hero-fixo,.podcall,.ph img,.titulos .t,.ult-lista .t,.vertudo,.grp button,.tabs button{transition:none!important}
+.artcard:hover,.bloco-foto:hover,.lcard:hover,.scard:hover,.hero-fixo:hover,.podcall:hover,.artcard:active,.bloco-foto:active,.lcard:active,.scard:active,.podcall:active{transform:none!important}
+.artcard:hover .ph img,.bloco-foto:hover .ph img,.hero-fixo:hover .ph img{transform:none!important}
+.titulos a:hover .t,.titulos button:hover .t,.ult-lista a:hover .t{transform:none!important}
+html.js-rv .rv{opacity:1!important;transform:none!important;transition:none!important}
+}
+
+/* ===== Padrões de galeria com parcimónia (29/12/2026): chips de filtro,
+   grelha de cartões visuais com etiqueta de categoria e pesquisa leve.
+   Nada escondido por defeito; filtrar é sempre escolha do leitor. */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.chipf{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 13.5px Archivo,Montserrat,sans-serif;cursor:pointer;transition:border-color .2s ease,background-color .2s ease,color .2s ease,transform .2s ease}
+.chipf .n{opacity:.6;font-weight:600;margin-left:5px}
+.chipf[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chipf:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+@media(hover:hover) and (pointer:fine){.chipf:hover{border-color:var(--ac);transform:translateY(-1px)}}
+.chipf:active{transform:scale(.98)}
+.pod .chipf{background:transparent;color:var(--podtx);border-color:rgba(255,255,255,.28)}
+.pod .chipf[aria-pressed="true"]{background:#F5B93F;border-color:#F5B93F;color:#071224}
+.bloggrid{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:760px){.bloggrid{grid-template-columns:1fr 1fr}}
+.bloggrid .artcard{margin:0;height:100%}
+.catag{display:inline-block;background:var(--navy);color:#fff;font:800 11px Archivo,Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:3px;margin-bottom:8px}
+.filtro-estado{font-size:13px;color:var(--mut);margin:0 0 14px}
+.busca{margin:18px 0 2px}
+.busca-box{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 14px;transition:border-color .2s ease,box-shadow .2s ease}
+.busca-box:focus-within{border-color:var(--ac);box-shadow:0 6px 18px rgba(7,18,36,.10)}
+.busca-box svg{flex:none;color:var(--mut)}
+.busca input{flex:1;min-width:0;min-height:48px;border:0;background:none;color:var(--tx);font:500 16px Inter,system-ui,sans-serif;outline:none}
+.busca input::placeholder{color:var(--mut)}
+.busca-res{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.busca-res button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;background:none;border:0;border-top:1px solid var(--line);color:var(--tx);font:inherit;text-align:left;cursor:pointer;transition:background-color .15s ease}
+.busca-res button:first-child{border-top:0}
+.busca-res button:hover,.busca-res button:focus-visible{background:var(--bg);outline:none}
+.busca-res .tag{flex:none;background:var(--navy);color:#fff;font:800 10.5px Archivo,Montserrat,sans-serif;letter-spacing:.09em;text-transform:uppercase;padding:4px 8px;border-radius:3px}
+.busca-res .tt{display:block;font:700 15px/1.3 Archivo,Montserrat,sans-serif}
+.busca-res .ss{display:block;font-size:12.5px;color:var(--mut);margin-top:1px}
+.busca-vazio{padding:14px;font-size:14px;color:var(--mut)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.chipf,.busca-box,.busca-res button{transition:none!important}.chipf:hover,.chipf:active{transform:none!important}}
 </style>
 <script>document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.style.display='none'},true);</script>
 </head>
@@ -520,6 +602,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:
 <section id="capa" aria-label="Capa">
 <div class="scoresbar"><div class="scores-h"><h2>Hoje</h2><button class="vertudo" type="button" data-go="Hoje">Todos os jogos →</button></div>
 <div class="strip" id="strip" aria-label="Jogos de hoje e últimos resultados"></div></div>
+<div class="busca">
+<label class="sr-only" for="buscaInput">Pesquisar equipa, artigo, episódio ou competição</label>
+<div class="busca-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="buscaInput" type="search" placeholder="Pesquisar equipa, artigo, episódio…" autocomplete="off" aria-expanded="false" aria-controls="buscaRes"></div>
+<div class="busca-res" id="buscaRes" role="listbox" aria-label="Resultados da pesquisa" hidden></div>
+<p class="sr-only" role="status" id="buscaEstado"></p>
+</div>
+
 
 <div class="front">
 <div>
@@ -633,6 +722,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:
 <li><a href="#artigo/betis-atletico-6-5"><time>06/12</time><span><span class="t">Betis 6 x 5 Atlético: a maior loucura da La Liga em 76 anos</span><span class="s">La Liga</span></span></a></li>
 <li><a href="#artigo/palmeiras-copa-do-brasil"><time>06/12</time><span><span class="t">Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha</span><span class="s">Copa do Brasil</span></span></a></li>
 </ul>
+</div>
+
+<div class="bloco sobre rv" aria-labelledby="sobreTitulo">
+<span class="kick">Sobre</span>
+<h2 id="sobreTitulo">Sobre o F·L LAB Football: futebol com <em>números que se podem conferir</em></h2>
+<p>Resultados, tabelas, artilharia e assistências chegam de um <b>coletor automático que recolhe dados de hora a hora</b> — a capa, os artigos e o mercado são editoriais. Quando um número está nesta página, ou veio do coletor ou tem fonte citada; <b>rumor aparece como rumor, com a fonte ao lado</b>, nunca disfarçado de facto.</p>
+<p>As fotografias são <b>reais, com licença livre e crédito</b> em cada legenda e no rodapé — nada de imagens geradas por IA a fingir ser o jogo. E às <b>segundas e quintas, às 21h de Lisboa</b>, o Muse e o Alex contam a jornada no podcast <i>Noite de Champions</i>, um episódio por liga e o mercado da semana.</p>
+<ul class="sobre-nums">
+<li aria-label="21 competições no coletor automático"><span aria-hidden="true"><span class="num" data-v="21">21</span><span class="lab">competições no coletor</span></span></li>
+<li aria-label="24 recolhas programadas por dia, de hora a hora"><span aria-hidden="true"><span class="num" data-v="24">24</span><span class="lab">recolhas programadas / dia</span></span></li>
+<li aria-label="35 abas de competições, mercado, blog e podcast"><span aria-hidden="true"><span class="num" data-v="35">35</span><span class="lab">abas para explorar</span></span></li>
+<li aria-label="11 competições com artilharia e assistências automáticas"><span aria-hidden="true"><span class="num" data-v="11">11</span><span class="lab">com artilharia e assistências</span></span></li>
+<li aria-label="12 artigos completos para ler no site"><span aria-hidden="true"><span class="num" data-v="12">12</span><span class="lab">artigos completos</span></span></li>
+<li aria-label="10 episódios do podcast Noite de Champions"><span aria-hidden="true"><span class="num" data-v="10">10</span><span class="lab">episódios do podcast</span></span></li>
+</ul>
+<p class="sobre-nota">Números conferidos no próprio site a 29/12/2026: competições e recolhas do coletor, abas da navegação, artigos publicados e episódios na aba Podcast.</p>
 </div>
 </section>
 <section id="artigo" aria-label="Artigo" hidden></section>
@@ -891,7 +996,14 @@ var NG=[["27/12, 20:30","Rockets","Thunder","Jogo de domingo"],["28/12, 00:00","
 function nba(){var h3='<h2 style="font-size:20px;margin-top:20px">';return '<h2>Leste</h2><p class="hint">O número à direita são as vitórias. Toque em um time para ver o aproveitamento.</p>'+nbaT(NE)+'<h2>Oeste</h2>'+nbaT(NW)+'<p class="lg"><span><b style="background:var(--w)"></b>vitórias</span><span><b style="background:var(--l)"></b>derrotas</span><span><b style="background:var(--ac)"></b>playoffs diretos (top 6)</span></p><h2>NBA Cup</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Celtics, campeão da NBA Cup</div><p>O Boston bateu o San Antonio por 94 a 84 na final, sexta (11/12), no Hinkle Fieldhouse, em Indianápolis. O Jayson Tatum foi eleito o MVP do torneio, e o Paul George fez 22 pontos na decisão. O Wembanyama fez 30 pontos e 14 rebotes, e o Spurs perdeu a segunda final seguida da Cup. A final não conta na campanha da temporada regular.</p></div>'+res([["Celtics","Spurs",94,84]])+'<h2>Jogos da semana</h2><p class="hint">De domingo (20/12) a sábado (26/12), no horário de Lisboa. Os jogos da noite de domingo (27/12) estão em Próximos jogos.</p>'+h3+'Sábado, 26/12</h2>'+res([["Wizards","Trail Blazers",123,113],["Hawks","Hornets",107,111],["Jazz","Pacers",114,118],["Nets","Pelicans",113,110],["Magic","Raptors",94,84],["Bulls","Pistons",106,115],["Mavericks","Suns",117,109],["Clippers","Grizzlies",100,122]])+h3+'Natal, sexta 25/12</h2>'+res([["Knicks","Spurs",91,93],["Celtics","Heat",131,85],["Lakers","76ers",104,126],["Timberwolves","Thunder",107,114],["Warriors","Nuggets",108,116]])+h3+'Quinta, 24/12 (madrugada)</h2>'+res([["Hawks","Pistons",129,102],["Magic","Hornets",114,129],["Wizards","Cavaliers",112,125],["Celtics","Trail Blazers",107,104],["Nets","Spurs",90,94],["Heat","Bulls",110,143],["Knicks","Jazz",114,127],["76ers","Rockets",97,124],["Pelicans","Thunder",98,108],["Timberwolves","Bucks",104,96],["Pacers","Suns",111,82],["Raptors","Grizzlies",104,141],["Warriors","Clippers",109,114],["Lakers","Nuggets",110,132],["Kings","Mavericks",111,117]])+h3+'Quarta, 23/12</h2>'+res([["Wizards","Raptors",109,102],["Thunder","Pistons",117,127],["Warriors","Mavericks",118,128]])+h3+'Terça, 22/12</h2>'+res([["Hornets","76ers",107,96],["Magic","Kings",136,103],["Cavaliers","Knicks",107,100],["Heat","Bulls",128,122],["Nets","Trail Blazers",112,95],["Timberwolves","Suns",113,119],["Pelicans","Grizzlies",90,102],["Spurs","Bucks",118,103],["Lakers","Pacers",109,108],["Clippers","Nuggets",88,126]])+h3+'Segunda, 21/12</h2>'+res([["Hawks","Thunder",110,120],["Pelicans","Spurs",96,109],["Bucks","Warriors",101,116],["Celtics","Pistons",118,115],["Clippers","Pacers",124,132]])+h3+'Domingo, 20/12</h2>'+res([["Wizards","Nets",102,105],["Rockets","Raptors",106,108],["Grizzlies","Suns",96,105],["Cavaliers","Jazz",119,115],["Heat","Kings",119,107]])+h3+'Próximos jogos</h2>'+NG.map(function(g){return '<div class="m"><div class="mt"><span>'+g[1]+' x '+g[2]+'</span><small>'+g[0]+'</small></div><p class="hint" style="margin:6px 0 0">'+g[3]+'</p></div>'}).join("")}
 function f1(){var pd=[["1º Verstappen (Red Bull)","vitória"],["2º Piastri (McLaren)","+1.672"],["3º Antonelli (Mercedes)","+2.315"],["4º Russell (Mercedes)",""],["5º Norris (McLaren)",""]],st=[["Antonelli",442],["Verstappen",341],["Russell",294],["Norris",284],["Hamilton",283]];return '<h2>Temporada 2026 encerrada</h2><p class="hint">Kimi Antonelli é campeão de pilotos, com 101 pontos de vantagem sobre o Verstappen, e a Mercedes é campeã de construtores.</p><div class="m"><div class="mt"><span>Corridas disputadas</span><small>23 de 23</small></div><div class="pb">'+pseg("--ac",100,0)+'</div></div><h2>Abu Dhabi, corrida final (6/12)</h2><div class="m">'+pd.map(function(r){return '<div class="mt"><span>'+r[0]+'</span><small>'+r[1]+'</small></div>'}).join("")+'<p class="hint" style="margin:8px 0 0">O Verstappen passou o Piastri na penúltima volta e venceu a corrida, a última com o engenheiro Gianpiero Lambiase, que vai para a McLaren em 2027. O Antonelli, campeão, foi o terceiro. Uma punição ao Norris depois da corrida tirou da McLaren o terceiro lugar entre os construtores, que ficou com a Red Bull.</p></div><h2>Classificação final de pilotos</h2>'+st.map(function(v,i){return '<div class="m"><div class="mt"><span>'+v[0]+'</span><small>'+v[1]+' pts</small></div><div class="pb">'+pseg("--ac",v[1]/442*100,i*80)+'</div></div>'}).join("")+'<h2>Construtores</h2><div class="m"><div class="mt"><span>Mercedes</span><small>campeã</small></div></div><div class="m"><div class="mt"><span>Ferrari</span><small>2ª</small></div></div><div class="m"><div class="mt"><span>Red Bull</span><small>3ª, com 485 pontos</small></div></div>'}
 var UA=[["Grupo A1",[["França",4,1,1,10,6,13],["Bélgica",4,0,2,12,7,12],["Itália",3,1,2,12,10,10],["Türkiye",0,0,6,4,15,0]]],["Grupo A2",[["Alemanha",3,2,1,11,3,11],["Holanda",3,2,1,14,10,11],["Grécia",3,2,1,6,10,11],["Sérvia",0,0,6,4,12,0]]],["Grupo A3",[["Inglaterra",5,0,1,19,6,15],["Espanha",5,0,1,16,8,15],["Croácia",2,0,4,7,17,6],["Tchéquia",0,0,6,3,14,0]]],["Grupo A4",[["Portugal",5,0,1,13,10,15],["Noruega",3,0,3,12,11,9],["Dinamarca",3,0,3,13,11,9],["Gales",1,0,5,5,11,3]]]];
-function blogH(){return '<h2>Blog</h2><p class="hint">Notícias e análises com as nossas palavras e as fontes citadas. Toque numa matéria para abrir o artigo completo.</p>'+ARTIGOS.map(function(a){return artCard(a,true)}).join("")}
+function catArtigo(a){var m={"Globe Soccer Awards 2026":"Prémios","NBA":"NBA","Mercado da bola":"Mercado","Copa do Brasil":"América do Sul","Libertadores":"América do Sul","Seleções":"Seleções","Liga das Nações":"Seleções"};return m[a.seccao]||"Europa"}
+function blogH(){var cats=["Todos","Europa","América do Sul","Seleções","NBA","Mercado","Prémios"];
+ var chips=cats.map(function(c){var n=c==="Todos"?ARTIGOS.length:ARTIGOS.filter(function(a){return catArtigo(a)===c}).length;
+  return '<button class="chipf" type="button" data-filtro-blog="'+c+'" aria-pressed="'+(c==="Todos")+'">'+c+'<span class="n">'+n+'</span></button>'}).join("");
+ return '<h2>Blog</h2><p class="hint">Notícias e análises com as nossas palavras e as fontes citadas. Toque numa matéria para abrir o artigo completo — ou filtre por categoria.</p>'
+ +'<div class="chips" role="group" aria-label="Filtrar artigos por categoria">'+chips+'</div>'
+ +'<p class="filtro-estado" role="status" id="blogEstado">A mostrar '+ARTIGOS.length+' artigos.</p>'
+ +'<div class="bloggrid" id="blogGrid">'+ARTIGOS.map(function(a){return artCard(a,true)}).join("")+'</div>'}
 var KO=[["Espanha","França"],["Holanda","Portugal"],["Noruega","Inglaterra"],["Bélgica","Alemanha"]];
 function bkH(){return '<h2>Fase final</h2><p class="hint">O sorteio saiu em 20/11. As quartas têm ida e volta: o primeiro time de cada cartão joga a ida em casa, de 25 a 27 de março, e a volta é de 28 a 30. Semifinais e final são jogos únicos, em junho, num só local.</p><div class="bk">'+KO.map(function(k,i){return '<div class="bq" style="grid-row:'+(i+1)+';transition-delay:'+(i*90)+'ms"><b>'+k[0]+'</b><span>x '+k[1]+'</span><small>ida 25-27/03 · volta 28-30/03</small></div>'}).join("")+'<div class="bs" style="grid-row:1 / span 2;transition-delay:450ms"><b>Semifinal 1</b><small>Espanha-França x Holanda-Portugal</small></div><div class="bs" style="grid-row:3 / span 2;transition-delay:520ms"><b>Semifinal 2</b><small>Noruega-Inglaterra x Bélgica-Alemanha</small></div><div class="bf" style="grid-row:1 / span 4;transition-delay:650ms"><b>Final</b><small>13/06/2027</small></div></div><h2 style="font-size:20px;margin-top:26px">Repescagem A/B</h2><p class="hint">Gales x Eslovênia e Irlanda x Croácia, nas mesmas datas de março. As outras duas chaves eu ainda não encontrei.</p>'}
 var MK=[["Transferências",[
@@ -1088,8 +1200,9 @@ h+='<div class="chapbar" aria-hidden="true"><i style="width:'+Math.round((cap+1)
 h+='<div class="chapsum"><b>'+e.cap[cap][0]+'.</b> '+e.cap[cap][1]+'</div>';
 h+=e.audio_url?'<div class="podaudio"><audio controls preload="none" src="'+e.audio_url+'" style="width:100%"></audio></div>':'<div class="podaudio"><span aria-hidden="true">🎧</span><span><b>Áudio em breve</b> — a caminho do Spotify, Apple e YouTube. Por agora, sinopses, placares e capítulos de cada episódio.</span></div>';
 return h}
+function catEp(e){return e.liga==="Mercado da bola"?"Transferências":(e.ep==="EP1"?"Estreia":"Por liga")}
 function epCard(e,i,sel){
-return '<button class="ep" type="button" data-ep="'+i+'" aria-pressed="'+!!sel+'"><span class="eppill">'+e.ep+' · '+e.liga+(i===0?' · mais recente':'')+'</span><h3>'+e.titulo+'</h3><p>'+e.resumo+'</p>'
+return '<button class="ep" type="button" data-ep="'+i+'" data-cat="'+catEp(e)+'" aria-pressed="'+!!sel+'"><span class="eppill">'+e.ep+' · '+e.liga+(i===0?' · mais recente':'')+'</span><h3>'+e.titulo+'</h3><p>'+e.resumo+'</p>'
 +e.placares.map(function(m){return '<p class="sc2">'+crest(m[0],"sm")+' '+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+' '+crest(m[1],"sm")+'</p>'}).join("")
 +'<div class="epmeta">'+e.data+' · '+e.dur+'</div></button>'}
 function centralPanel(i){
@@ -1111,6 +1224,10 @@ h+='<figure class="podcover" style="margin:0">'+ball+'<div class="ct">Noite de<b
 h+='<div class="sec" id="podFeatSec"><h2>Episódio em destaque</h2><small>toque num capítulo</small></div>';
 h+='<article class="podfeat" id="podFeat" data-ep-atual="0">'+podFeat(0,0)+'</article>';
 h+='<div class="sec" id="podEps"><h2>Episódios</h2><small>9–28/12/2026 · toque para destacar</small></div>';
+var podCats=["Todos","Por liga","Transferências","Estreia"];
+h+='<div class="chips" role="group" aria-label="Filtrar episódios">'+podCats.map(function(c){var n=c==="Todos"?EPS.length:EPS.filter(function(e){return catEp(e)===c}).length;
+ return '<button class="chipf" type="button" data-filtro-pod="'+c+'" aria-pressed="'+(c==="Todos")+'">'+c+'<span class="n">'+n+'</span></button>'}).join("")+'</div>';
+h+='<p class="filtro-estado" role="status" id="podEstado" style="color:#a8b4d6">A mostrar '+EPS.length+' episódios.</p>';
 h+='<div class="epgrid" id="epGrid">'+EPS.map(function(e,i){return epCard(e,i,i===0)}).join("")+'</div>';
 h+='<p class="hint" style="margin-top:10px">A numeração é a original do podcast — há dois EP5, um da Conference League e outro da Ligue 1. A renumeração até EP20 está proposta e por aprovar: a Ligue 1 de 13/12 manteria o EP5 e a Conference de 17/12 passaria a EP13. O EP1 pré-jogo fica de fora até decisão.</p>';
 h+='<div class="sec"><h2>Transferências</h2><small>episódio de 28/12/2026 · 12min32</small></div>';
@@ -1270,9 +1387,9 @@ var ARTIGOS=[
 ];
 function artBySlug(s){return ARTIGOS.find(function(a){return a.slug===s})}
 function artCard(a,comImg){
- return '<a class="artcard" href="#artigo/'+a.slug+'">'
+ return '<a class="artcard" data-cat="'+catArtigo(a)+'" href="#artigo/'+a.slug+'">'
  +(comImg&&a.img?'<span class="ph"><span class="ini" aria-hidden="true">'+a.seccao.replace(/[^A-Za-zÀ-ÿ ]/g,"").split(" ").map(function(w){return w[0]}).join("").slice(0,3).toUpperCase()+'</span><img src="'+a.img+'" alt="'+a.alt+'" loading="lazy" style="object-position:'+(a.pos||"center")+'"></span>':'')
- +'<span class="in" style="display:block"><span class="kick">'+a.kick+'</span><h3>'+a.titulo+'</h3><p>'+a.sub+'</p>'
+ +'<span class="in" style="display:block"><span class="catag">'+catArtigo(a)+'</span><br><span class="kick">'+a.kick+'</span><h3>'+a.titulo+'</h3><p>'+a.sub+'</p>'
  +'<span class="meta" style="display:block">'+a.data+' · F·L LAB · Ler artigo →</span></span></a>'}
 
 $("#tabs").insertAdjacentHTML("beforeend",C.map(function(x,i){return '<button role="tab" aria-selected="false" data-t="'+i+'">'+x.n+'</button>'}).join(""));
@@ -1504,6 +1621,87 @@ function rota(){
  if(!$("#capa").hidden||$("#panels").style.display==="none")capa()}
 window.addEventListener("hashchange",rota);
 capa();rota();
+/* Reveal suave + contagem dos números do Sobre (uma vez). Sem JS ou com
+   prefers-reduced-motion, tudo fica visível e com o valor final. */
+(function(){
+ var alvos=$$("#capa .bloco,#capa .secundarias .artcard,#capa .ultimas");
+ alvos.forEach(function(el){el.classList.add("rv")});
+ var nums=$$(".sobre-nums .num");
+ function contar(el){
+  if(el.dataset.feito)return;el.dataset.feito="1";
+  var v=+el.dataset.v;if(calm||!v||!window.requestAnimationFrame){el.textContent=v;return}
+  var ini=null;el.textContent="0";
+  (function passo(t){if(ini===null)ini=t;var p=Math.min((t-ini)/1100,1);
+   el.textContent=Math.round(v*(1-Math.pow(1-p,3)));
+   if(p<1)requestAnimationFrame(passo);else el.textContent=v})(performance.now());
+ }
+ function mostrar(el){el.classList.add("in");
+  if(el.classList.contains("sobre"))nums.forEach(contar);
+  /* depois do reveal, devolve o elemento às micro-interações normais */
+  setTimeout(function(){el.classList.remove("rv","in")},850)}
+ if(calm||!("IntersectionObserver" in window)){alvos.forEach(mostrar);return}
+ var vh=window.innerHeight||800;
+ alvos.forEach(function(el){if(el.getBoundingClientRect().top<vh*0.92)mostrar(el)});
+ document.documentElement.classList.add("js-rv");
+ var io=new IntersectionObserver(function(entradas){
+  entradas.forEach(function(e){if(e.isIntersecting){mostrar(e.target);io.unobserve(e.target)}});
+ },{rootMargin:"0px 0px -8% 0px",threshold:0.08});
+ alvos.forEach(function(el){if(!el.classList.contains("in"))io.observe(el)});
+})();
+/* Filtros por chips (Blog e Podcast) + pesquisa leve da capa.
+   Por defeito está tudo visível; filtrar/pesquisar é escolha do leitor. */
+(function(){
+ function filtrar(attr,seletor,estadoId,unidade){
+  document.addEventListener("click",function(e){
+   var b=e.target.closest?e.target.closest("["+attr+"]"):null;if(!b)return;
+   var cat=b.getAttribute(attr),vis=0;
+   $$("["+attr+"]").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+   $$(seletor).forEach(function(card){var on=cat==="Todos"||card.dataset.cat===cat;card.hidden=!on;if(on)vis++});
+   var st=document.getElementById(estadoId);
+   if(st)st.textContent="A mostrar "+vis+" "+unidade+(cat==="Todos"?".":" em "+cat+".");
+  });
+ }
+ filtrar("data-filtro-blog","#blogGrid .artcard","blogEstado","artigos");
+ filtrar("data-filtro-pod","#epGrid .ep","podEstado","episódios");
+
+ var input=$("#buscaInput"),res=$("#buscaRes"),estado=$("#buscaEstado");
+ if(!input||!res)return;
+ var indice=null;
+ function escB(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+ function norm(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+ function construir(){
+  indice=[];
+  ARTIGOS.forEach(function(a){indice.push({tipo:"Artigo",titulo:a.titulo,sub:a.seccao+" · "+a.data,busca:norm(a.titulo+" "+a.seccao+" "+catArtigo(a)),acao:function(){location.hash="#artigo/"+a.slug}})});
+  EPS.forEach(function(e,i){indice.push({tipo:"Episódio",titulo:e.titulo,sub:"Noite de Champions · "+e.liga+" · "+e.data,busca:norm(e.titulo+" "+e.liga+" podcast noite de champions"),acao:function(){goTo("Podcast");selEp(i,true)}})});
+  C.forEach(function(c){indice.push({tipo:"Competição",titulo:c.n,sub:"Abrir a aba",busca:norm(c.n),acao:function(){goTo(c.n)}})});
+  [["Premier League",PL],["La Liga",LL],["Serie A",SA],["Bundesliga",BL],["Ligue 1",L1]].forEach(function(L){
+   L[1].forEach(function(r){indice.push({tipo:"Equipa",titulo:r[0],sub:L[0]+" · ver a tabela",busca:norm(r[0]+" "+L[0]),acao:function(){goTo(L[0])}})});
+  });
+ }
+ function fechar(){res.hidden=true;res.innerHTML="";input.setAttribute("aria-expanded","false");if(estado)estado.textContent=""}
+ input.addEventListener("input",function(){
+  var q=norm(input.value.trim());
+  if(q.length<2){fechar();return}
+  if(!indice)construir();
+  var achados=indice.filter(function(x){return x.busca.indexOf(q)>=0})
+   .sort(function(a,b){return (norm(b.titulo).indexOf(q)===0)-(norm(a.titulo).indexOf(q)===0)})
+   .slice(0,8);
+  input.setAttribute("aria-expanded","true");res.hidden=false;
+  if(estado)estado.textContent=achados.length?achados.length+" resultados.":"Sem resultados.";
+  res.innerHTML=achados.length?achados.map(function(x,i){
+   return '<button type="button" role="option" data-res="'+i+'"><span class="tag">'+x.tipo+'</span><span><span class="tt">'+escB(x.titulo)+'</span><span class="ss">'+escB(x.sub)+'</span></span></button>'
+  }).join(""):'<p class="busca-vazio">Sem resultados para “'+escB(input.value.trim())+'”. Tente uma equipa, uma competição ou um tema.</p>';
+  $$("#buscaRes [data-res]").forEach(function(b){
+   b.addEventListener("click",function(){var x=achados[+b.dataset.res];fechar();input.value="";x.acao()});
+  });
+ });
+ input.addEventListener("keydown",function(e){
+  if(e.key==="Escape"){input.value="";fechar()}
+  if(e.key==="Enter"){var primeiro=$("#buscaRes [data-res]");if(primeiro){e.preventDefault();primeiro.click()}}
+ });
+})();
+
+
 document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.classList.add('imgfail')},true);
 </script>
 </body>
