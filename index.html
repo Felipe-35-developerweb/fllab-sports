@@ -569,6 +569,9 @@ html.js-rv .rv{opacity:1!important;transform:none!important;transition:none!impo
 .bloggrid{display:grid;grid-template-columns:1fr;gap:20px}
 @media(min-width:760px){.bloggrid{grid-template-columns:1fr 1fr}}
 .bloggrid .artcard{margin:0;height:100%}
+/* Filtros: .artcard tem display:block, que anulava o [hidden] do browser —
+   sem esta regra o filtro mudava o texto mas não escondia cartões. */
+[hidden]{display:none!important}
 .catag{display:inline-block;background:var(--navy);color:#fff;font:800 11px Archivo,Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:3px;margin-bottom:8px}
 .filtro-estado{font-size:13px;color:var(--mut);margin:0 0 14px}
 .busca{margin:18px 0 2px}
@@ -730,12 +733,12 @@ html.js-rv .rv{opacity:1!important;transform:none!important;transition:none!impo
 <p>Resultados, tabelas, artilharia e assistências chegam de um <b>coletor automático que recolhe dados de hora a hora</b> — a capa, os artigos e o mercado são editoriais. Quando um número está nesta página, ou veio do coletor ou tem fonte citada; <b>rumor aparece como rumor, com a fonte ao lado</b>, nunca disfarçado de facto.</p>
 <p>As fotografias são <b>reais, com licença livre e crédito</b> em cada legenda e no rodapé — nada de imagens geradas por IA a fingir ser o jogo. E às <b>segundas e quintas, às 21h de Lisboa</b>, o Muse e o Alex contam a jornada no podcast <i>Noite de Champions</i>, um episódio por liga e o mercado da semana.</p>
 <ul class="sobre-nums">
-<li aria-label="21 competições no coletor automático"><span aria-hidden="true"><span class="num" data-v="21">21</span><span class="lab">competições no coletor</span></span></li>
-<li aria-label="24 recolhas programadas por dia, de hora a hora"><span aria-hidden="true"><span class="num" data-v="24">24</span><span class="lab">recolhas programadas / dia</span></span></li>
-<li aria-label="35 abas de competições, mercado, blog e podcast"><span aria-hidden="true"><span class="num" data-v="35">35</span><span class="lab">abas para explorar</span></span></li>
-<li aria-label="11 competições com artilharia e assistências automáticas"><span aria-hidden="true"><span class="num" data-v="11">11</span><span class="lab">com artilharia e assistências</span></span></li>
-<li aria-label="12 artigos completos para ler no site"><span aria-hidden="true"><span class="num" data-v="12">12</span><span class="lab">artigos completos</span></span></li>
-<li aria-label="10 episódios do podcast Noite de Champions"><span aria-hidden="true"><span class="num" data-v="10">10</span><span class="lab">episódios do podcast</span></span></li>
+<li aria-label="21 competições acompanhadas pelo coletor automático"><span aria-hidden="true"><span class="num" data-v="21">21</span><span class="lab">competições acompanhadas pelo coletor</span></span></li>
+<li aria-label="24 recolhas do coletor por dia, de hora a hora"><span aria-hidden="true"><span class="num" data-v="24">24</span><span class="lab">recolhas do coletor por dia</span></span></li>
+<li aria-label="35 abas de navegação no site"><span aria-hidden="true"><span class="num" data-v="35">35</span><span class="lab">abas de navegação no site</span></span></li>
+<li aria-label="11 competições com artilharia e assistências automáticas"><span aria-hidden="true"><span class="num" data-v="11">11</span><span class="lab">competições com artilharia e assistências</span></span></li>
+<li aria-label="12 artigos completos publicados no Blog"><span aria-hidden="true"><span class="num" data-v="12">12</span><span class="lab">artigos completos no Blog</span></span></li>
+<li aria-label="10 episódios do podcast Noite de Champions"><span aria-hidden="true"><span class="num" data-v="10">10</span><span class="lab">episódios do podcast Noite de Champions</span></span></li>
 </ul>
 <p class="sobre-nota">Números conferidos no próprio site a 29/12/2026: competições e recolhas do coletor, abas da navegação, artigos publicados e episódios na aba Podcast.</p>
 </div>
