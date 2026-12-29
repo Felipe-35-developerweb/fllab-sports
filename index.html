@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>F·L LAB Football</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f6fc;--card:#ffffff;--tx:#10214f;--mut:#5a678f;--line:#d9e0f1;--ac:#e8530f;--w:#16915a;--d:#b57900;--l:#d63a4c;--track:#e3e8f5;--fr:#10214f;--tr:#10214f;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -348,6 +348,59 @@ img.imgfail{display:none!important}
 .art-src a{color:var(--ac)}
 .relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:460px){.relgrid{grid-template-columns:1fr}}
+
+/* ===== FUSÃO A+B: capa jornal × ilha navy/dourado do podcast ===== */
+:root{--navy:#071224;--navy2:#0b1b33;--gold:#F5B93F}
+body{font-family:Inter,system-ui,sans-serif}
+h1,h2,h3,.wm,.slide h2,.bloco-h h2{font-family:Archivo,Montserrat,system-ui,sans-serif}
+.hero{margin:14px -4px 0;padding:24px 22px 26px;border-radius:24px;color:#fff;background:radial-gradient(130% 170% at 88% -30%,#1d2f6e 0%,var(--navy2) 48%,var(--navy) 100%);box-shadow:0 18px 40px rgba(7,18,36,.35);overflow:hidden}
+.hero::before{top:14px;left:14px;border-color:rgba(245,185,63,.85)}
+.hero::after{bottom:14px;right:14px;border-color:var(--ac)}
+.hero .sub{color:#aebadd}
+.hero .th{border-color:rgba(255,255,255,.28);color:#fff;background:rgba(255,255,255,.06)}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero .m-nv{fill:#fff}.hero .m-tr path{stroke:rgba(255,255,255,.35)}
+/* Ticker em carrossel */
+.ticker{position:relative;display:block;overflow:hidden;margin:16px 0 14px;padding:0;border-radius:16px;background:linear-gradient(90deg,var(--navy),var(--navy2));border:1px solid rgba(245,185,63,.35);box-shadow:0 10px 26px rgba(7,18,36,.28)}
+.ticker .tk-label{position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;padding:0 14px;background:var(--gold);color:var(--navy);font:900 11px Archivo,Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.ticker .tk-view{overflow:hidden;margin-left:86px}
+.ticker .tk-tr{display:flex;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){.ticker .tk-tr{transition:none}}
+.ticker .tk-item{flex:0 0 100%;min-width:0;display:flex;align-items:center;gap:10px;padding:13px 44px 13px 16px;color:#fff;text-decoration:none;font:700 13.5px Archivo,Montserrat,sans-serif;letter-spacing:.02em;white-space:normal;line-height:1.3}
+.ticker .tk-item b{color:var(--gold);font-weight:900;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px;white-space:nowrap}
+.ticker .tk-item span{min-width:0}
+.ticker .tk-dots{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:flex;gap:5px;z-index:2}
+.ticker .tk-dots button{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
+.ticker .tk-dots button[aria-current="true"]{background:var(--gold);width:18px;border-radius:4px}
+@media(max-width:480px){.ticker .tk-label{padding:0 10px;font-size:10px}.ticker .tk-view{margin-left:72px}.ticker .tk-item{padding:12px 40px 12px 12px;font-size:13px}}
+/* Carrossel principal refinado */
+.car{border-radius:24px;background:var(--navy);box-shadow:0 20px 44px rgba(7,18,36,.4)}
+.slide .veil{background:linear-gradient(180deg,rgba(7,18,36,.02) 18%,rgba(7,18,36,.5) 52%,rgba(7,18,36,.97) 100%)}
+.slide .kick{color:var(--gold);font-family:Archivo,Montserrat,sans-serif;font-weight:800}
+.slide h2{font-weight:900;letter-spacing:-.02em}
+.slide .cta{background:var(--gold);color:var(--navy);font-family:Archivo,Montserrat,sans-serif;font-weight:800}
+.car-btn{background:rgba(7,18,36,.6);border:1px solid rgba(255,255,255,.25)}
+.car-dots button[aria-current="true"]{background:var(--gold)}
+/* Secções editoriais */
+.bloco{margin-top:40px}
+.bloco-h{border-top:0;padding-top:0;gap:12px}
+.bloco-h .tag{background:var(--navy);color:var(--gold);border-radius:20px;padding:6px 14px;font-family:Archivo,Montserrat,sans-serif}
+.bloco-h h2{font-weight:900;letter-spacing:-.015em}
+.bloco-h .vertudo{color:var(--ac)}
+.dcard,.artcard,.statcard,.award{border-radius:16px;box-shadow:0 8px 22px rgba(7,18,36,.08)}
+.dcard{border-top:0;border-left:5px solid var(--gold);padding:16px 18px}
+.dcard .thumb{width:calc(100% + 36px);margin:-16px -18px 12px;border-radius:12px 12px 0 0}
+.artcard img{aspect-ratio:16/8}
+.kick{font-family:Archivo,Montserrat,sans-serif;font-weight:800}
+.podcall{border-radius:24px;padding:24px}
+.grp button{border-radius:20px;font-family:Archivo,Montserrat,sans-serif;font-weight:700}
+.grp button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:var(--gold)}
+/* Artigo refinado */
+#artigo>.kick{color:#b57900}
+.art-fig{border-radius:20px;box-shadow:0 16px 36px rgba(7,18,36,.25)}
+#artigo h2.art-t{font-family:Archivo,Montserrat,sans-serif;font-weight:900}
+.art-back{border-radius:20px}
+.relgrid .artcard{border-radius:16px}
 </style>
 <script>document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.style.display='none'},true);</script>
 </head>
@@ -356,7 +409,13 @@ img.imgfail{display:none!important}
 <header class="hero"><div class="top"><a class="logo" href="#topo" aria-label="F·L LAB Football"><span id="hm0"></span><span class="wm">F·L <i>LAB</i><small>FOOTBALL</small></span></a><button class="th" id="th" type="button">Claro</button></div><div class="hb"><div><h1>Todo o futebol, em <em>dados</em>.</h1><p class="sub">Futebol e NBA até 28/12 · horários de Lisboa</p></div><div class="hm" id="hm" title="Toque para ver de novo"></div></div></header>
 
 <section id="capa" aria-label="Capa">
-<div class="ticker" aria-label="Em destaque"><span><b>Globe Soccer</b> Mbappé melhor do mundo</span><span><b>Serie A</b> Lazio líder invicta</span><span><b>Premier</b> Arsenal 38 pts</span><span><b>NBA</b> Wembanyama 41 no Natal</span><span><b>Mercado</b> Richarlison oficial</span></div>
+<div class="ticker" id="ticker" role="region" aria-roledescription="carrossel" aria-label="Destaques em linha"><span class="tk-label">Destaques</span><div class="tk-view"><div class="tk-tr" id="tkTr">
+<a class="tk-item" href="#artigo/mbappe-globe-soccer"><b>Globe Soccer</b><span>Mbappé melhor do mundo</span></a>
+<a class="tk-item" href="#artigo/lazio-lider-supercoppa"><b>Serie A</b><span>Lazio líder invicta</span></a>
+<a class="tk-item" href="#artigo/arsenal-premier"><b>Premier</b><span>Arsenal segura a liderança com 38 pts</span></a>
+<a class="tk-item" href="#artigo/nba-natal-wembanyama"><b>NBA</b><span>Wembanyama faz 41 no Natal</span></a>
+<a class="tk-item" href="#artigo/richarlison-oficial"><b>Mercado</b><span>Richarlison oficial no Trabzonspor</span></a>
+</div></div><div class="tk-dots" id="tkDots" aria-label="Escolher destaque"></div></div>
 <div class="car" id="car" role="region" aria-roledescription="carrossel" aria-label="Destaques do dia">
 <div class="car-tr" id="carTr"></div>
 <button class="car-btn prev" id="carPrev" type="button" aria-label="Destaque anterior">‹</button>
@@ -370,8 +429,8 @@ img.imgfail{display:none!important}
 <div class="sec"><h2>Líderes das ligas</h2><small>toque para abrir a tabela</small></div>
 <div class="leaders" id="leaders"></div>
 <div class="minirow" style="margin-top:12px">
-<button class="dcard" type="button" data-go="Hoje"><span class="kick">Copa Intercontinental · 16/12</span><h3>PSG campeão mundial</h3><p>Final vencida por 2–0 ao Mamelodi Sundowns, golos de Ferran Torres e Quentin Ndjantou.</p><span class="more">Final e caminho →</span></button>
-<button class="dcard" type="button" data-go="Taça de Portugal"><span class="kick">Taça de Portugal</span><h3>Grandes sem tropeçar nos oitavos</h3><p>Sporting 7–1 ao Atlético CP, Porto 2–0 em Leiria, Benfica 3–1 ao Tondela. Restantes jogos a 31/12.</p><span class="more">Resultados da Taça →</span></button>
+<button class="dcard" type="button" data-go="Hoje"><img class="thumb" src="img/parc-des-princes.jpg" alt="Parc des Princes, casa do PSG, à noite" loading="lazy"><span class="kick">Copa Intercontinental · 16/12</span><h3>PSG campeão mundial</h3><p>Final vencida por 2–0 ao Mamelodi Sundowns, golos de Ferran Torres e Quentin Ndjantou.</p><span class="more">Final e caminho →</span></button>
+<button class="dcard" type="button" data-go="Taça de Portugal"><img class="thumb" src="img/estadio-da-luz.jpg" alt="Estádio da Luz, casa do Benfica, em Lisboa" loading="lazy"><span class="kick">Taça de Portugal</span><h3>Grandes sem tropeçar nos oitavos</h3><p>Sporting 7–1 ao Atlético CP, Porto 2–0 em Leiria, Benfica 3–1 ao Tondela. Restantes jogos a 31/12.</p><span class="more">Resultados da Taça →</span></button>
 </div>
 </div>
 
@@ -407,7 +466,7 @@ img.imgfail{display:none!important}
 <nav class="grp" id="grp" aria-label="Secções"></nav>
 <nav class="tabs" role="tablist" id="tabs"><span class="ul" id="ul"></span></nav>
 <div id="panels"></div>
-<p class="note">Fotografias reais com licença livre (Wikimedia Commons), sem imagens geradas por IA: Mbappé pela França no Mundial 2026 — <a href="https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-212.jpg" target="_blank" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Estádio Olímpico de Roma, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg" target="_blank" rel="noopener">Messapi</a>, CC BY-SA 4.0; adepto da Lazio na Curva Nord, 2007 — <a href="https://commons.wikimedia.org/wiki/File:Tifosi_curva_nord_lazio.jpg" target="_blank" rel="noopener">Andrew</a>, CC BY-SA 3.0; Cristiano Ronaldo no Al-Nassr, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_23.jpg" target="_blank" rel="noopener">Mehdi Marizad</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Victor Wembanyama nos Spurs, NBA Cup 2025 — <a href="https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg" target="_blank" rel="noopener">Daiei Onoguchi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; Emirates Stadium, casa do Arsenal, 2022 — <a href="https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg" target="_blank" rel="noopener">Arne Müseler</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>; Tottenham Hotspur Stadium, 2020 — <a href="https://commons.wikimedia.org/wiki/File:South_stand_of_Tottenham_Hotspur_Stadium,_December_2020.jpg" target="_blank" rel="noopener">Hzh</a>, CC BY-SA 4.0. Fotos recortadas/redimensionadas para a página.</p>
+<p class="note">Fotografias reais com licença livre (Wikimedia Commons), sem imagens geradas por IA: Mbappé pela França no Mundial 2026 — <a href="https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-212.jpg" target="_blank" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Estádio Olímpico de Roma, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg" target="_blank" rel="noopener">Messapi</a>, CC BY-SA 4.0; adepto da Lazio na Curva Nord, 2007 — <a href="https://commons.wikimedia.org/wiki/File:Tifosi_curva_nord_lazio.jpg" target="_blank" rel="noopener">Andrew</a>, CC BY-SA 3.0; Cristiano Ronaldo no Al-Nassr, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_23.jpg" target="_blank" rel="noopener">Mehdi Marizad</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Victor Wembanyama nos Spurs, NBA Cup 2025 — <a href="https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg" target="_blank" rel="noopener">Daiei Onoguchi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; Emirates Stadium, casa do Arsenal, 2022 — <a href="https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg" target="_blank" rel="noopener">Arne Müseler</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>; Tottenham Hotspur Stadium, 2020 — <a href="https://commons.wikimedia.org/wiki/File:South_stand_of_Tottenham_Hotspur_Stadium,_December_2020.jpg" target="_blank" rel="noopener">Hzh</a>, CC BY-SA 4.0. Curva Nord da Lazio no Olímpico, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Curva_Nord_Lazio-Milan.jpg" target="_blank" rel="noopener">Tremebondo89</a>, CC BY-SA 4.0; Arsenal em ação no Emirates, 2015 — <a href="https://commons.wikimedia.org/wiki/File:Emirates_Cup_-_Arsenal_v_Wolfsburg_(20012494129).jpg" target="_blank" rel="noopener">DSanchez17</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>; troféus do Globe Soccer, gala de 2012 — <a href="https://commons.wikimedia.org/wiki/File:Globe_Soccer_Awards.jpg" target="_blank" rel="noopener">Andreab 69</a>, CC BY-SA 3.0; Parc des Princes, 2021 — <a href="https://commons.wikimedia.org/wiki/File:Parc_des_Princes_Paris_Saint_Germain_z_02.jpg" target="_blank" rel="noopener">Zakarie Faibis</a>, CC BY-SA 4.0; Estádio da Luz, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Estadio_da_Luz,_del_equipo_de_Benfica_en_Lisboa_Portugal.jpg" target="_blank" rel="noopener">Cismaciew</a>, CC BY-SA 4.0; Allianz Parque, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Allianz_Parque_-_Palmeiras_X_San_Lorenzo.jpg" target="_blank" rel="noopener">Leonef</a>, CC BY-SA 4.0. Fotos recortadas/redimensionadas para a página.</p>
 <p class="note">Resultados, classificação, artilharia e assistências atualizam de hora a hora pelo coletor automático (ESPN); capa, Blog, Mercado, Podcast, NBA e F1 são editoriais. Horários de Lisboa.</p>
 </main>
 <script>
@@ -632,12 +691,12 @@ var ARTIGOS=[
  "Yamal não saiu de mãos vazias: foi o MVP, o Melhor Jogador da temporada 2025/26, e ainda o Melhor da La Liga. O PSG dominou os prémios coletivos e de posição — Melhor Clube Masculino, Luis Enrique Melhor Treinador, Vitinha Melhor Médio e Hakimi Melhor Defensor. David Raya (Arsenal) foi o Melhor Guarda-redes, Pau Cubarsí a Revelação, Arda Güler levou o Prémio Maradona e também o melhor golo da La Liga, e João Félix foi eleito Melhor Jogador do Médio Oriente, à frente do companheiro de Al-Nassr Cristiano Ronaldo.",
  "No feminino, Alexia Putellas foi a Melhor Jogadora e o Barcelona o Melhor Clube. Didier Drogba recebeu o prémio de Carreira, e Carlos Espí foi o Sub-23 da La Liga. Uma noite de gala com sotaque português forte: CR7, Vitinha, João Félix e Jorge Mendes, melhor agente, todos premiados.",
  "Vencedores principais: Melhor do Ano e Melhor Avançado — Mbappé · MVP da temporada e Melhor da La Liga — Yamal · The Greatest — Cristiano Ronaldo · Melhor Médio — Vitinha · Melhor Defensor — Hakimi · Melhor Guarda-redes — Raya · Revelação — Cubarsí · Prémio Maradona — Arda Güler · Médio Oriente — João Félix · Melhor Jogadora — Alexia Putellas · Clube masculino e Treinador — PSG e Luis Enrique · Clube feminino — Barcelona · Carreira — Drogba."],
- img2:{src:"img/ronaldo.jpg",alt:"Cristiano Ronaldo com a camisola do Al-Nassr em 2023",cred:"Cristiano Ronaldo no Al-Nassr, 2023 · foto: Mehdi Marizad · CC BY 4.0"},
+ img2:{src:"img/globe-trofeus.jpg",alt:"Troféus do Globe Soccer Awards alinhados na gala",cred:"Troféus do Globe Soccer na gala de 2012 · foto: Andreab 69 · CC BY-SA 3.0"},
  fontes:[["LiveScore","https://www.livescore.com/en/news/football/ligue-1/globe-soccer-awards-mbapp-beats-kane-this-time-as-yamal-and-psg-win-while-chivu-and-fabregas-miss-out-goal/"],["DAZN","https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv"],["Athlon Sports","https://athlonsports.com/soccer/globe-soccer-awards-2026-winners-ronaldo-yamal-mbappe-win"]],rel:["lazio-lider-supercoppa","arsenal-premier"]},
 {slug:"lazio-lider-supercoppa",seccao:"Serie A · Supercoppa",data:"22/12/2026",kick:"Supercoppa Italiana · 22/12",
  titulo:"Lazio campeã e líder invicta: a semana é biancoceleste",
  sub:"Inter 1–2 Lazio em San Siro, dois golos de Isaksen. Na Serie A, 42 pontos em 16 jogos sem perder.",
- img:"img/lazio-curva.jpg",alt:"Adepto da Lazio na Curva Nord do Estádio Olímpico de Roma",cred:"Adepto da Lazio na Curva Nord, 2007 · Foto: Andrew · CC BY-SA 3.0",pos:"center 35%",
+ img:"img/lazio-curva.jpg",alt:"Curva Nord da Lazio cheia no Estádio Olímpico de Roma à noite",cred:"Curva Nord da Lazio no Olímpico, 2023 · Foto: Tremebondo89 · CC BY-SA 4.0",pos:"center 45%",
  corpo:["A Lazio passou o Natal no topo da Serie A sem perder: 13 vitórias e 3 empates em 16 jogos, 42 pontos, cinco à frente da Inter. Na sexta (18/12), fez 6 a 2 fora de casa no Frosinone, com dois gols de Nicolò Rovella, os primeiros dele pelo clube. O Frosinone, mesmo goleado, fecha o ano em 7º, com 27 pontos, empatado com a Juventus.",
  "Quatro dias depois, em San Siro, a Lazio bateu a Inter por 2 a 1 e levantou a Supercoppa Italiana, com dois gols de Gustav Isaksen, aos 29 e aos 56 minutos. Djed Spence descontou aos 76, e Christos Mandas segurou o resultado no fim. É a sexta Supercoppa da Lazio e o primeiro troféu do clube desde 2019.",
  "Atenção à distinção: o título de dezembro foi a Supercoppa. Na Coppa Italia, a Lazio caiu logo na estreia, derrotada por 2 a 0 pelo Mantova em agosto — o chaveamento completo está na aba Coppa Italia.",
@@ -647,10 +706,11 @@ var ARTIGOS=[
 {slug:"arsenal-premier",seccao:"Premier League",data:"28/12/2026",kick:"Premier League · Boxing Day",
  titulo:"Arsenal segura a liderança, City não descola",
  sub:"Os Gunners empataram 1–1 no Crystal Palace e lideram com 38 pontos. O Man. City venceu em Newcastle e segue a quatro.",
- img:"img/emirates.jpg",alt:"Emirates Stadium, casa do Arsenal, em Londres",cred:"Emirates Stadium, casa do Arsenal, 2022 · Foto: Arne Müseler · CC BY-SA 3.0 DE",pos:"center 40%",
+ img:"img/arsenal-acao.jpg",alt:"Jogadores do Arsenal em ação no Emirates Stadium",cred:"Arsenal em ação no Emirates, 2015 · Foto: DSanchez17 · CC BY 2.0",pos:"center 45%",
  corpo:["O Arsenal fechou a rodada do Boxing Day no topo da Premier League, com 38 pontos em 17 jogos — 11 vitórias, 5 empates e apenas 1 derrota. O empate por 1 a 1 no Crystal Palace, no domingo (27/12), travou a fuga, mas não tirou os Gunners da frente.",
  "Quem não descola é o Manchester City: venceu por 2 a 1 em Newcastle no Boxing Day e soma 34 pontos, a quatro do líder. Logo atrás vem a surpresa Brighton, com 33, e o Liverpool, com 30, depois do empate por 1 a 1 em Hull.",
  "A rodada ainda teve hat-trick de João Pedro na vitória do Chelsea por 3 a 1 em Coventry e o Manchester United a vencer o Nottingham Forest por 2 a 0. A tabela completa, a artilharia e as assistências atualizam de hora a hora na aba Premier League."],
+ img2:{src:"img/emirates.jpg",alt:"Emirates Stadium, casa do Arsenal, em Londres",cred:"Emirates Stadium, casa do Arsenal, 2022 · foto: Arne Müseler · CC BY-SA 3.0 DE"},
  fontes:[["Coletora automática ESPN (dados.json)",""],["Premier League","https://www.premierleague.com"]],rel:["mbappe-globe-soccer","lazio-lider-supercoppa"]},
 {slug:"nba-natal-wembanyama",seccao:"NBA",data:"25/12/2026",kick:"NBA · Natal",
  titulo:"Wembanyama faz 41 e cala o Garden no Natal da NBA",
@@ -681,11 +741,13 @@ var ARTIGOS=[
  "O Atlético virou apenas o terceiro time da história da La Liga a marcar cinco gols e perder. Para um jogo com tantos gols, só se acha paralelo num Zaragoza x Espanyol de 1951. O resultado deixa o time do Simeone a 11 pontos do líder Barcelona."],
  fontes:[["ESPN",""],["BeIN Sports",""],["El Tiempo",""]],rel:["mbappe-globe-soccer"]},
 {slug:"palmeiras-copa-do-brasil",seccao:"Copa do Brasil",data:"06/12/2026",kick:"Copa do Brasil · Final",
+ img:"img/allianz-parque.jpg",alt:"Allianz Parque cheio em noite de jogo do Palmeiras",cred:"Allianz Parque, casa do Palmeiras, 2024 · Foto: Leonef · CC BY-SA 4.0",pos:"center 45%",
  titulo:"Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha",
  sub:"2 a 1 no Grêmio em Brasília, na primeira final em jogo único da história do torneio.",
  corpo:["O Palmeiras bateu o Grêmio por 2 a 1 em Brasília e conquistou a Copa do Brasil pela quinta vez, na primeira final em jogo único da história do torneio. Flaco López, de pênalti, e Jhon Arias marcaram no primeiro tempo, o Wallace descontou, e o Vitor Roque foi expulso. Com o título, o time de Abel Ferreira iguala Grêmio e Flamengo, atrás só do Cruzeiro, e junta a taça à Libertadores conquistada oito dias antes."],
  fontes:[["Lance!",""],["Metrópoles",""],["SBT News",""]],rel:["palmeiras-libertadores"]},
 {slug:"palmeiras-libertadores",seccao:"Libertadores",data:"28/11/2026",kick:"Libertadores · Final",
+ img:"img/allianz-parque.jpg",alt:"Allianz Parque cheio em noite de jogo do Palmeiras",cred:"Allianz Parque, casa do Palmeiras, 2024 · Foto: Leonef · CC BY-SA 4.0",pos:"center 45%",
  titulo:"Palmeiras é tetracampeão da Libertadores e iguala o Flamengo",
  sub:"1 a 0 no Estudiantes no Centenário, gol de Ramón Sosa e defesa decisiva de Carlos Miguel.",
  corpo:["O Palmeiras venceu o Estudiantes por 1 a 0 no Centenário, em Montevidéu, e levantou a Libertadores pela quarta vez, depois de 1999, 2020 e 2021. O gol saiu aos seis minutos do segundo tempo, com Ramón Sosa, e o goleiro Carlos Miguel fez a defesa decisiva para segurar o resultado, numa final de poucas chances e nove cartões amarelos.",
@@ -971,6 +1033,28 @@ window.addEventListener("hashchange",rota);
  var nba=artBySlug("nba-natal-wembanyama"),mer=artBySlug("richarlison-oficial");
  if($("#nbaCard"))$("#nbaCard").innerHTML=artCard(nba,true);
  if($("#mercadoCard"))$("#mercadoCard").innerHTML=artCard(mer,true);
+})();
+
+/* Ticker de destaques em carrossel */
+(function(){
+ var tr=$("#tkTr"),dots=$("#tkDots"),box=$("#ticker");if(!tr||!box)return;
+ var items=$$("#tkTr .tk-item"),idx=0,timer=null,visivel=true;
+ dots.innerHTML=items.map(function(a,i){return '<button type="button" aria-label="Destaque '+(i+1)+'" aria-current="'+(i===0)+'"></button>'}).join("");
+ function go(i){idx=(i+items.length)%items.length;
+  tr.style.transform="translateX(-"+(idx*100)+"%)";
+  $$("#tkDots button").forEach(function(b,k){b.setAttribute("aria-current",k===idx)});
+  items.forEach(function(a,k){a.tabIndex=k===idx?0:-1})}
+ function play(){stop();if(calm)return;timer=setInterval(function(){if(visivel&&!document.hidden&&!$("#capa").hidden)go(idx+1)},3800)}
+ function stop(){if(timer)clearInterval(timer);timer=null}
+ $$("#tkDots button").forEach(function(b,k){b.addEventListener("click",function(){go(k);play()})});
+ box.addEventListener("pointerenter",stop);box.addEventListener("pointerleave",play);
+ box.addEventListener("focusin",stop);box.addEventListener("focusout",play);
+ var x0=null;
+ box.addEventListener("touchstart",function(e){x0=e.touches[0].clientX;stop()},{passive:true});
+ box.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
+  if(Math.abs(dx)>40)go(idx+(dx<0?1:-1));x0=null;play()},{passive:true});
+ if("IntersectionObserver" in window)new IntersectionObserver(function(en){visivel=en[0].isIntersecting}).observe(box);
+ go(0);play();
 })();
 
 capa();rota();
