@@ -111,49 +111,87 @@ h2{font-size:24px;margin:26px 0 4px}
 .callout p{margin:0;font-size:13px;color:rgba(255,255,255,.85)}
 button:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 
-/* ===== Podcast Noite de Champions + Central das ligas ===== */
-.podcall{display:block;width:100%;text-align:left;cursor:pointer;border:0;border-radius:12px;padding:20px;color:#fff;font:inherit;background:linear-gradient(135deg,#0d1a45,#1d2f6e 60%,#8a6d1a);margin-bottom:10px;position:relative;overflow:hidden}
-.podcall::after{content:"";position:absolute;right:-34px;top:-34px;width:130px;height:130px;border:18px solid rgba(232,192,74,.28);border-radius:50%}
-.podcall .kick{color:#e8c04a}
-.podcall h3{font:800 23px/1.15 Montserrat,system-ui,sans-serif;margin:6px 0 4px;position:relative;z-index:1}
-.podcall p{margin:0;font-size:14px;color:#d7def5;max-width:48ch;position:relative;z-index:1}
-.pod{--gold:#a87b00}
-:root[data-theme="dark"] .pod{--gold:#e8c04a}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pod{--gold:#e8c04a}}
+/* ===== Podcast Noite de Champions — visual navy/dourado (ilha escura nos dois temas) ===== */
+.bloco.podcast .tag{background:#F5B93F;color:#071224}
+.podcall{display:flex;gap:16px;align-items:center;width:100%;text-align:left;cursor:pointer;border:1px solid rgba(245,185,63,.45);border-radius:16px;padding:18px;color:#fff;font:inherit;background:radial-gradient(120% 160% at 85% -20%,#1d2f6e 0%,#071224 55%);margin-bottom:10px;position:relative;overflow:hidden}
+.podcall .kick{color:#F5B93F}
+.podcall h3{font:800 23px/1.15 Montserrat,system-ui,sans-serif;margin:6px 0 4px}
+.podcall h3 em{font-style:normal;color:#F5B93F}
+.podcall p{margin:0;font-size:14px;color:#c9d4f2;max-width:48ch}
+.podmini{flex:0 0 84px;width:84px;height:84px;border-radius:12px;background:linear-gradient(150deg,#10214f,#071224);border:1px solid rgba(245,185,63,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#F5B93F;font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-align:center;padding:6px}
+.podmini svg{width:26px;height:26px}
+.pod{--gold:#F5B93F;--navy:#071224;--navy2:#0d1d42;--podtx:#eef2ff;--podmut:#aebadd}
 .pod .kick{color:var(--gold)}
-.podhero{border-radius:14px;padding:24px 22px;color:#fff;background:linear-gradient(135deg,#0d1a45,#1d2f6e 60%,#8a6d1a);position:relative;overflow:hidden;margin-top:20px}
-.podhero::after{content:"";position:absolute;right:-46px;top:-46px;width:190px;height:190px;border:26px solid rgba(232,192,74,.25);border-radius:50%}
-.podhero .kick{color:#e8c04a}
-.podhero h2{font-size:30px;line-height:1.08;margin:8px 0;position:relative;z-index:1}
-.podhero p{margin:0 0 8px;color:#d7def5;font-size:15px;max-width:50ch;position:relative;z-index:1}
+.podhero{border-radius:18px;padding:26px 22px;color:var(--podtx);background:radial-gradient(130% 170% at 90% -30%,#1d2f6e 0%,var(--navy) 58%);border:1px solid rgba(245,185,63,.35);position:relative;overflow:hidden;margin-top:20px;display:grid;grid-template-columns:1fr 210px;gap:22px}
+@media(max-width:640px){.podhero{grid-template-columns:1fr}}
+.podpill{display:inline-block;background:var(--gold);color:var(--navy);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:20px;padding:6px 14px}
+.podhero h2{font-size:40px;line-height:1.02;margin:14px 0 10px;font-weight:800;letter-spacing:-.015em;color:#fff}
+.podhero h2 em{font-style:normal;color:var(--gold)}
+.podhero p{margin:0 0 10px;color:#c9d4f2;font-size:15px;max-width:54ch}
 .podhero .abertura{font:700 17px Montserrat,system-ui,sans-serif;color:#fff}
-.epgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media (max-width:460px){.epgrid{grid-template-columns:1fr}}
-.ep{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:14px}
-.ep h3{font:700 16px/1.3 Montserrat,system-ui,sans-serif;margin:6px 0 8px}
-.ep .sc2{font-size:14px;color:var(--mut);margin:2px 0}
-.ep .sc2 b{color:var(--tx)}
-.chap{margin:10px 0 0;padding-left:22px;color:var(--mut);font-size:14px}
-.chap li{margin:3px 0}
-.pod .feat{border-color:var(--gold)}
-.pod .t{font:700 20px/1.25 Montserrat,system-ui,sans-serif;margin-top:4px}
-.trlist{margin:8px 0 0;padding:0;list-style:none}
-.trlist li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.podinfo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+@media(max-width:460px){.podinfo{grid-template-columns:1fr 1fr}}
+.podinfo div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 14px}
+.podinfo small{display:block;color:var(--gold);font:800 10px Montserrat,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.podinfo b{font:700 15px Montserrat,system-ui,sans-serif;color:#fff}
+.podinfo span{display:block;color:var(--podmut);font-size:13px;margin-top:2px}
+.podbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.podbtn{border-radius:24px;padding:11px 20px;font:800 13px Montserrat,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;border:1px solid rgba(245,185,63,.6)}
+.podbtn.gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.podbtn.dark{background:rgba(255,255,255,.05);color:#fff}
+.podcover{align-self:start;border-radius:16px;background:linear-gradient(160deg,#10214f,var(--navy) 70%);border:1px solid rgba(245,185,63,.55);padding:20px 16px;text-align:center;box-shadow:0 16px 34px rgba(0,0,0,.45)}
+.podcover svg{width:64px;height:64px;margin:4px auto 10px;display:block}
+.podcover .ct{font:800 22px/1.1 Montserrat,system-ui,sans-serif;color:#fff}
+.podcover .ct em{font-style:normal;color:var(--gold)}
+.podcover .cs{color:var(--podmut);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:8px}
+.podcover figcaption{color:var(--podmut);font-size:11px;margin-top:12px}
+.podfeat{background:linear-gradient(160deg,var(--navy2),var(--navy));border:1px solid rgba(245,185,63,.4);border-radius:18px;padding:22px;color:var(--podtx);margin-top:12px}
+.podfeat .eyebrow{color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.podfeat h3{font:800 25px/1.18 Montserrat,system-ui,sans-serif;margin:8px 0;color:#fff}
+.podfeat p{color:#c9d4f2;font-size:15px;margin:0 0 10px}
+.podfeat .scores{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.podfeat .scores span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:6px 13px;font-size:13.5px}
+.podfeat .scores b{color:var(--gold)}
+.chappills{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 10px}
+.chappills button{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:8px 15px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer}
+.chappills button[aria-pressed="true"]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.chapbar{height:6px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden;margin:8px 0}
+.chapbar i{display:block;height:100%;background:var(--gold);border-radius:3px;transition:width .35s ease}
+@media (prefers-reduced-motion:reduce){.chapbar i{transition:none}}
+.chapsum{background:rgba(255,255,255,.05);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#dbe4fb;font-size:14.5px;margin:10px 0}
+.podaudio{display:flex;gap:10px;align-items:center;background:rgba(245,185,63,.1);border:1px dashed rgba(245,185,63,.55);border-radius:12px;padding:13px 16px;color:#f3e3b3;font-size:14px;margin-top:14px}
+.epgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media (max-width:560px){.epgrid{grid-template-columns:1fr}}
+.ep{text-align:left;background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;color:var(--podtx);font:inherit;cursor:pointer;width:100%}
+.ep[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.ep .eppill{display:inline-block;background:rgba(245,185,63,.16);color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:16px;padding:4px 11px}
+.ep h3{font:700 16px/1.3 Montserrat,system-ui,sans-serif;margin:10px 0 6px;color:#fff}
+.ep p{margin:0 0 8px;color:var(--podmut);font-size:13.5px}
+.ep .sc2{font-size:13.5px;color:#c9d4f2;margin:2px 0}
+.ep .sc2 b{color:var(--gold)}
+.ep .epmeta{margin-top:10px;color:var(--podmut);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.trgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media(max-width:640px){.trgrid{grid-template-columns:1fr}}
+.trcard{background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;color:var(--podtx)}
+.trcard.wide{grid-column:1/-1}
+.trcard h3{font:800 16px Montserrat,system-ui,sans-serif;margin:0 0 6px;color:#fff}
+.trlist{margin:0;padding:0;list-style:none}
+.trlist li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px}
 .trlist li:last-child{border-bottom:0}
-.trlist small{display:block;color:var(--mut);font-size:13px}
-.central{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media (max-width:460px){.central{grid-template-columns:1fr}}
-.ccard{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;color:var(--tx);font:inherit;width:100%}
-button.ccard{cursor:pointer}
-.ccard h3{font:700 17px Montserrat,system-ui,sans-serif;margin:4px 0 4px}
-.ccard p{margin:0;color:var(--mut);font-size:13px}
-.ccard .more{display:block;margin-top:8px;font:700 12px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ac)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-@media (max-width:460px){.steps{grid-template-columns:1fr}}
-.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
-.step b{display:block;font:800 22px Montserrat,system-ui,sans-serif;color:var(--gold)}
-.step h3{font:700 15px Montserrat,system-ui,sans-serif;margin:4px 0}
-.step p{margin:0;color:var(--mut);font-size:13px}
+.trlist small{display:block;color:var(--podmut);font-size:12.5px;margin-top:2px}
+.centralpills{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 12px}
+.centralpills button{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:20px;padding:8px 16px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer}
+.centralpills button[aria-pressed="true"]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.centralpanel{background:var(--navy);border:1px solid rgba(245,185,63,.35);border-radius:16px;padding:20px;color:var(--podtx)}
+.centralpanel h3{font:800 21px Montserrat,system-ui,sans-serif;margin:6px 0;color:#fff}
+.centralpanel p{color:#c9d4f2;font-size:14.5px;margin:0 0 10px}
+.centralpanel .curio{background:rgba(255,255,255,.05);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#dbe4fb;font-size:14.5px;margin:12px 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;color:var(--podtx)}
+.step b{display:block;font:800 24px Montserrat,system-ui,sans-serif;color:var(--gold)}
+.step h3{font:700 15px Montserrat,system-ui,sans-serif;margin:4px 0;color:#fff}
+.step p{margin:0;color:var(--podmut);font-size:13.5px}
 
 /* ===== Hoje: resultados do dia + favoritos locais ===== */
 .hjogo{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
@@ -354,7 +392,7 @@ img.imgfail{display:none!important}
 
 <div class="bloco podcast">
 <div class="bloco-h"><span class="tag">Podcast</span><h2>Noite de Champions</h2><button class="vertudo" type="button" data-go="Podcast">Ver tudo →</button></div>
-<button class="podcall" type="button" data-go="Podcast"><span class="kick">Muse + Alex · pós-jornada</span><h3>E aí, galera, mais um podcast!</h3><p>Um episódio por competição, transferências às segundas e quintas às 21h e a Central das ligas. Episódios de 9 a 23/12 já catalogados.</p></button>
+<button class="podcall" type="button" data-go="Podcast"><span><span class="kick">Muse + Alex · pós-jornada</span><h3>Noite de <em>Champions</em></h3><p>“E aí, galera, mais um podcast!” Um episódio por competição, transferências às segundas e quintas às 21h e a Central das ligas.</p></span><span class="podmini"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#F5B93F" stroke-width="5"/><polygon points="50,34 65,45 59,62 41,62 35,45" fill="#F5B93F"/><path d="M50 34V12M65 45l20-7M59 62l13 17M41 62L28 79M35 45L15 38" stroke="#F5B93F" stroke-width="4" fill="none"/></svg>NOITE DE<br>CHAMPIONS</span></button>
 </div>
 
 <div class="bloco premios">
@@ -453,16 +491,16 @@ function chRes(){var h3='<h2 style="font-size:20px;margin-top:20px">';return '<h
 
 /* ===== Podcast Noite de Champions + Central das ligas (conteúdo datado de 9–23/12/2026) ===== */
 var EPS=[
-["EP5","Conference League","17/12/2026","9min09","Ajax desaba no fim, Braga vai ao playoff e Monaco fecha em primeiro",[["Braga","Egnatia",4,2],["Ajax","Getafe",1,2],["Monaco","Lincoln Red Imps",6,0]]],
-["EP7","Eredivisie","13/12/2026","8min17","Eredivisie maluca: Groningen 6 a 5 no Feyenoord, PSV líder e Ajax sofre contra o Cambuur",[["Groningen","Feyenoord",6,5],["PSV","Telstar",4,1],["Ajax","Cambuur",2,1]]],
-["EP6","Bundesliga","13/12/2026","9min10","Bayern perde a primeira, Leverkusen assume o segundo lugar e Freiburg voa",[["Hoffenheim","Bayern",3,1],["Werder","Leverkusen",0,3],["Dortmund","Augsburg",4,2]]],
-["EP5","Ligue 1","13/12/2026","8min22","Gouiri decide o clássico e o Marseille se isola em segundo",[["Lyon","Marseille",1,2],["PSG","Paris FC",2,0],["Rennes","Monaco",4,2]]],
-["EP4","Conference League","11/12/2026","±9min","Atalanta goleia e Sint-Truiden derruba o Ajax",[["Atalanta","Riga",6,1],["Sint-Truiden","Ajax",2,0],["Brighton","Monaco",2,2]]],
-["EP3","Liga Europa","10/12/2026","±7min","Benfica atropela o OFI por 6 a 1",[["Benfica","OFI",6,1],["Milan","Sunderland",3,0],["Leverkusen","Besiktas",4,0]]],
-["EP2","Champions","09/12/2026","±8min","Real Madrid atropela o Arsenal e Porto vira em Anfield",[["Arsenal","Real Madrid",2,4],["Liverpool","Porto",1,2],["Dortmund","Inter",2,1]]],
-["EP1","Estreia","09/12/2026","7min","Noite de Champions: Arsenal × Real Madrid e os jogos de 9 de dezembro",[]]
+{ep:"Transferências",liga:"Mercado da bola",data:"23/12/2026",dur:"11min40",titulo:"Neymar fica, Richarlison a caminho da Turquia e Sam Kerr volta para casa",resumo:"O retrato do mercado a 23/12: o que estava fechado, o que era rumor e o giro pelo mundo, sempre com a fonte de cada item.",placares:[],cap:[["Abertura","O ponto de situação do mercado na véspera de Natal, com fechados separados de rumores."],["Fechados confirmados","Neymar renova no Santos, Prestianni no Benfica, Hincapié no Arsenal e Sam Kerr de volta ao Chelsea."],["Rumores com fonte","Richarlison, Balogun, Lamine Camara, Manzambi e Maxi Araújo — nenhum fechado a 23/12."],["Giro pelo mundo","Japão, MLS, Austrália e as copas: o resto do mapa das transferências."],["Fecho","O que esperar da janela de janeiro e onde acompanhar: a aba Mercado, atualizada."]]},
+{ep:"EP5",liga:"Conference League",data:"17/12/2026",dur:"9min09",titulo:"Ajax desaba no fim, Braga vai ao playoff e Monaco fecha em primeiro",resumo:"A última jornada da fase de liga da Conference: Braga no playoff, Ajax fora e Monaco no topo.",placares:[["Braga","Egnatia",4,2],["Ajax","Getafe",1,2],["Monaco","Lincoln Red Imps",6,0]],cap:[["Abertura","O fecho da fase de liga da Conference League, jogo a jogo."],["Braga 4×2 Egnatia","Os arsenalistas vencem e garantem o playoff."],["Ajax 1×2 Getafe","O Ajax desaba no fim e fica pelo caminho."],["Monaco, Atalanta e Brighton","Monaco fecha em primeiro; o resto do topo da tabela."],["Curiosidade + fecho","O dado que só quem viu os números encontra, e a despedida."]]},
+{ep:"EP7",liga:"Eredivisie",data:"13/12/2026",dur:"8min17",titulo:"Eredivisie maluca: Groningen 6 a 5 no Feyenoord, PSV líder e Ajax sofre contra o Cambuur",resumo:"Onze golos num jogo só: a jornada mais louca da época na Holanda.",placares:[["Groningen","Feyenoord",6,5],["PSV","Telstar",4,1],["Ajax","Cambuur",2,1]],cap:[["Abertura","Uma jornada de Eredivisie para a história."],["Groningen 6×5 Feyenoord","Onze golos e reviravoltas até ao fim."],["PSV 4×1 Telstar","O líder não treme em casa."],["Ajax 2×1 Cambuur","Sofrimento até ao apito final."],["Curiosidade + fecho","Os números da jornada maluca."]]},
+{ep:"EP6",liga:"Bundesliga",data:"13/12/2026",dur:"9min10",titulo:"Bayern perde a primeira, Leverkusen assume o segundo lugar e Freiburg voa",resumo:"Hoffenheim derruba o Bayern e mexe com o topo da Bundesliga.",placares:[["Hoffenheim","Bayern",3,1],["Werder","Leverkusen",0,3],["Dortmund","Augsburg",4,2]],cap:[["Abertura","O topo da Bundesliga depois da jornada."],["Hoffenheim 3×1 Bayern","A primeira derrota dos bávaros."],["Werder 0×3 Leverkusen","Leverkusen assume o segundo lugar."],["Dortmund 4×2 Augsburg","Golos e sustos em Dortmund."],["Curiosidade + fecho","Freiburg a voar e o dado da rodada."]]},
+{ep:"EP5",liga:"Ligue 1",data:"13/12/2026",dur:"8min22",titulo:"Gouiri decide o clássico e o Marseille se isola em segundo",resumo:"Clássico decidido por Gouiri e PSG a vencer o dérbi de Paris.",placares:[["Lyon","Marseille",1,2],["PSG","Paris FC",2,0],["Rennes","Monaco",4,2]],cap:[["Abertura","A jornada da Ligue 1 em destaque."],["Lyon 1×2 Marseille","Gouiri decide o clássico e isola o Marseille em segundo."],["PSG 2×0 Paris FC","O dérbi da capital fica para o PSG."],["Rennes 4×2 Monaco","Festival de golos na Bretanha."],["Curiosidade + fecho","O número escondido da jornada."]]},
+{ep:"EP4",liga:"Conference League",data:"11/12/2026",dur:"±9min",titulo:"Atalanta goleia e Sint-Truiden derruba o Ajax",resumo:"Seis da Atalanta e mais uma noite difícil para o Ajax na Conference.",placares:[["Atalanta","Riga",6,1],["Sint-Truiden","Ajax",2,0],["Brighton","Monaco",2,2]],cap:[["Abertura","A penúltima jornada da fase de liga."],["Atalanta 6×1 Riga","Goleada sem discussão."],["Sint-Truiden 2×0 Ajax","O Ajax cai na Bélgica."],["Brighton 2×2 Monaco","Empate com golos em Inglaterra."],["Curiosidade + fecho","O que fica para a última jornada."]]},
+{ep:"EP3",liga:"Liga Europa",data:"10/12/2026",dur:"±7min",titulo:"Benfica atropela o OFI por 6 a 1",resumo:"Noite europeia de goleadas: Benfica, Milan e Leverkusen sem piedade.",placares:[["Benfica","OFI",6,1],["Milan","Sunderland",3,0],["Leverkusen","Besiktas",4,0]],cap:[["Abertura","A rodada da Liga Europa."],["Benfica 6×1 OFI","Atropelo na Luz."],["Milan 3×0 Sunderland","Noite tranquila dos rossoneri."],["Leverkusen 4×0 Besiktas","Quatro sem resposta."],["Curiosidade + fecho","Os números da rodada."]]},
+{ep:"EP2",liga:"Champions",data:"09/12/2026",dur:"±8min",titulo:"Real Madrid atropela o Arsenal e Porto vira em Anfield",resumo:"A rodada 6 da Champions: Real perfeito, Porto histórico e Dortmund a vencer a Inter.",placares:[["Arsenal","Real Madrid",2,4],["Liverpool","Porto",1,2],["Dortmund","Inter",2,1]],cap:[["Abertura","A noite grande da Champions League."],["Arsenal 2×4 Real Madrid","O Real mantém os 100% de aproveitamento."],["Liverpool 1×2 Porto","Virada histórica em Anfield."],["Dortmund 2×1 Inter","Os alemães levam a melhor."],["Curiosidade + fecho","O Como em 4º, à frente de gigantes."]]},
+{ep:"EP1",liga:"Estreia",data:"09/12/2026",dur:"7min",titulo:"Noite de Champions: Arsenal × Real Madrid e os jogos de 9 de dezembro",resumo:"A estreia do formato: Muse apresenta, Alex comenta, um episódio por competição.",placares:[],cap:[["Abertura","“E aí, galera, mais um podcast!” — nasce o Noite de Champions."],["O formato","Um episódio pós-jornada por competição, com tabela, placares e curiosidade."],["Arsenal × Real Madrid","O jogo grande da noite de estreia."],["Fecho","O que vem a seguir, liga a liga."]]}
 ];
-function epCard(e){return '<article class="ep"><span class="kick">'+e[0]+' · '+e[1]+' · '+e[2]+' · '+e[3]+'</span><h3>'+e[4]+'</h3>'+e[5].map(function(m){return '<p class="sc2">'+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+'</p>'}).join("")+'</article>'}
 var TRF_OK=[
 ["Neymar renova com o Santos até 31/12/2027",""],
 ["Prestianni renova com o Benfica até 2031, cláusula de €110M","Record"],
@@ -480,37 +518,63 @@ var TRF_RM=[
 ["Felipe Anderson buscado pelo Athletico-PR","ESPN"]
 ];
 var CENTRAL=[
-["Champions","09/12/2026","Champions","Tabela e resultados até 27/12 neste site"],
-["Liga Europa","12/12/2026","Europa League","Rodada 6 e tabela neste site"],
-["Conference","17/12/2026","Conference","Episódio EP5 de 17/12"],
-["Premier League","21/12/2026","Premier League","Tabela atualizada até 27/12 neste site"],
-["La Liga","22/12/2026","La Liga","Tabela atualizada até 27/12 neste site"],
-["Serie A","21/12/2026","Serie A","Tabela atualizada até 27/12 neste site"],
-["Bundesliga","20/12/2026","Bundesliga","Tabela neste site, pausa de inverno"],
-["Ligue 1","13/12/2026","Ligue 1","Tabela neste site, pausa de inverno"],
-["Eredivisie","20/12/2026","Eredivisie","Tabela automática neste site"],
-["Liga Portugal","12/12/2026","Liga Portugal","Tabela automática neste site"]
+["Champions","09/12/2026","Champions","Real Madrid perfeito, Como surpreende","Top 8 da fase de liga a 9/12: Real Madrid 18, Barcelona 15, PSG 14, Como 13, Betis 13, Dortmund 13, Liverpool 12 e Sporting 11 — o Arsenal é 9º, também com 11. Na rodada: Arsenal 2×4 Real Madrid, Liverpool 1×2 Porto e Dortmund 2×1 Inter.","Curiosidade: o Como, em 4º, está à frente de Dortmund, Liverpool e Arsenal.",7],
+["Liga Europa","12/12/2026","Europa League","Rodada 6 com goleadas","Benfica 6×1 OFI, Milan 3×0 Sunderland e Leverkusen 4×0 Besiktas marcaram a rodada contada no EP3.","A tabela e os resultados completos estão na aba Liga Europa, atualizados pelo coletor.",6],
+["Conference","17/12/2026","Conference","Fase de liga fechada","Braga 4×2 Egnatia e no playoff, Ajax 1×2 Getafe e fora, Monaco 6×0 e em primeiro — o fecho contado no EP5.","A aba Conference tem a classificação automática atualizada.",1],
+["Premier League","21/12/2026","Premier League","Arsenal na frente","Retrato do podcast a 21/12; entretanto o Arsenal empatou 1–1 no Crystal Palace e lidera com 38 pontos.","A tabela, a artilharia e as assistências atuais estão na aba Premier League.",-1],
+["La Liga","22/12/2026","La Liga","Barcelona dispara","Retrato do podcast a 22/12, com o Barcelona líder destacado e pausa de inverno a seguir.","A classificação atual está na aba La Liga.",-1],
+["Serie A","21/12/2026","Serie A","Lazio líder invicta","Retrato do podcast a 21/12; a Lazio fechou o ano líder sem perder e campeã da Supercoppa.","A tabela atual está na aba Serie A.",-1],
+["Bundesliga","20/12/2026","Bundesliga","Bayern tropeça, Leverkusen sobe","Hoffenheim 3×1 Bayern e Werder 0×3 Leverkusen mexeram com o topo, contado no EP6. Pausa de inverno.","A classificação atual está na aba Bundesliga.",3],
+["Ligue 1","13/12/2026","Ligue 1","Marseille isolado em segundo","Gouiri decidiu o clássico Lyon 1×2 Marseille e o PSG venceu o dérbi de Paris, contado no EP5. Pausa de inverno.","A tabela atual está na aba Ligue 1.",4],
+["Eredivisie","20/12/2026","Eredivisie","Jornada maluca na Holanda","Groningen 6×5 Feyenoord, PSV líder e Ajax a sofrer contra o Cambuur, contado no EP7.","A classificação automática está na aba Eredivisie.",2],
+["Liga Portugal","12/12/2026","Liga Portugal","Retrato de dezembro","O ponto de situação do podcast a 12/12; a jornada 16 fecha no dérbi Benfica–Sporting.","A tabela automática atual está na aba Liga Portugal. Episódio dedicado em breve.",-1]
 ];
+function podFeat(i,cap){
+var e=EPS[i];cap=cap||0;
+var h='<span class="eyebrow">'+(i===0?'Episódio mais recente':'Em destaque')+' · '+e.ep+' · '+e.liga+' · '+e.data+' · '+e.dur+'</span>';
+h+='<h3>'+e.titulo+'</h3><p>'+e.resumo+'</p>';
+if(e.placares.length)h+='<div class="scores">'+e.placares.map(function(m){return '<span>'+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+'</span>'}).join("")+'</div>';
+h+='<div class="chappills" role="group" aria-label="Capítulos do episódio">'+e.cap.map(function(c,k){return '<button type="button" data-chap="'+k+'" aria-pressed="'+(k===cap)+'">'+c[0]+'</button>'}).join("")+'</div>';
+h+='<div class="chapbar" aria-hidden="true"><i style="width:'+Math.round((cap+1)/e.cap.length*100)+'%"></i></div>';
+h+='<div class="chapsum"><b>'+e.cap[cap][0]+'.</b> '+e.cap[cap][1]+'</div>';
+h+='<div class="podaudio"><span aria-hidden="true">🎧</span><span><b>Áudio em breve</b> — a caminho do Spotify, Apple e YouTube. Por agora, sinopses, placares e capítulos de cada episódio.</span></div>';
+return h}
+function epCard(e,i,sel){
+return '<button class="ep" type="button" data-ep="'+i+'" aria-pressed="'+!!sel+'"><span class="eppill">'+e.ep+' · '+e.liga+(i===0?' · mais recente':'')+'</span><h3>'+e.titulo+'</h3><p>'+e.resumo+'</p>'
++e.placares.map(function(m){return '<p class="sc2">'+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+'</p>'}).join("")
++'<div class="epmeta">'+e.data+' · '+e.dur+'</div></button>'}
+function centralPanel(i){
+var c=CENTRAL[i];
+var h='<span class="eyebrow" style="color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase">Central das ligas · podcast atualizado a '+c[1]+'</span>';
+h+='<h3>'+c[0]+' — '+c[3]+'</h3><p>'+c[4]+'</p>';
+h+='<div class="curio">'+c[5]+'</div>';
+h+='<div class="podbtns">';
+if(c[6]>=0)h+='<button class="podbtn gold" type="button" data-ep-liga="'+c[6]+'">Ouvir o episódio da liga</button>';
+h+='<button class="podbtn dark" type="button" data-goto2="'+c[2]+'">Abrir a aba '+c[0]+' →</button></div>';
+return h}
 function podcastH(){
+var ball='<svg viewBox="0 0 100 100" role="img" aria-label="Bola dourada do Noite de Champions"><circle cx="50" cy="50" r="44" fill="none" stroke="#F5B93F" stroke-width="5"/><polygon points="50,34 65,45 59,62 41,62 35,45" fill="#F5B93F"/><path d="M50 34V12M65 45l20-7M59 62l13 17M41 62L28 79M35 45L15 38" stroke="#F5B93F" stroke-width="4" fill="none"/></svg>';
 var h='<div class="pod">';
-h+='<div class="podhero"><span class="kick">Podcast · Muse + Alex</span><h2>Noite de Champions</h2><p class="abertura">“E aí, galera, mais um podcast!”</p><p>O Muse apresenta e o Alex comenta: um episódio pós-jornada por competição — Champions, Liga Europa, Conference, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie e Liga Portugal — com tabela, placares, estatísticas, análise e a curiosidade da rodada, em cerca de 7 minutos. As transferências têm episódio próprio, à quarta à noite, por volta das 21h de Lisboa, com fechados separados de rumores e fontes citadas.</p><p>Os episódios abaixo são de 9 a 23/12/2026. O áudio chega a esta página em breve; por agora ficam as sinopses, os placares e os capítulos de cada um.</p></div>';
-h+='<div class="sec"><h2>Episódio em destaque</h2><small>17/12/2026</small></div>';
-h+='<article class="m post feat"><span class="bd cf">EP5 · Conference League · 9min09</span><div class="t">Ajax desaba no fim, Braga vai ao playoff e Monaco fecha em primeiro</div><p>Braga <b>4×2</b> Egnatia · Ajax <b>1×2</b> Getafe · Monaco <b>6×0</b> Lincoln Red Imps</p><ol class="chap"><li>Abertura</li><li>Braga 4×2 Egnatia</li><li>Ajax 1×2 Getafe</li><li>Monaco, Atalanta e Brighton</li><li>Curiosidade + fecho</li></ol></article>';
-h+='<div class="sec"><h2>Episódios</h2><small>9–17/12/2026</small></div><div class="epgrid">'+EPS.slice(1).map(epCard).join("")+'</div>';
-h+='<p class="hint" style="margin-top:10px">A numeração é a original do podcast — há dois EP5, um da Conference League e outro da Ligue 1, ambos de dezembro.</p>';
-h+='<div class="sec"><h2>Transferências da semana</h2><small>episódio de 23/12/2026 · 11min40</small></div>';
-h+='<article class="m post feat"><span class="bd cf">Quarta à noite</span><div class="t">Neymar fica, Richarlison a caminho da Turquia e Sam Kerr volta para casa</div><p>Retrato de 23/12/2026: o que estava fechado, o que era rumor e o giro pelo mundo, sempre com a fonte de cada item. Para o estado mais recente, ver a aba Mercado.</p></article>';
-h+='<h2 style="font-size:20px;margin-top:20px">Fechados e confirmados</h2><div class="m"><ul class="trlist">'+TRF_OK.map(function(x){return '<li>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</li>'}).join("")+'</ul></div>';
-h+='<h2 style="font-size:20px;margin-top:20px">Rumores — nenhum fechado a 23/12</h2><div class="m"><ul class="trlist">'+TRF_RM.map(function(x){return '<li>'+x[0]+'<small>'+x[1]+'</small></li>'}).join("")+'</ul></div>';
-h+='<h2 style="font-size:20px;margin-top:20px">Giro pelo mundo</h2><div class="m"><ul class="trlist"><li>Hugo (Corinthians) com proposta do Japão<small>UOL</small></li><li>Renato Kayzer entre Tokyo Verdy e Houston<small>Vene Casagrande</small></li><li>Matheus Gonçalves a caminho do Vasco, cerca de €10M<small>ge</small></li><li>MLS: Samson Kpardeh no San Jose; Laborda do Vancouver para o Pumas; Bovalina do Vancouver para Sydney</li><li>Curiosidade: Sam Kerr volta ao Chelsea seis meses depois de ter saído</li><li>Copas a 23/12: meias da Carabao Cup Everton × Man. City e Liverpool × Crystal Palace; quartos da Taça de Portugal com Porto × Mafra entre os jogos</li></ul></div>';
-h+='<button class="m" type="button" data-go="Mercado" style="cursor:pointer;width:100%;text-align:left;color:var(--tx);font:inherit"><div class="mt"><span>Mercado atualizado até 27/12</span><small>abrir →</small></div><p class="hint" style="margin:6px 0 0">Oficial, fonte confiável ou rumor — com selo em cada notícia.</p></button>';
-h+='<div class="sec"><h2>Central das ligas</h2><small>10 competições</small></div>';
-h+='<p class="hint">O ponto de situação de cada competição no podcast, com a data da última atualização conhecida. Onde este site já tem dados até 27/12, a Central aponta para a aba em vez de repetir o retrato antigo.</p>';
-h+='<article class="m post"><span class="kick">Champions · fase de liga, rodada 6 de 8</span><div class="t">Real Madrid perfeito, Como surpreende</div><p>Top 8 a 9/12: Real Madrid 18, Barcelona 15, PSG 14, Como 13, Betis 13, Dortmund 13, Liverpool 12 e Sporting 11 — o Arsenal é 9º, também com 11. Na rodada: Arsenal 2×4 Real Madrid, Liverpool 1×2 Porto e Dortmund 2×1 Inter. O Real lidera com 6 vitórias em 6 jogos e o melhor ataque é do PSG, com 23 golos. Curiosidade: o Como, em 4º, está à frente de Dortmund, Liverpool e Arsenal.</p></article>';
-h+='<div class="central">'+CENTRAL.map(function(c){
-var inner='<span class="kick">'+c[0]+'</span><h3>'+c[0]+'</h3><p>Podcast atualizado a '+c[1]+'. '+c[3]+'.</p>'+(c[2]?'<span class="more">Abrir a aba →</span>':'<span class="more" style="color:var(--mut)">Tabela em breve</span>');
-return c[2]?'<button class="ccard" type="button" data-go="'+c[2]+'" aria-label="Abrir '+c[0]+'">'+inner+'</button>':'<div class="ccard">'+inner+'</div>';
-}).join("")+'</div>';
+h+='<div class="podhero"><div><span class="podpill">Um podcast por liga · Muse e Alex</span><h2>Noite de <em>Champions</em></h2><p class="abertura">“E aí, galera, mais um podcast!”</p><p>Um episódio pós-jornada por competição — Champions, Liga Europa, Conference, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie e Liga Portugal — com tabela, placares, estatísticas, análise e a curiosidade da rodada.</p>';
+h+='<div class="podinfo"><div><small>Apresentador</small><b>Muse</b><span>conduz cada episódio</span></div><div><small>Comentarista</small><b>Alex</b><span>análise e opinião</span></div><div><small>Formato</small><b>Um por liga</b><span>±7 minutos por episódio</span></div><div><small>Transferências</small><b>Segundas e quintas · 21h</b><span>Lisboa · 10–12 minutos</span></div></div>';
+h+='<div class="podbtns"><button class="podbtn gold" type="button" data-podscroll="podEps">Ver episódios</button><button class="podbtn dark" type="button" data-podscroll="podCentral">Central das ligas</button></div></div>';
+h+='<figure class="podcover" style="margin:0">'+ball+'<div class="ct">Noite de<br><em>Champions</em></div><div class="cs">Muse + Alex · pós-jornada</div><figcaption>Capa do podcast</figcaption></figure></div>';
+h+='<div class="sec" id="podFeatSec"><h2>Episódio em destaque</h2><small>toque num capítulo</small></div>';
+h+='<article class="podfeat" id="podFeat" data-ep-atual="0">'+podFeat(0,0)+'</article>';
+h+='<div class="sec" id="podEps"><h2>Episódios</h2><small>9–23/12/2026 · toque para destacar</small></div>';
+h+='<div class="epgrid" id="epGrid">'+EPS.map(function(e,i){return epCard(e,i,i===0)}).join("")+'</div>';
+h+='<p class="hint" style="margin-top:10px">A numeração é a original do podcast — há dois EP5, um da Conference League e outro da Ligue 1, ambos de dezembro. A renumeração está por decidir.</p>';
+h+='<div class="sec"><h2>Transferências</h2><small>episódio de 23/12/2026 · 11min40</small></div>';
+h+='<div class="trgrid">';
+h+='<div class="trcard"><h3>Fechados confirmados</h3><ul class="trlist">'+TRF_OK.map(function(x){return '<li>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</li>'}).join("")+'</ul></div>';
+h+='<div class="trcard"><h3>Rumores — com fonte, nenhum fechado a 23/12</h3><ul class="trlist">'+TRF_RM.map(function(x){return '<li>'+x[0]+'<small>'+x[1]+'</small></li>'}).join("")+'</ul></div>';
+h+='<div class="trcard wide"><h3>Giro pelo mundo</h3><ul class="trlist"><li>Hugo (Corinthians) com proposta do Japão<small>UOL</small></li><li>Renato Kayzer entre Tokyo Verdy e Houston<small>Vene Casagrande</small></li><li>Matheus Gonçalves a caminho do Vasco, cerca de €10M<small>ge</small></li><li>MLS: Samson Kpardeh no San Jose; Laborda do Vancouver para o Pumas; Bovalina do Vancouver para Sydney</li><li>Curiosidade: Sam Kerr volta ao Chelsea seis meses depois de ter saído</li><li>Copas a 23/12: meias da Carabao Cup Everton × Man. City e Liverpool × Crystal Palace; quartos da Taça de Portugal com Porto × Mafra entre os jogos</li></ul></div>';
+h+='</div>';
+h+='<button class="m" type="button" data-go="Mercado" style="cursor:pointer;width:100%;text-align:left;color:var(--tx);font:inherit;margin-top:12px"><div class="mt"><span>Mercado atualizado</span><small>abrir →</small></div><p class="hint" style="margin:6px 0 0">Oficial, fonte confiável ou rumor — com selo em cada notícia. Próximo episódio de transferências: quinta, 21h de Lisboa.</p></button>';
+h+='<div class="sec" id="podCentral"><h2>Central das ligas</h2><small>10 competições</small></div>';
+h+='<p class="hint">O ponto de situação de cada competição no podcast, com a data da última atualização conhecida. As tabelas vivas estão nas abas de cada liga — aqui fica o retrato datado, sem duplicar.</p>';
+h+='<div class="centralpills" id="centralPills" role="group" aria-label="Escolher competição">'+CENTRAL.map(function(c,i){return '<button type="button" data-central="'+i+'" aria-pressed="'+(i===0)+'">'+c[0]+'</button>'}).join("")+'</div>';
+h+='<article class="centralpanel" id="centralPanel">'+centralPanel(0)+'</article>';
 h+='<div class="sec"><h2>Como cada episódio nasce</h2></div><div class="steps">';
 h+='<div class="step"><b>1</b><h3>Resultados reais</h3><p>Placares, tabela e estatísticas da jornada são conferidos antes de gravar.</p></div>';
 h+='<div class="step"><b>2</b><h3>Roteiro + curiosidade</h3><p>Análise da rodada e uma curiosidade que só quem viu os números encontra.</p></div>';
@@ -518,8 +582,6 @@ h+='<div class="step"><b>3</b><h3>Vozes Muse + Alex</h3><p>O Muse apresenta, o A
 h+='</div></div>';
 return h;
 }
-
-
 
 /* ===== Prémios individuais: corridas e jogadores do mês (fontes citadas) ===== */
 function premiosH(){
@@ -690,6 +752,20 @@ $$("#tabs button").forEach(function(b,k){b.hidden=C[k].g!==C[i].g});
 show(i);window.scrollTo({top:0,behavior:calm?"auto":"smooth"})}
 $$("#capa [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
 $$("#panels [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
+/* Podcast: destaque, capítulos, Central (delegação — conteúdo dinâmico) */
+document.addEventListener("click",function(e){
+var t=e.target.closest?e.target:null;if(!t)return;
+var sc=t.closest("[data-podscroll]");if(sc){var el=document.getElementById(sc.dataset.podscroll);if(el)el.scrollIntoView({behavior:calm?"auto":"smooth",block:"start"});return}
+var g2=t.closest("[data-goto2]");if(g2){goTo(g2.dataset.goto2);return}
+var el2=t.closest("[data-ep-liga]");if(el2){selEp(+el2.dataset.epLiga,true);return}
+var ep=t.closest("[data-ep]");if(ep){selEp(+ep.dataset.ep,false);return}
+var ch=t.closest("[data-chap]");if(ch){var f=document.getElementById("podFeat");if(f)f.innerHTML=podFeat(+f.dataset.epAtual,+ch.dataset.chap);return}
+var ce=t.closest("[data-central]");if(ce){var i=+ce.dataset.central;$$("#centralPills button").forEach(function(b,k){b.setAttribute("aria-pressed",k===i)});var cp=document.getElementById("centralPanel");if(cp)cp.innerHTML=centralPanel(i);return}
+});
+function selEp(i,scroll){var f=document.getElementById("podFeat");if(!f)return;f.dataset.epAtual=i;f.innerHTML=podFeat(i,0);
+$$("#epGrid .ep").forEach(function(b,k){b.setAttribute("aria-pressed",k===i)});
+var sec=document.getElementById("podFeatSec");if(sec)sec.scrollIntoView({behavior:calm?"auto":"smooth",block:"start"})}
+
 $(".logo").addEventListener("click",function(e){e.preventDefault();capa()});
 var STRIP=[["Premier League · 27/12","Man. United","Nott. Forest",2,0,"Hoje"],["Liga Portugal · 27/12","Santa Clara","Estrela",4,0,"Hoje"],["Premier League · 26/12","Aston Villa","Leeds",2,0,"Premier League"],["Premier League · 26/12","Tottenham","Bournemouth",1,0,"Premier League"],["Premier League · 26/12","Fulham","Brighton",0,4,"Premier League"],["Premier League · 26/12","Everton","Sunderland",0,2,"Premier League"],["Premier League · 26/12","Hull City","Liverpool",1,1,"Premier League"],["Premier League · 26/12","Newcastle","Man. City",1,2,"Premier League"],["Premier League · 27/12","Coventry","Chelsea",1,3,"Premier League"],["Supercoppa · 22/12","Inter","Lazio",1,2,"Supercopas"],["NBA · Natal","Knicks","Spurs",91,93,"NBA"],["NBA · Natal","Celtics","Heat",131,85,"NBA"],["NBA · Natal","Lakers","76ers",104,126,"NBA"],["NBA · Natal","Timberwolves","Thunder",107,114,"NBA"],["NBA · Natal","Warriors","Nuggets",108,116,"NBA"]];
 $("#strip").innerHTML=STRIP.map(function(m){return '<button class="scard" type="button" data-go="'+m[5]+'"><small>'+m[0]+'</small><span class="ln"><span class="'+(m[3]>m[4]?"wn":"")+'">'+m[1]+'</span><b>'+m[3]+'</b></span><span class="ln"><span class="'+(m[4]>m[3]?"wn":"")+'">'+m[2]+'</span><b>'+m[4]+'</b></span></button>'}).join("");
