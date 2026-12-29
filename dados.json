@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T02:20:19+00:00",
+ "atualizado_em": "2026-12-29T10:46:35+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -2532,10 +2532,22 @@
      "jogos": 15
     },
     {
+     "jogador": "Borja Sainz",
+     "equipa": "FC Porto",
+     "valor": 9,
+     "jogos": 16
+    },
+    {
      "jogador": "Luis Suárez",
      "equipa": "Sporting CP",
      "valor": 9,
      "jogos": 15
+    },
+    {
+     "jogador": "Barbero",
+     "equipa": "Arouca",
+     "valor": 8,
+     "jogos": 16
     },
     {
      "jogador": "Gianluca Prestianni",
@@ -2550,28 +2562,16 @@
      "jogos": 15
     },
     {
-     "jogador": "Barbero",
-     "equipa": "Arouca",
-     "valor": 8,
-     "jogos": 15
-    },
-    {
-     "jogador": "Borja Sainz",
-     "equipa": "FC Porto",
-     "valor": 8,
-     "jogos": 15
-    },
-    {
      "jogador": "Pau Víctor",
      "equipa": "Braga",
      "valor": 7,
-     "jogos": 15
+     "jogos": 16
     },
     {
      "jogador": "Gabri Veiga",
      "equipa": "FC Porto",
      "valor": 7,
-     "jogos": 15
+     "jogos": 16
     },
     {
      "jogador": "Leandro Antonetti",
@@ -2591,13 +2591,19 @@
      "jogador": "Pepê",
      "equipa": "FC Porto",
      "valor": 8,
-     "jogos": 15
+     "jogos": 16
+    },
+    {
+     "jogador": "Gabri Veiga",
+     "equipa": "FC Porto",
+     "valor": 7,
+     "jogos": 16
     },
     {
      "jogador": "Näis Djouahra",
      "equipa": "Arouca",
      "valor": 6,
-     "jogos": 15
+     "jogos": 16
     },
     {
      "jogador": "Chiquinho",
@@ -2614,12 +2620,6 @@
     {
      "jogador": "Cihan Kahraman",
      "equipa": "Académico de Viseu",
-     "valor": 5,
-     "jogos": 15
-    },
-    {
-     "jogador": "Gabri Veiga",
-     "equipa": "FC Porto",
      "valor": 5,
      "jogos": 15
     },
@@ -2642,8 +2642,8 @@
      "jogos": 15
     },
     {
-     "jogador": "Geny Catamo",
-     "equipa": "Sporting CP",
+     "jogador": "Murilo",
+     "equipa": "Gil Vicente",
      "valor": 4,
      "jogos": 15
     }
