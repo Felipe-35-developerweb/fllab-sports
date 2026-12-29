@@ -256,6 +256,58 @@ img.imgfail{display:none!important}
 .bracket .tie{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:8px;padding:10px 14px}
 .bracket .tie small{color:var(--mut);display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .bracket .tie b{font-family:Montserrat,system-ui,sans-serif}
+
+/* ===== Capa jornal: carrossel + secções + artigo ===== */
+.car{position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(150deg,#16307a,#0d1a45 65%);box-shadow:0 14px 34px rgba(13,26,69,.35);margin:0 0 8px}
+.car-tr{display:flex;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){.car-tr{transition:none}}
+.slide{flex:0 0 100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:440px;color:#fff;text-decoration:none}
+@media(max-width:480px){.slide{min-height:410px}}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slide .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,40,.04) 22%,rgba(8,15,40,.55) 55%,rgba(8,15,40,.96) 100%)}
+.slide .txt{position:relative;z-index:1;padding:110px 22px 54px}
+.slide .kick{color:#ffc247}
+.slide h2{font-size:36px;line-height:1.03;margin:8px 0 10px;font-weight:800;letter-spacing:-.015em}
+@media(max-width:480px){.slide h2{font-size:30px}}
+.slide p{margin:0;color:#e6ebfb;font-size:15px;max-width:56ch}
+.slide .cta{display:inline-block;margin-top:14px;background:var(--ac);color:#fff;font:700 13px Montserrat,system-ui,sans-serif;padding:9px 16px;border-radius:20px}
+.car-btn{position:absolute;top:42%;z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:rgba(8,15,40,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.car-btn.prev{left:10px}.car-btn.next{right:10px}
+.car-dots{position:absolute;left:0;right:0;bottom:16px;z-index:3;display:flex;gap:7px;justify-content:center}
+.car-dots button{width:26px;height:5px;border-radius:3px;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
+.car-dots button[aria-current="true"]{background:var(--ac)}
+.bloco{margin-top:34px}
+.bloco-h{display:flex;align-items:center;gap:10px;border-top:3px solid var(--tx);padding-top:12px;margin-bottom:14px}
+.bloco-h .tag{font:800 12px Montserrat,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;background:var(--tx);color:var(--bg);padding:5px 12px;border-radius:4px}
+.bloco-h h2{margin:0;font-size:23px}
+.bloco-h .vertudo{margin-left:auto;background:none;border:0;color:var(--ac);font:700 13px Montserrat,system-ui,sans-serif;cursor:pointer;white-space:nowrap;padding:6px 0}
+.bloco.nba .tag{background:#c8102e;color:#fff}.bloco.mercado .tag{background:#16915a;color:#fff}
+.bloco.podcast .tag{background:#8a6d1a;color:#fff}.bloco.premios .tag{background:#a87b00;color:#fff}
+.artcard{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--tx);font:inherit;cursor:pointer;padding:0;margin-bottom:10px;text-decoration:none}
+.artcard img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block;background:linear-gradient(135deg,#16307a,#0d1a45)}
+.artcard .in{padding:14px 16px}
+.artcard h3{font:800 20px/1.22 Montserrat,system-ui,sans-serif;margin:6px 0 6px}
+.artcard p{margin:0;color:var(--mut);font-size:14px}
+.artcard .meta{color:var(--mut);font-size:12px;margin-top:10px}
+.minirow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:460px){.minirow{grid-template-columns:1fr}}
+/* Artigo interno */
+#artigo{margin-top:20px}
+.art-back{background:none;border:1px solid var(--line);color:var(--tx);border-radius:20px;padding:7px 16px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;margin-bottom:16px}
+.art-fig{margin:0 0 6px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#16307a,#0d1a45)}
+.art-fig img{width:100%;aspect-ratio:16/9;max-height:380px;object-fit:cover;display:block}
+.art-fig figcaption{font-size:12px;color:var(--mut);padding:8px 2px 0;background:var(--bg)}
+#artigo h2.art-t{font-size:33px;line-height:1.1;font-weight:800;margin:14px 0 10px;letter-spacing:-.015em}
+@media(max-width:480px){#artigo h2.art-t{font-size:28px}}
+.art-sub{font-size:17px;color:var(--mut);margin:0 0 14px;line-height:1.45}
+.art-meta{display:flex;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.art-meta b{color:var(--tx)}
+.art-body p{font-size:16.5px;line-height:1.65;margin:0 0 16px}
+.art-body img{width:100%;border-radius:12px;margin:6px 0 4px;display:block}
+.art-src{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px;margin-top:22px}
+.art-src a{color:var(--ac)}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:460px){.relgrid{grid-template-columns:1fr}}
 </style>
 <script>document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.style.display='none'},true);</script>
 </head>
@@ -265,54 +317,57 @@ img.imgfail{display:none!important}
 
 <section id="capa" aria-label="Capa">
 <div class="ticker" aria-label="Em destaque"><span><b>Globe Soccer</b> Mbappé melhor do mundo</span><span><b>Serie A</b> Lazio líder invicta</span><span><b>Premier</b> Arsenal 38 pts</span><span><b>NBA</b> Wembanyama 41 no Natal</span><span><b>Mercado</b> Richarlison oficial</span></div>
-<button class="manchete" type="button" data-go="Blog">
-<img src="img/mbappe.jpg" alt="Kylian Mbappé a celebrar com a camisola da França no Mundial 2026" fetchpriority="high" style="object-position:center 25%">
-<span class="veil"></span><span class="imgcred">Foto: Bryan Berlin · CC BY-SA 4.0</span>
-<span class="txt"><span class="kick">Globe Soccer Awards 2026 · Dubai, 28/12</span>
-<h2>Mbappé é o melhor do mundo</h2>
-<p>E foi Cristiano Ronaldo quem lhe entregou o troféu. Yamal MVP da temporada, Vitinha melhor médio, João Félix melhor do Médio Oriente.</p>
-<span class="cta">Ler a matéria completa →</span></span>
-</button>
-<button class="submanchete" type="button" data-go="Supercopas">
-<img src="img/lazio-curva.jpg" alt="Adepto da Lazio na Curva Nord do Estádio Olímpico de Roma" loading="lazy">
-<span class="veil"></span><span class="imgcred">Foto: Andrew · CC BY-SA 3.0</span>
-<span class="txt"><span class="kick">Supercoppa Italiana · 22/12</span>
-<h2>Lazio campeã e líder invicta: a semana é biancoceleste</h2>
-<p>Inter 1–2 Lazio em San Siro, dois golos de Isaksen. Na Serie A, 42 pontos em 16 jogos sem perder.</p></span>
-</button>
-<div class="sec"><h2>Hoje</h2><small>atualizado 28/12</small></div>
-<div class="grid2">
-<button class="dcard" type="button" data-go="Hoje"><span class="kick">Resultados · 27–28/12</span><h3>United vence, João Pedro faz hat-trick, Santa Clara goleia</h3><p>Man. United 2–0 Nott. Forest, Coventry 1–3 Chelsea e Santa Clara 4–0 Estrela. E o Crystal Palace empatou 1–1 com o Arsenal.</p><span class="more">Ver todos os jogos de hoje →</span></button>
-<button class="dcard" type="button" data-go="Hoje"><span class="kick">Copa Intercontinental · 16/12</span><h3>PSG campeão mundial</h3><p>Final vencida por 2–0 ao Mamelodi Sundowns, com golos de Ferran Torres e Quentin Ndjantou.</p><span class="more">Final e caminho →</span></button>
-</div>
-<div class="sec"><h2>Destaques</h2><small>atualizado a 28/12</small></div>
-<div class="grid2">
-<button class="dcard" type="button" data-go="Premier League"><span class="kick">Premier League · Boxing Day</span><h3>Arsenal segura a liderança, City não descola</h3><p>Os Gunners lideram com 38 pontos; o Man. City venceu em Newcastle (2–1) e segue a três, com o Brighton logo atrás.</p><span class="more">Tabela completa →</span></button>
-<button class="dcard" type="button" data-go="NBA"><span class="kick">NBA · Natal</span><h3>Wembanyama faz 41 e cala o Garden</h3><p>Os Spurs venceram os Knicks por 93–91 no dia de Natal. Em Boston, os Celtics atropelaram o Heat por 131–85.</p><span class="more">Resultados e tabela →</span></button>
-<button class="dcard" type="button" data-go="Mercado"><span class="kick">Mercado · Oficial</span><h3>Richarlison troca o Tottenham pelo Trabzonspor</h3><p>Acordo confirmado pelos clubes na véspera de Natal, com entrada em vigor a 1 de janeiro, quando abre a janela.</p><span class="more">Ver o Mercado →</span></button>
-<button class="dcard" type="button" data-go="Taça de Portugal"><span class="kick">Taça de Portugal</span><h3>Grandes sem tropeçar nos oitavos</h3><p>Sporting goleou o Atlético CP (7–1), Porto venceu em Leiria (2–0) e Benfica bateu o Tondela (3–1). Restantes jogos a 31/12.</p><span class="more">Resultados da Taça →</span></button>
+<div class="car" id="car" role="region" aria-roledescription="carrossel" aria-label="Destaques do dia">
+<div class="car-tr" id="carTr"></div>
+<button class="car-btn prev" id="carPrev" type="button" aria-label="Destaque anterior">‹</button>
+<button class="car-btn next" id="carNext" type="button" aria-label="Destaque seguinte">›</button>
+<div class="car-dots" id="carDots" role="tablist" aria-label="Escolher destaque"></div>
 </div>
 
-<div class="sec"><h2>Últimos resultados</h2><small>Boxing Day + Natal NBA</small></div>
+<div class="bloco futebol">
+<div class="bloco-h"><span class="tag">Futebol</span><h2>Resultados e líderes</h2><button class="vertudo" type="button" data-go="Hoje">Ver tudo →</button></div>
 <div class="strip" id="strip" aria-label="Últimos resultados"></div>
-
-<div class="sec"><h2>Líderes</h2><small>toque para abrir a tabela</small></div>
+<div class="sec"><h2>Líderes das ligas</h2><small>toque para abrir a tabela</small></div>
 <div class="leaders" id="leaders"></div>
+<div class="minirow" style="margin-top:12px">
+<button class="dcard" type="button" data-go="Hoje"><span class="kick">Copa Intercontinental · 16/12</span><h3>PSG campeão mundial</h3><p>Final vencida por 2–0 ao Mamelodi Sundowns, golos de Ferran Torres e Quentin Ndjantou.</p><span class="more">Final e caminho →</span></button>
+<button class="dcard" type="button" data-go="Taça de Portugal"><span class="kick">Taça de Portugal</span><h3>Grandes sem tropeçar nos oitavos</h3><p>Sporting 7–1 ao Atlético CP, Porto 2–0 em Leiria, Benfica 3–1 ao Tondela. Restantes jogos a 31/12.</p><span class="more">Resultados da Taça →</span></button>
+</div>
+</div>
 
-<div class="sec"><h2>Próximos jogos</h2><small>horários de Lisboa</small></div>
+<div class="bloco nba">
+<div class="bloco-h"><span class="tag">NBA</span><h2>Basquetebol</h2><button class="vertudo" type="button" data-go="NBA">Ver tudo →</button></div>
+<div id="nbaCard"></div>
 <div class="next" id="next"></div>
+</div>
 
-<div class="sec"><h2>Para ler e ouvir</h2></div>
-<button class="podcall" type="button" data-go="Podcast"><span class="kick">Podcast · Noite de Champions</span><h3>E aí, galera, mais um podcast!</h3><p>Muse apresenta, Alex comenta: um episódio pós-jornada por competição, transferências às segundas e quintas às 21h e a Central das ligas. Episódios de 9 a 23/12 já catalogados.</p></button>
-<div class="callout">
-<button type="button" data-go="Blog"><span class="kick">Blog</span><h3>Natal da NBA e a Lazio de Gattuso</h3><p>Análises com as nossas palavras e as fontes citadas.</p></button>
-<button class="alt" type="button" data-go="Mercado"><span class="kick">Mercado</span><h3>Oficial, fonte confiável ou rumor?</h3><p>Cada notícia leva o seu selo de confiança.</p></button>
+<div class="bloco mercado">
+<div class="bloco-h"><span class="tag">Mercado da bola</span><h2>Transferências</h2><button class="vertudo" type="button" data-go="Mercado">Ver tudo →</button></div>
+<div id="mercadoCard"></div>
+<div class="minirow">
+<button class="dcard" type="button" data-go="Mercado"><span class="bd of">Oficial</span><h3>Richarlison: Tottenham → Trabzonspor</h3><p>Confirmado pelos clubes, em vigor a 1 de janeiro. Valores divergem entre fontes.</p><span class="more">Ler no Mercado →</span></button>
+<button class="dcard" type="button" data-go="Mercado"><span class="bd rm">Rumor</span><h3>Schlotterbeck no radar do Barcelona</h3><p>Cláusula de 50–60 M€ só no verão de 2027. Sem negociação nem oferta.</p><span class="more">Rumores com fonte →</span></button>
+</div>
+</div>
+
+<div class="bloco podcast">
+<div class="bloco-h"><span class="tag">Podcast</span><h2>Noite de Champions</h2><button class="vertudo" type="button" data-go="Podcast">Ver tudo →</button></div>
+<button class="podcall" type="button" data-go="Podcast"><span class="kick">Muse + Alex · pós-jornada</span><h3>E aí, galera, mais um podcast!</h3><p>Um episódio por competição, transferências às segundas e quintas às 21h e a Central das ligas. Episódios de 9 a 23/12 já catalogados.</p></button>
+</div>
+
+<div class="bloco premios">
+<div class="bloco-h"><span class="tag">Prémios</span><h2>Corridas individuais</h2><button class="vertudo" type="button" data-go="Prémios">Ver tudo →</button></div>
+<div class="minirow">
+<button class="dcard" type="button" data-go="Prémios"><span class="kick">Chuteira de Ouro · 21/12</span><h3>Raphinha dispara na frente</h3><p>24 golos na La Liga, 48 pontos. Mbappé é 3º e Haaland 7º na corrida europeia.</p><span class="more">Classificação →</span></button>
+<button class="dcard" type="button" data-go="Prémios"><span class="kick">Luva de Ouro · Premier</span><h3>Verbruggen lidera, Raya persegue</h3><p>11 clean sheets do guarda-redes do Brighton; Raya, melhor do mundo, tem 7.</p><span class="more">Corrida completa →</span></button>
+</div>
 </div>
 </section>
+<section id="artigo" aria-label="Artigo" hidden></section>
 <nav class="grp" id="grp" aria-label="Secções"></nav>
 <nav class="tabs" role="tablist" id="tabs"><span class="ul" id="ul"></span></nav>
 <div id="panels"></div>
-<p class="note">Fotografias reais com licença livre (Wikimedia Commons), sem imagens geradas por IA: Mbappé pela França no Mundial 2026 — <a href="https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-212.jpg" target="_blank" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; troféus Globe Soccer, gala de 2012 — <a href="https://commons.wikimedia.org/wiki/File:Globe_Soccer_Awards.jpg" target="_blank" rel="noopener">Andreab 69</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; Estádio Olímpico de Roma, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg" target="_blank" rel="noopener">Messapi</a>, CC BY-SA 4.0; adepto da Lazio na Curva Nord, 2007 — <a href="https://commons.wikimedia.org/wiki/File:Tifosi_curva_nord_lazio.jpg" target="_blank" rel="noopener">Andrew</a>, CC BY-SA 3.0; Cristiano Ronaldo no Al-Nassr, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_23.jpg" target="_blank" rel="noopener">Mehdi Marizad</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Fotos recortadas/redimensionadas para a página.</p>
+<p class="note">Fotografias reais com licença livre (Wikimedia Commons), sem imagens geradas por IA: Mbappé pela França no Mundial 2026 — <a href="https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-212.jpg" target="_blank" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Estádio Olímpico de Roma, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg" target="_blank" rel="noopener">Messapi</a>, CC BY-SA 4.0; adepto da Lazio na Curva Nord, 2007 — <a href="https://commons.wikimedia.org/wiki/File:Tifosi_curva_nord_lazio.jpg" target="_blank" rel="noopener">Andrew</a>, CC BY-SA 3.0; Cristiano Ronaldo no Al-Nassr, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_23.jpg" target="_blank" rel="noopener">Mehdi Marizad</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Victor Wembanyama nos Spurs, NBA Cup 2025 — <a href="https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg" target="_blank" rel="noopener">Daiei Onoguchi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; Emirates Stadium, casa do Arsenal, 2022 — <a href="https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg" target="_blank" rel="noopener">Arne Müseler</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>; Tottenham Hotspur Stadium, 2020 — <a href="https://commons.wikimedia.org/wiki/File:South_stand_of_Tottenham_Hotspur_Stadium,_December_2020.jpg" target="_blank" rel="noopener">Hzh</a>, CC BY-SA 4.0. Fotos recortadas/redimensionadas para a página.</p>
 <p class="note">Resultados, classificação, artilharia e assistências atualizam de hora a hora pelo coletor automático (ESPN); capa, Blog, Mercado, Podcast, NBA e F1 são editoriais. Horários de Lisboa.</p>
 </main>
 <script>
@@ -336,7 +391,7 @@ var NG=[["27/12, 20:30","Rockets","Thunder","Jogo de domingo"],["28/12, 00:00","
 function nba(){var h3='<h2 style="font-size:20px;margin-top:20px">';return '<h2>Leste</h2><p class="hint">O número à direita são as vitórias. Toque em um time para ver o aproveitamento.</p>'+nbaT(NE)+'<h2>Oeste</h2>'+nbaT(NW)+'<p class="lg"><span><b style="background:var(--w)"></b>vitórias</span><span><b style="background:var(--l)"></b>derrotas</span><span><b style="background:var(--ac)"></b>playoffs diretos (top 6)</span></p><h2>NBA Cup</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Celtics, campeão da NBA Cup</div><p>O Boston bateu o San Antonio por 94 a 84 na final, sexta (11/12), no Hinkle Fieldhouse, em Indianápolis. O Jayson Tatum foi eleito o MVP do torneio, e o Paul George fez 22 pontos na decisão. O Wembanyama fez 30 pontos e 14 rebotes, e o Spurs perdeu a segunda final seguida da Cup. A final não conta na campanha da temporada regular.</p></div>'+res([["Celtics","Spurs",94,84]])+'<h2>Jogos da semana</h2><p class="hint">De domingo (20/12) a sábado (26/12), no horário de Lisboa. Os jogos da noite de domingo (27/12) estão em Próximos jogos.</p>'+h3+'Sábado, 26/12</h2>'+res([["Wizards","Trail Blazers",123,113],["Hawks","Hornets",107,111],["Jazz","Pacers",114,118],["Nets","Pelicans",113,110],["Magic","Raptors",94,84],["Bulls","Pistons",106,115],["Mavericks","Suns",117,109],["Clippers","Grizzlies",100,122]])+h3+'Natal, sexta 25/12</h2>'+res([["Knicks","Spurs",91,93],["Celtics","Heat",131,85],["Lakers","76ers",104,126],["Timberwolves","Thunder",107,114],["Warriors","Nuggets",108,116]])+h3+'Quinta, 24/12 (madrugada)</h2>'+res([["Hawks","Pistons",129,102],["Magic","Hornets",114,129],["Wizards","Cavaliers",112,125],["Celtics","Trail Blazers",107,104],["Nets","Spurs",90,94],["Heat","Bulls",110,143],["Knicks","Jazz",114,127],["76ers","Rockets",97,124],["Pelicans","Thunder",98,108],["Timberwolves","Bucks",104,96],["Pacers","Suns",111,82],["Raptors","Grizzlies",104,141],["Warriors","Clippers",109,114],["Lakers","Nuggets",110,132],["Kings","Mavericks",111,117]])+h3+'Quarta, 23/12</h2>'+res([["Wizards","Raptors",109,102],["Thunder","Pistons",117,127],["Warriors","Mavericks",118,128]])+h3+'Terça, 22/12</h2>'+res([["Hornets","76ers",107,96],["Magic","Kings",136,103],["Cavaliers","Knicks",107,100],["Heat","Bulls",128,122],["Nets","Trail Blazers",112,95],["Timberwolves","Suns",113,119],["Pelicans","Grizzlies",90,102],["Spurs","Bucks",118,103],["Lakers","Pacers",109,108],["Clippers","Nuggets",88,126]])+h3+'Segunda, 21/12</h2>'+res([["Hawks","Thunder",110,120],["Pelicans","Spurs",96,109],["Bucks","Warriors",101,116],["Celtics","Pistons",118,115],["Clippers","Pacers",124,132]])+h3+'Domingo, 20/12</h2>'+res([["Wizards","Nets",102,105],["Rockets","Raptors",106,108],["Grizzlies","Suns",96,105],["Cavaliers","Jazz",119,115],["Heat","Kings",119,107]])+h3+'Próximos jogos</h2>'+NG.map(function(g){return '<div class="m"><div class="mt"><span>'+g[1]+' x '+g[2]+'</span><small>'+g[0]+'</small></div><p class="hint" style="margin:6px 0 0">'+g[3]+'</p></div>'}).join("")}
 function f1(){var pd=[["1º Verstappen (Red Bull)","vitória"],["2º Piastri (McLaren)","+1.672"],["3º Antonelli (Mercedes)","+2.315"],["4º Russell (Mercedes)",""],["5º Norris (McLaren)",""]],st=[["Antonelli",442],["Verstappen",341],["Russell",294],["Norris",284],["Hamilton",283]];return '<h2>Temporada 2026 encerrada</h2><p class="hint">Kimi Antonelli é campeão de pilotos, com 101 pontos de vantagem sobre o Verstappen, e a Mercedes é campeã de construtores.</p><div class="m"><div class="mt"><span>Corridas disputadas</span><small>23 de 23</small></div><div class="pb">'+pseg("--ac",100,0)+'</div></div><h2>Abu Dhabi, corrida final (6/12)</h2><div class="m">'+pd.map(function(r){return '<div class="mt"><span>'+r[0]+'</span><small>'+r[1]+'</small></div>'}).join("")+'<p class="hint" style="margin:8px 0 0">O Verstappen passou o Piastri na penúltima volta e venceu a corrida, a última com o engenheiro Gianpiero Lambiase, que vai para a McLaren em 2027. O Antonelli, campeão, foi o terceiro. Uma punição ao Norris depois da corrida tirou da McLaren o terceiro lugar entre os construtores, que ficou com a Red Bull.</p></div><h2>Classificação final de pilotos</h2>'+st.map(function(v,i){return '<div class="m"><div class="mt"><span>'+v[0]+'</span><small>'+v[1]+' pts</small></div><div class="pb">'+pseg("--ac",v[1]/442*100,i*80)+'</div></div>'}).join("")+'<h2>Construtores</h2><div class="m"><div class="mt"><span>Mercedes</span><small>campeã</small></div></div><div class="m"><div class="mt"><span>Ferrari</span><small>2ª</small></div></div><div class="m"><div class="mt"><span>Red Bull</span><small>3ª, com 485 pontos</small></div></div>'}
 var UA=[["Grupo A1",[["França",4,1,1,10,6,13],["Bélgica",4,0,2,12,7,12],["Itália",3,1,2,12,10,10],["Türkiye",0,0,6,4,15,0]]],["Grupo A2",[["Alemanha",3,2,1,11,3,11],["Holanda",3,2,1,14,10,11],["Grécia",3,2,1,6,10,11],["Sérvia",0,0,6,4,12,0]]],["Grupo A3",[["Inglaterra",5,0,1,19,6,15],["Espanha",5,0,1,16,8,15],["Croácia",2,0,4,7,17,6],["Tchéquia",0,0,6,3,14,0]]],["Grupo A4",[["Portugal",5,0,1,13,10,15],["Noruega",3,0,3,12,11,9],["Dinamarca",3,0,3,13,11,9],["Gales",1,0,5,5,11,3]]]];
-function blogH(){return '<h2>Blog</h2><p class="hint">Notícias e análises com as nossas palavras e com as fontes citadas. Mais adiante, também a Copa do Mundo de 2030.</p><article class="m post" style="border-color:#c9a227"><img class="postimg" src="img/globe-soccer-gala.jpg" alt="Troféus do Globe Soccer Awards na gala de 2012, no Dubai" loading="lazy"><small style="color:var(--mut)">28/12/2026 · Globe Soccer Awards · foto da gala de 2012: Andreab 69 · CC BY-SA 3.0</small><div class="t">Mbappé vence em Dubai: melhor do mundo, com troféu entregue por CR7</div><p>A 17ª edição do Globe Soccer Awards, nesta segunda-feira no Atlantis The Palm, em Dubai, coroou Kylian Mbappé como Melhor Jogador do Ano civil de 2026. O avançado do Real Madrid ainda levou Melhor Avançado e o prémio de artilheiro da La Liga 2025/26 — três troféus numa noite só. O momento da gala foi a entrega: quem passou o troféu principal a Mbappé foi Cristiano Ronaldo, que também saiu premiado com o The Greatest Award.</p><img class="postimg mid" src="img/ronaldo.jpg" alt="Cristiano Ronaldo com a camisola do Al-Nassr em 2023" loading="lazy"><small style="color:var(--mut)">Cristiano Ronaldo no Al-Nassr, 2023 · foto: Mehdi Marizad · CC BY 4.0</small><p>Para Mbappé, o prémio tem sabor de desforra: ele tinha perdido a Bola de Ouro da France Football para Harry Kane, e agora vence a votação que junta público e júri oficial do Globe Soccer, à frente de finalistas como Kane, Haaland, Messi e Lamine Yamal.</p><p>Yamal não saiu de mãos vazias: foi o MVP, o Melhor Jogador da temporada 2025/26, e ainda o Melhor da La Liga. O PSG dominou os prémios coletivos e de posição — Melhor Clube Masculino, Luis Enrique Melhor Treinador, Vitinha Melhor Médio e Hakimi Melhor Defensor. David Raya (Arsenal) foi o Melhor Guarda-redes, Pau Cubarsí a Revelação, Arda Güler levou o Prémio Maradona e também o melhor golo da La Liga, e João Félix foi eleito Melhor Jogador do Médio Oriente, à frente do companheiro de Al-Nassr Cristiano Ronaldo.</p><p>No feminino, Alexia Putellas foi a Melhor Jogadora e o Barcelona o Melhor Clube. Didier Drogba recebeu o prémio de Carreira, e Carlos Espí foi o Sub-23 da La Liga. Uma noite de gala com sotaque português forte: CR7, Vitinha, João Félix e Jorge Mendes, melhor agente, todos premiados.</p><p><b>Vencedores principais:</b> Melhor do Ano e Melhor Avançado — Mbappé · MVP da temporada e Melhor da La Liga — Yamal · The Greatest — Cristiano Ronaldo · Melhor Médio — Vitinha · Melhor Defensor — Hakimi · Melhor Guarda-redes — Raya · Revelação — Cubarsí · Prémio Maradona — Arda Güler · Médio Oriente — João Félix · Melhor Jogadora — Alexia Putellas · Clube masculino e Treinador — PSG e Luis Enrique · Clube feminino — Barcelona · Carreira — Drogba.</p><p class="hint">Fontes: <a href="https://www.livescore.com/en/news/football/ligue-1/globe-soccer-awards-mbapp-beats-kane-this-time-as-yamal-and-psg-win-while-chivu-and-fabregas-miss-out-goal/" target="_blank" rel="noopener">LiveScore</a>, <a href="https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv" target="_blank" rel="noopener">DAZN</a> e <a href="https://athlonsports.com/soccer/globe-soccer-awards-2026-winners-ronaldo-yamal-mbappe-win" target="_blank" rel="noopener">Athlon Sports</a>, 28/12/2026.</p></article><article class="m post"><small style="color:var(--mut)">25/12/2026 · NBA</small><div class="t">Natal da NBA: Wembanyama decide no Garden e Celtics vencem por 46</div><p>O dia de Natal teve cinco jogos e só um foi apertado: os Spurs venceram os Knicks por 93 a 91 em Nova York, com 41 pontos e 13 rebotes de Victor Wembanyama, 18 deles no último quarto. Em Boston, os Celtics atropelaram o Heat por 131 a 85, a 11ª vitória seguida, com 30 pontos de Jayson Tatum.</p><p>Em Los Angeles, LeBron James voltou à casa dos Lakers agora pelos 76ers e saiu com vitória por 126 a 104, com 24 pontos e 12 rebotes no seu 21º jogo de Natal. Thunder (114 a 107 nos Timberwolves) e Nuggets (116 a 108 nos Warriors) fecharam a rodada. Os Celtics lideram o Leste com 23-8 e os Spurs o Oeste com 27-6.</p><p class="hint">Fontes: USA Today, ESPN/Associated Press e Reuters.</p></article><article class="m post"><img class="postimg" src="img/olimpico.jpg" alt="Estádio Olímpico de Roma, casa da Lazio" loading="lazy" style="object-position:center 45%"><small style="color:var(--mut)">22/12/2026 · Serie A / Supercoppa · foto do Olímpico (2024): Messapi · CC BY-SA 4.0</small><div class="t">Lazio de Gattuso: líder invicta, 6 no Frosinone e taça em San Siro</div><p>A Lazio passou o Natal no topo da Serie A sem perder: 13 vitórias e 3 empates em 16 jogos, 42 pontos, cinco à frente da Inter. Na sexta (18/12), fez 6 a 2 fora de casa no Frosinone, com dois gols de Nicolò Rovella, os primeiros dele pelo clube. O Frosinone, mesmo goleado, fecha o ano em 7º, com 27 pontos, empatado com a Juventus.</p><p>Quatro dias depois, em San Siro, a Lazio bateu a Inter por 2 a 1 e levantou a Supercoppa Italiana, com dois gols de Gustav Isaksen. É o primeiro troféu do clube desde 2019. A Serie A volta em 2 de janeiro, com Fiorentina x Lazio, e no dia 6 há Lazio x Inter pelo campeonato, no Olímpico.</p><p class="hint">Fontes: CBS Sports, Lega Serie A e LiveScore.</p></article><article class="m post"><small style="color:var(--mut)">08/12/2026 · Champions League</small><div class="t">Slavia atropela o Bayern: 19 anos sem vencer e 40 jogos sem derrota em casa</div><p>O Slavia Praga venceu o Bayern por 5 a 3 em Munique, na terça, sob neve, e conseguiu sua primeira vitória na Champions em 19 anos. O Ito abriu o placar para o Bayern aos cinco minutos, mas Jurásek e Kubiak (dois gols cada) viraram, e o Suleiman fez o quinto aos 78. É a primeira vez que um time faz cinco gols no Bayern na competição, e acabou uma invencibilidade de 13 anos e 40 jogos em casa. O Bayern está em 16º, com 8 pontos, sem o Kane, lesionado.</p><p>Na mesma noite, o Barcelona venceu o Manchester City por 2 a 1, com o Raphinha decidindo, e o PSG empatou em 1 a 1 no Villa, com gol de cabeça do Pacho aos 88 minutos, e segue invicto há 16 jogos na competição. Barça, Real e PSG já têm o mata-mata garantido.</p><p class="hint">Fontes: Reuters, Associated Press e Washington Post.</p></article><article class="m post"><small style="color:var(--mut)">06/12/2026 · La Liga</small><div class="t">Betis 6 x 5 Atlético: a maior loucura da La Liga em 76 anos</div><p>O Betis venceu o Atlético de Madrid por 6 a 5, no domingo, no Metropolitano, com um gol de Abde aos 98 minutos. Foram onze gols: o Atlético abriu 2 a 0, com Pubill e Giuliano Simeone, o Betis virou com Isco, Abde, Hernández e Deossa, e o Atlético voltou à frente com Baena, Jonathan David e Grimaldo, de pênalti. Aos 85, o Parrott empatou, e o Abde decidiu no fim.</p><p>O Atlético virou apenas o terceiro time da história da La Liga a marcar cinco gols e perder. Para um jogo com tantos gols, só se acha paralelo num Zaragoza x Espanyol de 1951. O resultado deixa o time do Simeone a 11 pontos do líder Barcelona.</p><p class="hint">Fontes: ESPN, BeIN Sports e El Tiempo.</p></article><article class="m post"><small style="color:var(--mut)">06/12/2026 · Copa do Brasil</small><div class="t">Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha</div><p>O Palmeiras bateu o Grêmio por 2 a 1 em Brasília e conquistou a Copa do Brasil pela quinta vez, na primeira final em jogo único da história do torneio. Flaco López, de pênalti, e Jhon Arias marcaram no primeiro tempo, o Wallace descontou, e o Vitor Roque foi expulso. Com o título, o time de Abel Ferreira iguala Grêmio e Flamengo, atrás só do Cruzeiro, e junta a taça à Libertadores conquistada oito dias antes.</p><p class="hint">Fontes: Lance!, Metrópoles e SBT News.</p></article><article class="m post"><small style="color:var(--mut)">28/11/2026 · Libertadores</small><div class="t">Palmeiras é tetracampeão da Libertadores e iguala o Flamengo</div><p>O Palmeiras venceu o Estudiantes por 1 a 0 no Centenário, em Montevidéu, e levantou a Libertadores pela quarta vez, depois de 1999, 2020 e 2021. O gol saiu aos seis minutos do segundo tempo, com Ramón Sosa, e o goleiro Carlos Miguel fez a defesa decisiva para segurar o resultado, numa final de poucas chances e nove cartões amarelos.</p><p>Com o título, o time de Abel Ferreira iguala o Flamengo como o brasileiro com mais Libertadores, e o Brasil chega a 26 conquistas, a maior marca entre os países. A taça também elevou para sete as vagas do Brasileirão na Libertadores de 2027.</p><p class="hint">Fontes: CBF, SBT News e CNN Brasil.</p></article><article class="m post"><small style="color:var(--mut)">Novembro de 2026 · Seleções</small><div class="t">CR7 deixa a seleção: o legado do maior da história de Portugal</div><p>Aos 41 anos, Cristiano Ronaldo anunciou por vídeo, em 5 de novembro, o adeus à seleção portuguesa. Disse que era hora de devolver a camisa 7 depois de 23 anos defendendo o país.</p><p>Os números falam alto: 234 jogos e 146 gols, o maior artilheiro da história do futebol de seleções, com a Euro 2016 e duas Ligas das Nações no currículo (2019 e a edição 2024/25).</p><p>A despedida teve um capítulo turbulento. Ele deixou a concentração em 30 de setembro, antes do jogo com a Dinamarca, e foi suspenso por 30 dias. Mesmo assim, a federação respondeu com gratidão eterna, e a camisa 7 agora espera um novo dono.</p><p>Portugal segue em frente sob o comando de Jorge Jesus: líder do grupo A4 com 15 pontos, campeão em título da Liga das Nações e de olho nas quartas de março.</p><p class="hint">Fontes: Agência Brasil, CNN Portugal e Jornal de Notícias.</p></article><article class="m post"><small style="color:var(--mut)">17/11/2026 · Liga das Nações</small><div class="t">Haaland tira a Noruega do sufoco e leva a seleção às quartas</div><p>A Dinamarca abriu 2 a 0 em 14 minutos, com Højlund e Højbjerg, mas a Noruega virou em Copenhague: Haaland descontou aos 37, o capitão Ødegaard empatou aos 83, e o próprio Haaland converteu um pênalti aos 96, por mão do Joachim Andersen.</p><p>Com 9 pontos, a Noruega ficou em segundo no grupo A4, atrás de Portugal. A Dinamarca também terminou com 9, mas perdeu no confronto direto: a Noruega venceu os dois jogos entre as seleções, ambos por 3 a 2.</p><p class="hint">Fontes: UEFA e Telecom Asia.</p></article><article class="m post"><small style="color:var(--mut)">15/11/2026 · Clubes</small><div class="t">Ronaldinho volta aos 46 anos e o Ravenna vence o derby por 2 a 0</div><p>Onze anos depois do último jogo oficial, Ronaldinho Gaúcho voltou a campo neste domingo. O Ravenna, da terceira divisão italiana, venceu o Forlì por 2 a 0 no Estádio Bruno Benelli, num derby que virou festa.</p><p>O técnico Mandorlini tinha dito que o craque entraria no segundo tempo, mas ele foi titular. Jogou 45 minutos, tocou 26 vezes na bola, quase serviu o companheiro Donati para um cabeceio (o goleiro do Forlì defendeu) e participou da jogada do primeiro gol.</p><p>Ao sair para o intervalo, passou diante da torcida visitante, sorriu e recebeu aplausos até dos rivais. Os 627 ingressos do setor do Forlì se esgotaram, e o Ravenna montou uma arquibancada provisória para receber o público.</p><p>Sobre a despedida, a imprensa italiana tratou como provável, mas ele deixou a porta aberta: se o presidente chamar, volta. O último jogo oficial antes deste foi em 26 de setembro de 2015, pelo Fluminense, contra o Goiás. Os relatos que li não citam gol dele, então o de número 300 fica para outra vez.</p><p class="hint">Fontes: Il Resto del Carlino, Calciomercato, Lance! e Exame.</p></article>'}
+function blogH(){return '<h2>Blog</h2><p class="hint">Notícias e análises com as nossas palavras e as fontes citadas. Toque numa matéria para abrir o artigo completo.</p>'+ARTIGOS.map(function(a){return artCard(a,true)}).join("")}
 var KO=[["Espanha","França"],["Holanda","Portugal"],["Noruega","Inglaterra"],["Bélgica","Alemanha"]];
 function bkH(){return '<h2>Fase final</h2><p class="hint">O sorteio saiu em 20/11. As quartas têm ida e volta: o primeiro time de cada cartão joga a ida em casa, de 25 a 27 de março, e a volta é de 28 a 30. Semifinais e final são jogos únicos, em junho, num só local.</p><div class="bk">'+KO.map(function(k,i){return '<div class="bq" style="grid-row:'+(i+1)+';transition-delay:'+(i*90)+'ms"><b>'+k[0]+'</b><span>x '+k[1]+'</span><small>ida 25-27/03 · volta 28-30/03</small></div>'}).join("")+'<div class="bs" style="grid-row:1 / span 2;transition-delay:450ms"><b>Semifinal 1</b><small>Espanha-França x Holanda-Portugal</small></div><div class="bs" style="grid-row:3 / span 2;transition-delay:520ms"><b>Semifinal 2</b><small>Noruega-Inglaterra x Bélgica-Alemanha</small></div><div class="bf" style="grid-row:1 / span 4;transition-delay:650ms"><b>Final</b><small>13/06/2027</small></div></div><h2 style="font-size:20px;margin-top:26px">Repescagem A/B</h2><p class="hint">Gales x Eslovênia e Irlanda x Croácia, nas mesmas datas de março. As outras duas chaves eu ainda não encontrei.</p>'}
 var MK=[["Transferências",[
@@ -502,6 +557,107 @@ h+='<div class="m post" style="border-color:var(--ac)"><span class="bd of">Campe
 return h}
 C.push({n:"Hoje",g:"hoje",h:hojeH},{n:"Prémios",g:"blog",h:premiosH});
 function empty(x){return '<div class="empty"><strong>'+x.n+'</strong>'+(x.e||'Tabela, jogos e resultados chegam aqui quando o script de coleta estiver ligado a esta competição.')+'</div>'}
+/* ===== Artigos internos + carrossel da capa (hash routing #artigo/slug) ===== */
+var ARTIGOS=[
+{slug:"mbappe-globe-soccer",seccao:"Globe Soccer Awards 2026",data:"28/12/2026",kick:"Globe Soccer Awards 2026 · Dubai, 28/12",
+ titulo:"Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu",
+ sub:"Três prémios numa noite para o avançado do Real Madrid. Yamal foi o MVP da temporada, Vitinha o melhor médio e João Félix o melhor do Médio Oriente.",
+ img:"img/mbappe.jpg",alt:"Kylian Mbappé a celebrar com a camisola da França no Mundial 2026",cred:"Kylian Mbappé pela França no Mundial 2026 · Foto: Bryan Berlin · CC BY-SA 4.0",pos:"center 25%",
+ corpo:["A 17ª edição do Globe Soccer Awards, nesta segunda-feira no Atlantis The Palm, em Dubai, coroou Kylian Mbappé como Melhor Jogador do Ano civil de 2026. O avançado do Real Madrid ainda levou Melhor Avançado e o prémio de artilheiro da La Liga 2025/26 — três troféus numa noite só. O momento da gala foi a entrega: quem passou o troféu principal a Mbappé foi Cristiano Ronaldo, que também saiu premiado com o The Greatest Award.",
+ "Para Mbappé, o prémio tem sabor de desforra: ele tinha perdido a Bola de Ouro da France Football para Harry Kane, e agora vence a votação que junta público e júri oficial do Globe Soccer, à frente de finalistas como Kane, Haaland, Messi e Lamine Yamal.",
+ "Yamal não saiu de mãos vazias: foi o MVP, o Melhor Jogador da temporada 2025/26, e ainda o Melhor da La Liga. O PSG dominou os prémios coletivos e de posição — Melhor Clube Masculino, Luis Enrique Melhor Treinador, Vitinha Melhor Médio e Hakimi Melhor Defensor. David Raya (Arsenal) foi o Melhor Guarda-redes, Pau Cubarsí a Revelação, Arda Güler levou o Prémio Maradona e também o melhor golo da La Liga, e João Félix foi eleito Melhor Jogador do Médio Oriente, à frente do companheiro de Al-Nassr Cristiano Ronaldo.",
+ "No feminino, Alexia Putellas foi a Melhor Jogadora e o Barcelona o Melhor Clube. Didier Drogba recebeu o prémio de Carreira, e Carlos Espí foi o Sub-23 da La Liga. Uma noite de gala com sotaque português forte: CR7, Vitinha, João Félix e Jorge Mendes, melhor agente, todos premiados.",
+ "Vencedores principais: Melhor do Ano e Melhor Avançado — Mbappé · MVP da temporada e Melhor da La Liga — Yamal · The Greatest — Cristiano Ronaldo · Melhor Médio — Vitinha · Melhor Defensor — Hakimi · Melhor Guarda-redes — Raya · Revelação — Cubarsí · Prémio Maradona — Arda Güler · Médio Oriente — João Félix · Melhor Jogadora — Alexia Putellas · Clube masculino e Treinador — PSG e Luis Enrique · Clube feminino — Barcelona · Carreira — Drogba."],
+ img2:{src:"img/ronaldo.jpg",alt:"Cristiano Ronaldo com a camisola do Al-Nassr em 2023",cred:"Cristiano Ronaldo no Al-Nassr, 2023 · foto: Mehdi Marizad · CC BY 4.0"},
+ fontes:[["LiveScore","https://www.livescore.com/en/news/football/ligue-1/globe-soccer-awards-mbapp-beats-kane-this-time-as-yamal-and-psg-win-while-chivu-and-fabregas-miss-out-goal/"],["DAZN","https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv"],["Athlon Sports","https://athlonsports.com/soccer/globe-soccer-awards-2026-winners-ronaldo-yamal-mbappe-win"]],rel:["lazio-lider-supercoppa","arsenal-premier"]},
+{slug:"lazio-lider-supercoppa",seccao:"Serie A · Supercoppa",data:"22/12/2026",kick:"Supercoppa Italiana · 22/12",
+ titulo:"Lazio campeã e líder invicta: a semana é biancoceleste",
+ sub:"Inter 1–2 Lazio em San Siro, dois golos de Isaksen. Na Serie A, 42 pontos em 16 jogos sem perder.",
+ img:"img/lazio-curva.jpg",alt:"Adepto da Lazio na Curva Nord do Estádio Olímpico de Roma",cred:"Adepto da Lazio na Curva Nord, 2007 · Foto: Andrew · CC BY-SA 3.0",pos:"center 35%",
+ corpo:["A Lazio passou o Natal no topo da Serie A sem perder: 13 vitórias e 3 empates em 16 jogos, 42 pontos, cinco à frente da Inter. Na sexta (18/12), fez 6 a 2 fora de casa no Frosinone, com dois gols de Nicolò Rovella, os primeiros dele pelo clube. O Frosinone, mesmo goleado, fecha o ano em 7º, com 27 pontos, empatado com a Juventus.",
+ "Quatro dias depois, em San Siro, a Lazio bateu a Inter por 2 a 1 e levantou a Supercoppa Italiana, com dois gols de Gustav Isaksen, aos 29 e aos 56 minutos. Djed Spence descontou aos 76, e Christos Mandas segurou o resultado no fim. É a sexta Supercoppa da Lazio e o primeiro troféu do clube desde 2019.",
+ "Atenção à distinção: o título de dezembro foi a Supercoppa. Na Coppa Italia, a Lazio caiu logo na estreia, derrotada por 2 a 0 pelo Mantova em agosto — o chaveamento completo está na aba Coppa Italia.",
+ "A Serie A volta em 2 de janeiro, com Fiorentina x Lazio, e no dia 6 há Lazio x Inter pelo campeonato, no Olímpico."],
+ img2:{src:"img/olimpico.jpg",alt:"Estádio Olímpico de Roma, casa da Lazio",cred:"Estádio Olímpico de Roma, 2024 · foto: Messapi · CC BY-SA 4.0"},
+ fontes:[["CBS Sports",""],["Lega Serie A",""],["LiveScore",""]],rel:["mbappe-globe-soccer","arsenal-premier"]},
+{slug:"arsenal-premier",seccao:"Premier League",data:"28/12/2026",kick:"Premier League · Boxing Day",
+ titulo:"Arsenal segura a liderança, City não descola",
+ sub:"Os Gunners empataram 1–1 no Crystal Palace e lideram com 38 pontos. O Man. City venceu em Newcastle e segue a quatro.",
+ img:"img/emirates.jpg",alt:"Emirates Stadium, casa do Arsenal, em Londres",cred:"Emirates Stadium, casa do Arsenal, 2022 · Foto: Arne Müseler · CC BY-SA 3.0 DE",pos:"center 40%",
+ corpo:["O Arsenal fechou a rodada do Boxing Day no topo da Premier League, com 38 pontos em 17 jogos — 11 vitórias, 5 empates e apenas 1 derrota. O empate por 1 a 1 no Crystal Palace, no domingo (27/12), travou a fuga, mas não tirou os Gunners da frente.",
+ "Quem não descola é o Manchester City: venceu por 2 a 1 em Newcastle no Boxing Day e soma 34 pontos, a quatro do líder. Logo atrás vem a surpresa Brighton, com 33, e o Liverpool, com 30, depois do empate por 1 a 1 em Hull.",
+ "A rodada ainda teve hat-trick de João Pedro na vitória do Chelsea por 3 a 1 em Coventry e o Manchester United a vencer o Nottingham Forest por 2 a 0. A tabela completa, a artilharia e as assistências atualizam de hora a hora na aba Premier League."],
+ fontes:[["Coletora automática ESPN (dados.json)",""],["Premier League","https://www.premierleague.com"]],rel:["mbappe-globe-soccer","lazio-lider-supercoppa"]},
+{slug:"nba-natal-wembanyama",seccao:"NBA",data:"25/12/2026",kick:"NBA · Natal",
+ titulo:"Wembanyama faz 41 e cala o Garden no Natal da NBA",
+ sub:"Os Spurs venceram os Knicks por 93–91 em Nova York. Em Boston, os Celtics atropelaram o Heat por 131–85.",
+ img:"img/wembanyama.jpg",alt:"Victor Wembanyama com a camisola dos San Antonio Spurs",cred:"Victor Wembanyama nos Spurs, NBA Cup 2025 · Foto: Daiei Onoguchi · CC BY 4.0",pos:"center 20%",
+ corpo:["O dia de Natal teve cinco jogos e só um foi apertado: os Spurs venceram os Knicks por 93 a 91 em Nova York, com 41 pontos e 13 rebotes de Victor Wembanyama, 18 deles no último quarto. Em Boston, os Celtics atropelaram o Heat por 131 a 85, a 11ª vitória seguida, com 30 pontos de Jayson Tatum.",
+ "Em Los Angeles, LeBron James voltou à casa dos Lakers agora pelos 76ers e saiu com vitória por 126 a 104, com 24 pontos e 12 rebotes no seu 21º jogo de Natal. Thunder (114 a 107 nos Timberwolves) e Nuggets (116 a 108 nos Warriors) fecharam a rodada.",
+ "Os Celtics lideram o Leste com 23-8 e os Spurs o Oeste com 27-6. Resultados e classificação completos na aba NBA."],
+ fontes:[["USA Today",""],["ESPN/Associated Press",""],["Reuters",""]],rel:["mbappe-globe-soccer","richarlison-oficial"]},
+{slug:"richarlison-oficial",seccao:"Mercado da bola",data:"24/12/2026",kick:"Mercado · Oficial",
+ titulo:"Richarlison troca o Tottenham pelo Trabzonspor",
+ sub:"Acordo confirmado pelos clubes na véspera de Natal, com entrada em vigor a 1 de janeiro, quando abre a janela.",
+ img:"img/tottenham-stadium.jpg",alt:"Tottenham Hotspur Stadium, casa do Tottenham",cred:"Tottenham Hotspur Stadium, 2020 · Foto: Hzh · CC BY-SA 4.0",pos:"center 45%",
+ corpo:["O Tottenham confirmou na véspera de Natal o acordo para a transferência definitiva de Richarlison para o Trabzonspor, com entrada em vigor em 1 de janeiro de 2027, quando abre a janela de inverno.",
+ "Os clubes não publicaram valores — e aqui as fontes divergem: segundo a Reuters, a partir do comunicado do Trabzonspor à bolsa turca, a taxa é de 8 milhões de euros em parcelas, com bônus; outros veículos falam em 10 milhões mais 2 em bônus. O contrato vai até 2029, com opção de mais um ano.",
+ "Na aba Mercado, cada notícia leva o seu selo: Oficial, Fonte confiável ou Rumor — para nunca confundir o que está fechado com o que ainda é conversa de imprensa."],
+ fontes:[["Dave.Sport","https://dave.sport/news/january-transfer-rumours-25-december-2026/"],["The Quiet Listener News","https://thequietlistenernews.com/news/richarlison-tottenham-trabzonspor-transfer-january-2027"]],rel:["arsenal-premier","nba-natal-wembanyama"]},
+{slug:"slavia-bayern",seccao:"Champions League",data:"08/12/2026",kick:"Champions League · 08/12",
+ titulo:"Slavia atropela o Bayern: 19 anos sem vencer e 40 jogos sem derrota em casa",
+ sub:"5 a 3 em Munique, sob neve: primeira vitória do Slavia na Champions em 19 anos e o fim de uma invencibilidade de 13 anos do Bayern em casa.",
+ corpo:["O Slavia Praga venceu o Bayern por 5 a 3 em Munique, na terça, sob neve, e conseguiu sua primeira vitória na Champions em 19 anos. O Ito abriu o placar para o Bayern aos cinco minutos, mas Jurásek e Kubiak (dois gols cada) viraram, e o Suleiman fez o quinto aos 78. É a primeira vez que um time faz cinco gols no Bayern na competição, e acabou uma invencibilidade de 13 anos e 40 jogos em casa. O Bayern está em 16º, com 8 pontos, sem o Kane, lesionado.",
+ "Na mesma noite, o Barcelona venceu o Manchester City por 2 a 1, com o Raphinha decidindo, e o PSG empatou em 1 a 1 no Villa, com gol de cabeça do Pacho aos 88 minutos, e segue invicto há 16 jogos na competição. Barça, Real e PSG já têm o mata-mata garantido."],
+ fontes:[["Reuters",""],["Associated Press",""],["Washington Post",""]],rel:["mbappe-globe-soccer"]},
+{slug:"betis-atletico-6-5",seccao:"La Liga",data:"06/12/2026",kick:"La Liga · 06/12",
+ titulo:"Betis 6 x 5 Atlético: a maior loucura da La Liga em 76 anos",
+ sub:"Onze gols no Metropolitano e decisão de Abde aos 98 minutos. O Atlético marcou cinco e perdeu — só o terceiro caso na história da liga.",
+ corpo:["O Betis venceu o Atlético de Madrid por 6 a 5, no domingo, no Metropolitano, com um gol de Abde aos 98 minutos. Foram onze gols: o Atlético abriu 2 a 0, com Pubill e Giuliano Simeone, o Betis virou com Isco, Abde, Hernández e Deossa, e o Atlético voltou à frente com Baena, Jonathan David e Grimaldo, de pênalti. Aos 85, o Parrott empatou, e o Abde decidiu no fim.",
+ "O Atlético virou apenas o terceiro time da história da La Liga a marcar cinco gols e perder. Para um jogo com tantos gols, só se acha paralelo num Zaragoza x Espanyol de 1951. O resultado deixa o time do Simeone a 11 pontos do líder Barcelona."],
+ fontes:[["ESPN",""],["BeIN Sports",""],["El Tiempo",""]],rel:["mbappe-globe-soccer"]},
+{slug:"palmeiras-copa-do-brasil",seccao:"Copa do Brasil",data:"06/12/2026",kick:"Copa do Brasil · Final",
+ titulo:"Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha",
+ sub:"2 a 1 no Grêmio em Brasília, na primeira final em jogo único da história do torneio.",
+ corpo:["O Palmeiras bateu o Grêmio por 2 a 1 em Brasília e conquistou a Copa do Brasil pela quinta vez, na primeira final em jogo único da história do torneio. Flaco López, de pênalti, e Jhon Arias marcaram no primeiro tempo, o Wallace descontou, e o Vitor Roque foi expulso. Com o título, o time de Abel Ferreira iguala Grêmio e Flamengo, atrás só do Cruzeiro, e junta a taça à Libertadores conquistada oito dias antes."],
+ fontes:[["Lance!",""],["Metrópoles",""],["SBT News",""]],rel:["palmeiras-libertadores"]},
+{slug:"palmeiras-libertadores",seccao:"Libertadores",data:"28/11/2026",kick:"Libertadores · Final",
+ titulo:"Palmeiras é tetracampeão da Libertadores e iguala o Flamengo",
+ sub:"1 a 0 no Estudiantes no Centenário, gol de Ramón Sosa e defesa decisiva de Carlos Miguel.",
+ corpo:["O Palmeiras venceu o Estudiantes por 1 a 0 no Centenário, em Montevidéu, e levantou a Libertadores pela quarta vez, depois de 1999, 2020 e 2021. O gol saiu aos seis minutos do segundo tempo, com Ramón Sosa, e o goleiro Carlos Miguel fez a defesa decisiva para segurar o resultado, numa final de poucas chances e nove cartões amarelos.",
+ "Com o título, o time de Abel Ferreira iguala o Flamengo como o brasileiro com mais Libertadores, e o Brasil chega a 26 conquistas, a maior marca entre os países. A taça também elevou para sete as vagas do Brasileirão na Libertadores de 2027."],
+ fontes:[["CBF",""],["SBT News",""],["CNN Brasil",""]],rel:["palmeiras-copa-do-brasil"]},
+{slug:"cr7-selecao",seccao:"Seleções",data:"Novembro de 2026",kick:"Seleções · Portugal",
+ titulo:"CR7 deixa a seleção: o legado do maior da história de Portugal",
+ sub:"234 jogos, 146 gols, Euro 2016 e duas Ligas das Nações. A camisa 7 espera um novo dono.",
+ img:"img/ronaldo.jpg",alt:"Cristiano Ronaldo com a camisola do Al-Nassr em 2023",cred:"Cristiano Ronaldo no Al-Nassr, 2023 · Foto: Mehdi Marizad · CC BY 4.0",pos:"center 30%",
+ corpo:["Aos 41 anos, Cristiano Ronaldo anunciou por vídeo, em 5 de novembro, o adeus à seleção portuguesa. Disse que era hora de devolver a camisa 7 depois de 23 anos defendendo o país.",
+ "Os números falam alto: 234 jogos e 146 gols, o maior artilheiro da história do futebol de seleções, com a Euro 2016 e duas Ligas das Nações no currículo (2019 e a edição 2024/25).",
+ "A despedida teve um capítulo turbulento. Ele deixou a concentração em 30 de setembro, antes do jogo com a Dinamarca, e foi suspenso por 30 dias. Mesmo assim, a federação respondeu com gratidão eterna, e a camisa 7 agora espera um novo dono.",
+ "Portugal segue em frente sob o comando de Jorge Jesus: líder do grupo A4 com 15 pontos, campeão em título da Liga das Nações e de olho nas quartas de março."],
+ fontes:[["Agência Brasil",""],["CNN Portugal",""],["Jornal de Notícias",""]],rel:["mbappe-globe-soccer"]},
+{slug:"haaland-noruega",seccao:"Liga das Nações",data:"17/11/2026",kick:"Liga das Nações · 17/11",
+ titulo:"Haaland tira a Noruega do sufoco e leva a seleção às quartas",
+ sub:"Dinamarca fez 2 a 0 em 14 minutos; Noruega virou com pênalti de Haaland aos 96.",
+ corpo:["A Dinamarca abriu 2 a 0 em 14 minutos, com Højlund e Højbjerg, mas a Noruega virou em Copenhague: Haaland descontou aos 37, o capitão Ødegaard empatou aos 83, e o próprio Haaland converteu um pênalti aos 96, por mão do Joachim Andersen.",
+ "Com 9 pontos, a Noruega ficou em segundo no grupo A4, atrás de Portugal. A Dinamarca também terminou com 9, mas perdeu no confronto direto: a Noruega venceu os dois jogos entre as seleções, ambos por 3 a 2."],
+ fontes:[["UEFA",""],["Telecom Asia",""]],rel:["cr7-selecao"]},
+{slug:"ronaldinho-ravenna",seccao:"Clubes",data:"15/11/2026",kick:"Clubes · Itália",
+ titulo:"Ronaldinho volta aos 46 anos e o Ravenna vence o derby por 2 a 0",
+ sub:"Onze anos depois do último jogo oficial, o craque foi titular, jogou 45 minutos e saiu aplaudido até pelos rivais.",
+ corpo:["Onze anos depois do último jogo oficial, Ronaldinho Gaúcho voltou a campo neste domingo. O Ravenna, da terceira divisão italiana, venceu o Forlì por 2 a 0 no Estádio Bruno Benelli, num derby que virou festa.",
+ "O técnico Mandorlini tinha dito que o craque entraria no segundo tempo, mas ele foi titular. Jogou 45 minutos, tocou 26 vezes na bola, quase serviu o companheiro Donati para um cabeceio (o goleiro do Forlì defendeu) e participou da jogada do primeiro gol.",
+ "Ao sair para o intervalo, passou diante da torcida visitante, sorriu e recebeu aplausos até dos rivais. Os 627 ingressos do setor do Forlì se esgotaram, e o Ravenna montou uma arquibancada provisória para receber o público.",
+ "Sobre a despedida, a imprensa italiana tratou como provável, mas ele deixou a porta aberta: se o presidente chamar, volta. O último jogo oficial antes deste foi em 26 de setembro de 2015, pelo Fluminense, contra o Goiás. Os relatos que li não citam gol dele, então o de número 300 fica para outra vez."],
+ fontes:[["Il Resto del Carlino",""],["Calciomercato",""],["Lance!",""],["Exame",""]],rel:["lazio-lider-supercoppa"]}
+];
+function artBySlug(s){return ARTIGOS.find(function(a){return a.slug===s})}
+function artCard(a,comImg){
+ return '<a class="artcard" href="#artigo/'+a.slug+'">'
+ +(comImg&&a.img?'<img src="'+a.img+'" alt="'+a.alt+'" loading="lazy" style="object-position:'+(a.pos||"center")+'">':'')
+ +'<span class="in" style="display:block"><span class="kick">'+a.kick+'</span><h3>'+a.titulo+'</h3><p>'+a.sub+'</p>'
+ +'<span class="meta" style="display:block">'+a.data+' · F·L LAB · Ler artigo →</span></span></a>'}
+
 $("#tabs").insertAdjacentHTML("beforeend",C.map(function(x,i){return '<button role="tab" aria-selected="false" data-t="'+i+'">'+x.n+'</button>'}).join(""));
 $("#panels").innerHTML=C.map(function(x,i){var base=x.cl?champ():x.t?table(x.t,x.z,x.tp):x.h?x.h():empty(x);var auto=x.slug?'<div class="auto-slot" data-slug="'+x.slug+'" data-nome="'+x.n+'"></div>':'';return '<section class="panel" id="p'+i+'">'+auto+'<div class="manual-slot">'+base+'</div></section>'}).join("");
 $$(".row").forEach(function(r){r.addEventListener("click",function(){r.classList.toggle("open")})});
@@ -513,7 +669,7 @@ $$("#tabs button").forEach(function(b){b.addEventListener("click",function(){sho
 var root=document.documentElement;root.setAttribute("data-theme","dark");
 $("#th").addEventListener("click",function(){var d=root.getAttribute("data-theme")=="dark";root.setAttribute("data-theme",d?"light":"dark");$("#th").textContent=d?"Escuro":"Claro"});
 var GN=[["hoje","Hoje"],["continentais","Continentais"],["ligas","Ligas"],["copas","Copas"],["selecoes","Seleções"],["nba-f1","NBA e F1"],["mercado","Mercado"],["blog","Blog"],["podcast","Podcast"]];
-function grp(g){if(g=="capa"){capa();return}$("#capa").hidden=true;$("#tabs").style.display="";$("#panels").style.display="";$$("#grp button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.g===g)});var f=-1;$$("#tabs button").forEach(function(b,i){var on=C[i].g===g;b.hidden=!on;if(on&&f<0)f=i});if(f>=0)show(f)}
+function grp(g){if(g=="capa"){capa();return}$("#artigo").hidden=true;$("#capa").hidden=true;$("#tabs").style.display="";$("#panels").style.display="";$$("#grp button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.g===g)});var f=-1;$$("#tabs button").forEach(function(b,i){var on=C[i].g===g;b.hidden=!on;if(on&&f<0)f=i});if(f>=0)show(f)}
 $("#grp").innerHTML='<button type="button" aria-selected="true" data-g="capa">Capa</button>'+GN.map(function(n){return '<button type="button" aria-selected="false" data-g="'+n[0]+'">'+n[1]+'</button>'}).join("");
 $$("#grp button").forEach(function(b){b.addEventListener("click",function(){grp(b.dataset.g)})});
 function mark(){return '<svg viewBox="310 240 980 1005" role="img" aria-label="Logo F·L LAB"><path class="m-nv" d="M327 254H1275V398H1228V305H513V980H327Z"/><path class="m-or" d="M1275 519V1230H327V1087H375V1180H1090V519Z"/><g class="m-tr"><path d="M390 1108L735 820M570 948L765 800M690 975L860 880M585 850L725 715"/></g><g class="m-ball"><circle class="m-bo" cx="829" cy="764" r="113"/><circle class="m-bw" cx="829" cy="764" r="99"/><polygon class="m-bo" points="829,722 869,751 854,798 804,798 789,751"/><path class="m-bs" d="M829 722V668M869 751L912 733M854 798L883 836M804 798L775 836M789 751L746 733"/></g></svg>'}
@@ -521,12 +677,12 @@ function drawMarks(){$("#hm0").innerHTML=mark();$("#hm").innerHTML=mark()}
 drawMarks();$("#hm").addEventListener("click",drawMarks);
 
 /* ===== Capa: navegação e blocos dinâmicos ===== */
-function capa(){var c=$("#capa");c.hidden=false;$("#tabs").style.display="none";$("#panels").style.display="none";
+function capa(){var c=$("#capa");c.hidden=false;$("#artigo").hidden=true;document.title="F·L LAB Football";$("#tabs").style.display="none";$("#panels").style.display="none";
 $$("#grp button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.g=="capa")});
 $$("#tabs button").forEach(function(b){b.setAttribute("aria-selected","false")});
 window.scrollTo({top:0,behavior:calm?"auto":"smooth"})}
 function goTo(name){var i=C.findIndex(function(x){return x.n===name});if(i<0)return;
-$("#capa").hidden=true;$("#tabs").style.display="";$("#panels").style.display="";
+$("#artigo").hidden=true;$("#capa").hidden=true;$("#tabs").style.display="";$("#panels").style.display="";
 $$("#grp button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.g===C[i].g)});
 $$("#tabs button").forEach(function(b,k){b.hidden=C[k].g!==C[i].g});
 show(i);window.scrollTo({top:0,behavior:calm?"auto":"smooth"})}
@@ -538,10 +694,9 @@ $("#strip").innerHTML=STRIP.map(function(m){return '<button class="scard" type="
 $$("#strip [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
 var LDS=[["Premier League",PL],["La Liga",LL],["Serie A",SA],["Bundesliga",BL],["Ligue 1",L1]];
 $("#leaders").innerHTML=LDS.map(function(L){var r=L[1][0],j=r[1]+r[2]+r[3];return '<button class="lcard" type="button" data-go="'+L[0]+'"><small>'+L[0]+'</small><div class="who">'+r[0]+'</div><span class="pts">'+r[4]+' pts</span> <span class="sub2">· '+j+' jogos · '+r[1]+'V '+r[2]+'E '+r[3]+'D</span></button>'}).join("")
-+[["NBA · Leste",NE],["NBA · Oeste",NW]].map(function(L){var r=L[1][0];return '<button class="lcard" type="button" data-go="NBA"><small>'+L[0]+'</small><div class="who">'+r[0]+'</div><span class="pts">'+r[1]+' vitórias</span> <span class="sub2">· '+r[1]+'V '+r[2]+'D</span></button>'}).join("");
+;
 $$("#leaders [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
-$("#next").innerHTML='<button class="m" type="button" data-go="Premier League"><div class="mt"><span>Crystal Palace 1–1 Arsenal</span><small>27/12 · Fim</small></div><p class="hint" style="margin:6px 0 0">Premier League — o jogo que fecha a rodada, horário de Lisboa.</p></button>'
-+NG.slice(0,4).map(function(g){return '<button class="m" type="button" data-go="NBA"><div class="mt"><span>'+g[1]+' x '+g[2]+'</span><small>'+g[0]+'</small></div><p class="hint" style="margin:6px 0 0">NBA · '+g[3]+'</p></button>'}).join("")
+$("#next").innerHTML=NG.slice(0,4).map(function(g){return '<button class="m" type="button" data-go="NBA"><div class="mt"><span>'+g[1]+' x '+g[2]+'</span><small>'+g[0]+'</small></div><p class="hint" style="margin:6px 0 0">NBA · '+g[3]+'</p></button>'}).join("");
 +'<button class="m" type="button" data-go="Taça de Portugal"><div class="mt"><span>Taça de Portugal — restantes oitavos</span><small>31/12</small></div><p class="hint" style="margin:6px 0 0">Fecha-se a 5ª eliminatória no último dia do ano.</p></button>';
 $$("#next [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
 
@@ -673,13 +828,74 @@ var cards=ordem.filter(function(o){return porSlug[o[0]]&&porSlug[o[0]].tabela&&p
  .map(function(o){var r=porSlug[o[0]].tabela[0];
   return '<button class="lcard" type="button" data-go="'+o[1]+'"><small>'+o[1]+'</small><div class="who">'+esc(curto(r.equipa))+'</div><span class="pts">'+esc(r.pts)+' pontos</span> <span class="sub2">· '+esc(r.j)+' jogos</span></button>'});
 if(cards.length){
- var nbaCards=$$("#leaders .lcard").filter(function(b){return b.dataset.go==="NBA"}).map(function(b){return b.outerHTML}).join("");
- $("#leaders").innerHTML=cards.join("")+nbaCards;
+ $("#leaders").innerHTML=cards.join("");
  $$("#leaders [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
 }
 }).catch(function(){/* fallback: conteúdo manual já está na página */});
 })();
-capa();
+function abrirArtigo(slug){
+ var a=artBySlug(slug);if(!a)return false;
+ $("#capa").hidden=true;$("#tabs").style.display="none";$("#panels").style.display="none";
+ $$("#grp button").forEach(function(b){b.setAttribute("aria-selected","false")});
+ var rel=(a.rel||[]).map(artBySlug).filter(Boolean);
+ var h='<button class="art-back" type="button" id="artBack">← Voltar à capa</button>';
+ h+='<span class="kick">'+a.kick+'</span><h2 class="art-t">'+a.titulo+'</h2><p class="art-sub">'+a.sub+'</p>';
+ h+='<div class="art-meta"><span>Por <b>F·L LAB</b></span><span>'+a.data+'</span><span>'+a.seccao+'</span></div>';
+ if(a.img)h+='<figure class="art-fig"><img src="'+a.img+'" alt="'+a.alt+'" style="object-position:'+(a.pos||"center")+'"><figcaption>'+a.cred+'</figcaption></figure>';
+ h+='<div class="art-body">'+a.corpo.map(function(p,i){
+   var extra=(i===0&&a.img2)?'<img src="'+a.img2.src+'" alt="'+a.img2.alt+'" loading="lazy"><p style="font-size:12px;color:var(--mut);margin:0 0 16px">'+a.img2.cred+'</p>':'';
+   return '<p>'+p+'</p>'+extra}).join("")+'</div>';
+ h+='<p class="art-src">Fontes: '+a.fontes.map(function(f){return f[1]?'<a href="'+f[1]+'" target="_blank" rel="noopener">'+f[0]+'</a>':f[0]}).join(", ")+'.</p>';
+ if(rel.length)h+='<div class="sec"><h2>Matérias relacionadas</h2></div><div class="relgrid">'+rel.map(function(r){return artCard(r,true)}).join("")+'</div>';
+ var el=$("#artigo");el.innerHTML=h;el.hidden=false;
+ $("#artBack").addEventListener("click",function(){location.hash="";capa()});
+ document.title=a.titulo+" · F·L LAB Football";
+ window.scrollTo({top:0,behavior:calm?"auto":"smooth"});
+ return true}
+function rota(){
+ var m=location.hash.match(/^#artigo\/([\w-]+)$/);
+ if(m&&abrirArtigo(m[1]))return;
+ $("#artigo").hidden=true;document.title="F·L LAB Football";
+ if(!$("#capa").hidden||$("#panels").style.display==="none")capa()}
+window.addEventListener("hashchange",rota);
+/* Carrossel de destaques */
+(function(){
+ var slides=["mbappe-globe-soccer","lazio-lider-supercoppa","arsenal-premier","nba-natal-wembanyama","richarlison-oficial"].map(artBySlug);
+ var tr=$("#carTr"),dots=$("#carDots");if(!tr)return;
+ tr.innerHTML=slides.map(function(a,i){
+  return '<a class="slide" href="#artigo/'+a.slug+'" aria-label="'+a.titulo+'"'+(i>0?' tabindex="-1"':'')+'>'
+  +'<img src="'+a.img+'" alt="'+a.alt+'" '+(i===0?'fetchpriority="high"':'loading="lazy"')+' style="object-position:'+(a.pos||"center")+'">'
+  +'<span class="veil"></span><span class="imgcred">Foto:'+(a.cred.split("· Foto:")[1]||" "+a.cred)+'</span>'
+  +'<span class="txt"><span class="kick">'+a.kick+'</span><h2>'+a.titulo+'</h2><p>'+a.sub+'</p><span class="cta">Ler o artigo →</span></span></a>'}).join("");
+ dots.innerHTML=slides.map(function(a,i){return '<button type="button" role="tab" aria-label="Destaque '+(i+1)+': '+a.seccao+'" aria-current="'+(i===0)+'"></button>'}).join("");
+ var idx=0,timer=null,visivel=true;
+ function go(i){idx=(i+slides.length)%slides.length;
+  tr.style.transform="translateX(-"+(idx*100)+"%)";
+  $$("#carDots button").forEach(function(b,k){b.setAttribute("aria-current",k===idx)});
+  $$("#carTr .slide").forEach(function(sl,k){sl.tabIndex=k===idx?0:-1})}
+ function play(){stop();if(calm)return;timer=setInterval(function(){if(visivel&&!document.hidden&&!$("#capa").hidden)go(idx+1)},5200)}
+ function stop(){if(timer)clearInterval(timer);timer=null}
+ $("#carPrev").addEventListener("click",function(){go(idx-1);play()});
+ $("#carNext").addEventListener("click",function(){go(idx+1);play()});
+ $$("#carDots button").forEach(function(b,k){b.addEventListener("click",function(){go(k);play()})});
+ var car=$("#car");
+ car.addEventListener("pointerenter",stop);car.addEventListener("pointerleave",play);
+ car.addEventListener("focusin",stop);car.addEventListener("focusout",play);
+ var x0=null;
+ car.addEventListener("touchstart",function(e){x0=e.touches[0].clientX;stop()},{passive:true});
+ car.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
+  if(Math.abs(dx)>45)go(idx+(dx<0?1:-1));x0=null;play()},{passive:true});
+ if("IntersectionObserver" in window)new IntersectionObserver(function(en){visivel=en[0].isIntersecting}).observe(car);
+ go(0);play();
+})();
+/* Cartões de secção da capa (NBA / Mercado) */
+(function(){
+ var nba=artBySlug("nba-natal-wembanyama"),mer=artBySlug("richarlison-oficial");
+ if($("#nbaCard"))$("#nbaCard").innerHTML=artCard(nba,true);
+ if($("#mercadoCard"))$("#mercadoCard").innerHTML=artCard(mer,true);
+})();
+
+capa();rota();
 document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.classList.add('imgfail')},true);
 </script>
 </body>
