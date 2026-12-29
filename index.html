@@ -256,35 +256,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:
 .award p{margin:0;color:var(--mut);font-size:14px}
 .award .src{font-size:12px;margin-top:8px}
 /* ===== Globe Soccer na capa ===== */
-.globe{display:block;width:100%;text-align:left;cursor:pointer;color:#fff;border:0;border-radius:8px;padding:22px;margin-top:14px;position:relative;overflow:hidden;background:linear-gradient(135deg,#0d1a45,#16307a 70%,#e8530f 140%);font:inherit}
-.globe::after{content:"";position:absolute;right:-40px;bottom:-70px;width:180px;height:180px;border:24px solid rgba(232,83,15,.35);border-radius:50%}
-.globe .kick{color:#ff8a4c}
-.globe h2{font-size:27px;line-height:1.12;margin:8px 0;position:relative;z-index:1}
-.globe p{margin:0;color:#dbe4fb;font-size:15px;max-width:50ch;position:relative;z-index:1}
-.globe .cta{display:inline-block;margin-top:14px;font:700 13px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:3px solid var(--ac);padding-bottom:2px;position:relative;z-index:1}
 
 /* Capa jornal desportivo com imagens */
-.ticker{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:18px 0 14px;padding-bottom:2px}
-.ticker::-webkit-scrollbar{display:none}
-.ticker span{flex:0 0 auto;font:700 12px Montserrat,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:6px 12px;background:var(--card)}
-.ticker b{color:var(--ac)}
-.manchete{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;min-height:430px;text-align:left;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;color:#fff;background:linear-gradient(150deg,#16307a,#0d1a45 60%,#071224);margin:0 0 14px;box-shadow:0 14px 34px rgba(13,26,69,.35);font:inherit}
-.manchete img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:480px){.manchete{min-height:400px}}
-.manchete .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,40,.05) 25%,rgba(8,15,40,.55) 55%,rgba(8,15,40,.95) 100%)}
-.manchete .txt{position:relative;z-index:1;padding:120px 22px 22px}
-.manchete .kick{color:#ff8a4c}
-.manchete h2{font-size:38px;line-height:1.02;margin:8px 0 10px;font-weight:800;letter-spacing:-.015em;text-transform:uppercase}
-@media(max-width:480px){.manchete h2{font-size:31px}}
-.manchete p{margin:0;color:#e6ebfb;font-size:15px;max-width:56ch}
-.manchete .cta{display:inline-block;margin-top:14px;background:var(--ac);color:#fff;font:700 13px Montserrat,system-ui,sans-serif;padding:9px 16px;border-radius:20px}
 .imgcred{position:absolute;top:12px;right:14px;z-index:2;max-width:calc(100% - 28px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);background:rgba(8,15,40,.45);padding:3px 8px;border-radius:10px}
-.submanchete{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;min-height:270px;text-align:left;border:0;padding:0;border-radius:16px;overflow:hidden;cursor:pointer;color:#fff;background:linear-gradient(150deg,#1d4a7a,#0d1a45);margin:0 0 14px;font:inherit}
-.submanchete img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
-.submanchete .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,40,.02) 20%,rgba(8,15,40,.93) 100%)}
-.submanchete .txt{position:relative;z-index:1;padding:90px 20px 18px}
-.submanchete h2{font-size:26px;line-height:1.08;margin:6px 0 8px;font-weight:800}
-.submanchete p{margin:0;color:#e6ebfb;font-size:14px}
 .dcard .thumb{width:calc(100% + 32px);margin:-14px -16px 12px;aspect-ratio:16/7;object-fit:cover;display:block;border-radius:6px 6px 0 0;background:linear-gradient(135deg,#16307a,#0d1a45)}
 .postimg{width:calc(100% + 28px);margin:-12px -14px 14px;aspect-ratio:16/9;max-height:300px;object-fit:cover;display:block;border-radius:8px 8px 0 0;background:linear-gradient(135deg,#16307a,#0d1a45)}
 .postimg.mid{width:100%;margin:14px 0 8px;border-radius:8px}
@@ -297,25 +271,6 @@ img.imgfail{display:none!important}
 .bracket .tie b{font-family:Montserrat,system-ui,sans-serif}
 
 /* ===== Capa jornal: carrossel + secções + artigo ===== */
-.car{position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(150deg,#16307a,#0d1a45 65%);box-shadow:0 14px 34px rgba(13,26,69,.35);margin:0 0 8px}
-.car-tr{display:flex;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
-@media (prefers-reduced-motion:reduce){.car-tr{transition:none}}
-.slide{flex:0 0 100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:440px;color:#fff;text-decoration:none}
-@media(max-width:480px){.slide{min-height:410px}}
-.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.slide .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,40,.04) 22%,rgba(8,15,40,.55) 55%,rgba(8,15,40,.96) 100%)}
-.slide .txt{position:relative;z-index:1;padding:110px 64px 54px}
-@media(max-width:480px){.slide .txt{padding:100px 58px 54px}}
-.slide .kick{color:#ff8a4c}
-.slide h2{font-size:36px;line-height:1.03;margin:8px 0 10px;font-weight:800;letter-spacing:-.015em}
-@media(max-width:480px){.slide h2{font-size:30px}}
-.slide p{margin:0;color:#e6ebfb;font-size:15px;max-width:56ch}
-.slide .cta{display:inline-block;margin-top:14px;background:var(--ac);color:#fff;font:700 13px Montserrat,system-ui,sans-serif;padding:9px 16px;border-radius:20px}
-.car-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(8,15,40,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.car-btn.prev{left:8px}.car-btn.next{right:8px}
-.car-dots{position:absolute;left:0;right:0;bottom:16px;z-index:3;display:flex;gap:7px;justify-content:center}
-.car-dots button{width:26px;height:5px;border-radius:3px;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
-.car-dots button[aria-current="true"]{background:var(--ac)}
 .bloco{margin-top:34px}
 .bloco-h{display:flex;align-items:center;gap:10px;border-top:3px solid var(--tx);padding-top:12px;margin-bottom:14px}
 .bloco-h .tag{font:800 12px Montserrat,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;background:var(--tx);color:var(--bg);padding:5px 12px;border-radius:4px}
@@ -388,19 +343,6 @@ h1,h2,h3,.wm,.slide h2,.bloco-h h2,.dcard h3,.artcard h3{font-family:Archivo,Mon
 .tabs button{font:800 13px Archivo,Montserrat,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);padding:13px 13px}
 .tabs button[aria-selected="true"]{color:var(--tx)}
 /* Ticker sem sobreposição: etiqueta fixa + área própria com fade + pontos fora do texto */
-.ticker{display:flex;align-items:stretch;gap:0;overflow:hidden;margin:14px 0 0;padding:0;border-radius:4px;background:var(--navy);border:1px solid var(--line);box-shadow:none}
-.ticker .tk-label{flex:0 0 auto;display:flex;align-items:center;padding:0 16px;background:var(--ac);color:#fff;font:900 11px Archivo,Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase}
-.ticker .tk-view{flex:1 1 auto;min-width:0;position:relative;min-height:60px;overflow:hidden}
-.ticker .tk-tr{position:absolute;inset:0}
-.ticker .tk-item{position:absolute;inset:0;display:flex;align-items:center;flex-wrap:wrap;align-content:center;gap:2px 12px;padding:8px 16px;color:#fff;text-decoration:none;font:700 14.5px Archivo,Montserrat,sans-serif;line-height:1.3;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s}
-.ticker .tk-item.on{opacity:1;visibility:visible}
-@media (prefers-reduced-motion:reduce){.ticker .tk-item{transition:none}}
-.ticker .tk-item b{color:var(--ac);font-weight:900;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px;white-space:nowrap}
-.ticker .tk-item span{min-width:0;overflow-wrap:break-word}
-.ticker .tk-dots{flex:0 0 auto;display:flex;align-items:center;gap:6px;padding:0 14px 0 4px}
-.ticker .tk-dots button{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
-.ticker .tk-dots button[aria-current="true"]{background:var(--ac);width:18px;border-radius:4px}
-@media(max-width:560px){.ticker .tk-view{min-height:70px}.ticker .tk-label{padding:0 10px;font-size:10px;letter-spacing:.1em}.ticker .tk-item{padding:8px 10px;font-size:13.5px;gap:1px 8px}.ticker .tk-dots{padding:0 10px 0 2px;gap:5px}}
 /* Faixa de resultados (scores strip do coletor) */
 .scoresbar{margin-top:14px}
 .scores-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
@@ -413,29 +355,7 @@ h1,h2,h3,.wm,.slide h2,.bloco-h h2,.dcard h3,.artcard h3{font-family:Archivo,Mon
 /* Manchete principal 2/3 + rail 1/3 */
 .front{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:16px;align-items:start}
 @media(max-width:900px){.front{grid-template-columns:1fr}}
-.car{border-radius:6px;background:var(--navy);box-shadow:0 14px 34px rgba(7,18,36,.28);margin:0}
-.slide{min-height:480px}
-@media(max-width:560px){.slide{min-height:430px}}
-.slide .veil{background:linear-gradient(180deg,rgba(7,18,36,.02) 30%,rgba(7,18,36,.35) 62%,rgba(7,18,36,.72) 100%)}
-.slide .txt{position:relative;z-index:1;margin:0;padding:18px 58px 52px;background:var(--navy);border-top:4px solid var(--ac)}
-@media(max-width:560px){.slide .txt{padding:16px 20px 52px}}
-.slide .kick{color:#ff8a4c;font-family:Archivo,Montserrat,sans-serif;font-weight:800}
-.slide h2{font:900 38px/1.02 Archivo,Montserrat,sans-serif;letter-spacing:-.015em;margin:8px 0 10px}
-@media(max-width:560px){.slide h2{font-size:29px}}
-.slide p{color:#dbe4fb}
-.slide .cta{background:var(--ac);color:#fff;font-family:Archivo,Montserrat,sans-serif;font-weight:800;border-radius:4px}
-.car-btn{top:40%;background:rgba(7,18,36,.62);border:1px solid rgba(255,255,255,.3)}
-.car-dots button[aria-current="true"]{background:var(--ac)}
 /* Mais lidas numerada */
-.maislidas{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--fr);border-radius:4px;padding:16px 18px 8px}
-.maislidas h2{margin:0 0 6px;font:900 17px Archivo,Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.maislidas h2 span{color:var(--ac)}
-.maislidas ol{list-style:none;margin:0;padding:0;counter-reset:ml}
-.maislidas li{counter-increment:ml;border-top:1px solid var(--line)}
-.maislidas a{display:flex;gap:14px;align-items:flex-start;padding:12px 0;text-decoration:none;color:var(--tx)}
-.maislidas a::before{content:counter(ml);font:900 30px/1 Archivo,Montserrat,sans-serif;color:var(--ac);flex:0 0 26px;text-align:center}
-.maislidas .ml-t{display:block;font:800 15.5px/1.25 Archivo,Montserrat,sans-serif}
-.maislidas .ml-s{display:block;color:var(--mut);font:700 10.5px Archivo,Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
 /* Secundárias com foto + etiqueta de secção */
 .secundarias{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 @media(max-width:900px){.secundarias{grid-template-columns:1fr}}
@@ -469,6 +389,122 @@ h1,h2,h3,.wm,.slide h2,.bloco-h h2,.dcard h3,.artcard h3{font-family:Archivo,Mon
 .panel .artcard{max-width:880px;margin-left:auto;margin-right:auto}
 .pod{max-width:980px;margin:0 auto}
 .note{border-top:1px solid var(--line);padding-top:12px}
+.crest{width:22px;height:24px;flex:none;vertical-align:-6px;display:inline-block}
+.crest.sm{width:17px;height:19px;vertical-align:-4px}.crest.lg{width:30px;height:33px;vertical-align:-9px}
+.sc .tmn{display:flex;align-items:center;gap:7px;min-width:0}.sc .tmn.home{justify-content:flex-end;text-align:right}
+.sc .tmn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rg{grid-template-columns:24px 128px 1fr 34px}.rg .n{display:flex;align-items:center;gap:6px}
+.stand td.tm .crest{margin-right:6px}.srow .who small{display:flex;align-items:center;gap:5px}
+.scard .ln>span{display:flex;align-items:center;gap:6px;min-width:0}.lcard .who{display:flex;align-items:center;gap:8px}
+.hjogo .sc .crest{vertical-align:-6px}.pod .scores .crest{width:16px;height:18px;vertical-align:-3px}
+.pod .ep .sc2 .crest{width:15px;height:17px;vertical-align:-3px}
+@media (max-width:430px){.rg{grid-template-columns:22px 108px 1fr 32px}.crest{width:19px;height:21px}}
+
+/* ===== REDESIGN 80/20 (29/12/2026): 80% sistema BBC/ge/Athletic + 20% capa Marca/A Bola
+   + resultados Sofascore. Sem ticker, sem carrossel automático. Dourado só podcast. ===== */
+:root{--ac-tx:#b53a05}
+:root[data-theme="dark"]{--ac-tx:#ff8a4c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ac-tx:#ff8a4c}}
+body{font-size:16px;line-height:1.55}
+.kick{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--ac-tx)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+/* Masthead fino — único sticky da página (52px) */
+.hero{position:sticky;top:0;z-index:60;background:var(--bg);display:flex;align-items:center;gap:14px;min-height:52px;padding:4px 0;border-top:0;border-bottom:2px solid var(--fr)}
+.mast-main{order:1;padding:0;flex:none}
+.mast-sub{order:2;margin:0}
+.mast-top{order:3;margin-left:auto;border:0;padding:0;gap:10px}
+.hero .hm,.hero .sub,.mast-loc{display:none}
+.hero .logo svg{width:30px;height:32px}
+.hero .wm{font-size:20px}
+.hero .wm small{font-size:8.5px;letter-spacing:.42em;margin-top:3px;color:var(--ac-tx)}
+.hero h1{font-size:15px;font-weight:800}
+.hero .th{min-height:44px;padding:8px 14px}
+@media(max-width:640px){.mast-sub,.mast-date{display:none}.hero{gap:8px}}
+.grp button{min-height:48px}
+.tabs button{min-height:48px}
+/* Barra Hoje: 1 linha, scroll-snap */
+.scoresbar{margin-top:16px}
+.scores-h h2{font-size:13px;letter-spacing:.06em}
+.scores-h .vertudo,.bloco-h .vertudo{color:var(--ac-tx);min-height:44px;padding:10px 0}
+.strip{scroll-snap-type:x mandatory;gap:12px;padding:2px 2px 10px}
+.scard{scroll-snap-align:start;flex:0 0 min(72vw,238px);border-radius:8px;padding:12px 14px;min-height:76px}
+.scard small{color:var(--mut);font-size:12px;letter-spacing:.06em;margin-bottom:6px}
+.scard small .live{color:var(--ac-tx);font-weight:800}
+.scard .ln{font-size:15px;align-items:center}
+.scard .ln b{font-variant-numeric:tabular-nums}
+/* Foto como estrutura: rácio reservado + fallback navy com iniciais */
+.ph{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(150deg,#16307a,#071224);border-radius:8px 8px 0 0}
+.ph .ini{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.85);font:800 44px Archivo,Montserrat,sans-serif;letter-spacing:.04em}
+.ph img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
+.cred{display:block;font-size:12px;line-height:1.4;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:6px}
+/* Front: hero 2/3 + rail últimas 1/3 (desktop) */
+.front{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-top:20px;align-items:start}
+@media(max-width:900px){.front{grid-template-columns:1fr}.rail{display:none}}
+.hero-fixo{display:block;text-decoration:none;color:#fff}
+.hero-fixo .ph{aspect-ratio:16/9;border-radius:10px}
+@media(max-width:640px){.hero-fixo .ph{aspect-ratio:4/3}}
+.hero-fixo .veil{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(0,0,0,0) 32%,rgba(0,0,0,.45) 58%,rgba(0,0,0,.70) 100%)}
+.hero-txt{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:44px 20px 18px}
+.hero-txt .kick{color:#ffb38a}
+.hero-txt h2{font:800 32px/1.08 Archivo,Montserrat,sans-serif;letter-spacing:-.01em;margin:6px 0 8px;color:#fff}
+@media(max-width:640px){.hero-txt h2{font-size:30px}}
+.hero-txt p{margin:0;font-size:16px;line-height:1.55;color:#eef2ff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hero-txt .meta{display:block;margin-top:10px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#c9d4f2}
+/* Últimas / rail: lista hora+manchete, sem foto */
+.rail h2,.ultimas h2{font:800 22px/1.15 Archivo,Montserrat,sans-serif;margin:0 0 6px}
+.ult-lista{list-style:none;margin:0;padding:0}
+.ult-lista li{border-top:1px solid var(--line)}
+.ult-lista a{display:flex;gap:14px;align-items:baseline;min-height:48px;padding:12px 0;text-decoration:none;color:var(--tx)}
+.ult-lista time{flex:0 0 76px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.ult-lista .t{font:700 17px/1.35 Archivo,Montserrat,sans-serif}
+.ult-lista .s{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
+/* Secundárias e cartões: título abaixo da foto */
+.sec{margin:36px 0 14px}
+.sec h2{font:800 22px/1.15 Archivo,Montserrat,sans-serif}
+.secundarias{gap:20px}
+.artcard{border-radius:8px}
+.artcard .ph{border-radius:8px 8px 0 0}
+.artcard img{aspect-ratio:auto}
+.artcard .in{padding:16px}
+.secundarias .artcard .kick{background:none;color:var(--ac-tx);padding:0;border-radius:0}
+.artcard h3{font:700 20px/1.2 Archivo,Montserrat,sans-serif;margin:6px 0}
+.artcard p{font-size:16px;line-height:1.55;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.artcard .meta{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--mut);margin-top:12px}
+.dcard .thumb{aspect-ratio:16/9}
+/* Blocos por modalidade: 1 foto + 3 títulos */
+.bloco{margin-top:36px}
+.bloco-h{border-top:3px solid var(--fr);padding-top:12px;margin-bottom:16px}
+.bloco-h .tag{background:var(--navy);color:#fff;font-size:12.5px;letter-spacing:.06em;padding:7px 12px}
+.bloco.podcast .tag{background:#F5B93F;color:#071224}
+.bloco-h h2{font:800 22px/1.15 Archivo,Montserrat,sans-serif}
+.bloco-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:start}
+@media(max-width:760px){.bloco-grid{grid-template-columns:1fr}}
+.bloco-foto{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;color:var(--tx);font:inherit;cursor:pointer;padding:0;text-decoration:none}
+.bloco-foto .in{display:block;padding:16px}
+.bloco-foto h3{font:700 20px/1.2 Archivo,Montserrat,sans-serif;margin:6px 0}
+.bloco-foto p{margin:0;font-size:16px;line-height:1.55;color:var(--mut)}
+.titulos{list-style:none;margin:0;padding:0}
+.titulos li{border-top:1px solid var(--line)}
+.titulos li:first-child{border-top:0}
+.titulos a,.titulos button{display:block;width:100%;text-align:left;background:none;border:0;cursor:pointer;font:inherit;color:var(--tx);min-height:48px;padding:14px 0;text-decoration:none}
+.titulos .t{display:block;font:700 17px/1.35 Archivo,Montserrat,sans-serif}
+.titulos small{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--mut);margin-top:4px}
+/* Ao vivo / Hoje estilo Sofascore */
+.aovivo .comp{margin:18px 0 0}
+.aovivo .comp-h{border-bottom:2px solid var(--fr);padding-bottom:6px;margin-bottom:0}
+.aovivo .chip{background:var(--navy);color:#fff;font-size:12px;letter-spacing:.06em;border-radius:4px;padding:5px 10px}
+.match{border-radius:8px;margin:0;border-top:0;border-left:0;border-right:0;padding:6px 4px}
+.match .when{font-size:12.5px;letter-spacing:.04em}
+.match .when .live{color:var(--ac-tx);font-weight:800}
+.match .dot{background:var(--ac)}
+.match.fim{opacity:.72}
+.match.fim .when{color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.match .score{font-variant-numeric:tabular-nums}
+.favbtn{min-width:44px;min-height:44px}
+.leaders{gap:12px}
+.top5{margin-bottom:20px}
+.ultimas{margin-top:36px}
+.note{font-size:13px;line-height:1.6}
 </style>
 <script>document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.style.display='none'},true);</script>
 </head>
@@ -482,81 +518,360 @@ h1,h2,h3,.wm,.slide h2,.bloco-h h2,.dcard h3,.artcard h3{font-family:Archivo,Mon
 <nav class="grp" id="grp" aria-label="Secções"></nav>
 
 <section id="capa" aria-label="Capa">
-<div class="ticker" id="ticker" role="region" aria-roledescription="carrossel" aria-label="Destaques em linha"><span class="tk-label">Destaques</span><div class="tk-view"><div class="tk-tr" id="tkTr">
-<a class="tk-item" href="#artigo/mbappe-globe-soccer"><b>Globe Soccer</b><span>Mbappé melhor do mundo</span></a>
-<a class="tk-item" href="#artigo/lazio-lider-supercoppa"><b>Serie A</b><span>Lazio líder invicta</span></a>
-<a class="tk-item" href="#artigo/arsenal-premier"><b>Premier</b><span>Arsenal segura a liderança com 38 pts</span></a>
-<a class="tk-item" href="#artigo/nba-natal-wembanyama"><b>NBA</b><span>Wembanyama faz 41 no Natal</span></a>
-<a class="tk-item" href="#artigo/richarlison-oficial"><b>Mercado</b><span>Richarlison oficial no Trabzonspor</span></a>
-</div></div><div class="tk-dots" id="tkDots" aria-label="Escolher destaque"></div></div>
-<div class="scoresbar"><div class="scores-h"><h2>Resultados</h2><button class="vertudo" type="button" data-go="Hoje">Todos os jogos →</button></div>
-<div class="strip" id="strip" aria-label="Últimos resultados"></div></div>
+<div class="scoresbar"><div class="scores-h"><h2>Hoje</h2><button class="vertudo" type="button" data-go="Hoje">Todos os jogos →</button></div>
+<div class="strip" id="strip" aria-label="Jogos de hoje e últimos resultados"></div></div>
 
 <div class="front">
-<div class="car" id="car" role="region" aria-roledescription="carrossel" aria-label="Manchete principal">
-<div class="car-tr" id="carTr"></div>
-<button class="car-btn prev" id="carPrev" type="button" aria-label="Destaque anterior">‹</button>
-<button class="car-btn next" id="carNext" type="button" aria-label="Destaque seguinte">›</button>
-<div class="car-dots" id="carDots" role="tablist" aria-label="Escolher destaque"></div>
+<div>
+<a class="hero-fixo" href="#artigo/mbappe-globe-soccer">
+<span class="ph"><span class="ini" aria-hidden="true">KM</span><img src="img/mbappe.jpg" alt="Kylian Mbappé a celebrar com a camisola da França no Mundial 2026" loading="eager" fetchpriority="high" style="object-position:center 25%"><span class="veil"></span>
+<span class="hero-txt"><span class="kick">Globe Soccer Awards 2026 · Dubai, 28/12</span><h2>Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu</h2><p>Três prémios numa noite para o avançado do Real Madrid. Yamal foi o MVP da temporada e Vitinha o melhor médio.</p><span class="meta">28/12/2026 · F·L LAB · Ler o artigo →</span></span></span>
+<span class="cred">Kylian Mbappé pela França no Mundial 2026 · Foto: Bryan Berlin · CC BY-SA 4.0</span></a>
 </div>
-<aside class="maislidas" aria-label="Mais lidas"><h2>Mais <span>lidas</span></h2><ol>
-<li><a href="#artigo/mbappe-globe-soccer"><span><span class="ml-t">Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu</span><span class="ml-s">Globe Soccer Awards 2026</span></span></a></li>
-<li><a href="#artigo/lazio-lider-supercoppa"><span><span class="ml-t">Lazio campeã e líder invicta: a semana é biancoceleste</span><span class="ml-s">Serie A · Supercoppa</span></span></a></li>
-<li><a href="#artigo/arsenal-premier"><span><span class="ml-t">Arsenal segura a liderança, City não descola</span><span class="ml-s">Premier League</span></span></a></li>
-<li><a href="#artigo/nba-natal-wembanyama"><span><span class="ml-t">Wembanyama faz 41 e cala o Garden no Natal da NBA</span><span class="ml-s">NBA</span></span></a></li>
-<li><a href="#artigo/richarlison-oficial"><span><span class="ml-t">Richarlison troca o Tottenham pelo Trabzonspor</span><span class="ml-s">Mercado da bola</span></span></a></li>
-</ol></aside>
+<aside class="rail" aria-label="Últimas">
+<h2>Últimas</h2>
+<ul class="ult-lista">
+<li><a href="#artigo/mbappe-globe-soccer"><time>28/12</time><span><span class="t">Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu</span><span class="s">Globe Soccer Awards 2026</span></span></a></li>
+<li><a href="#artigo/arsenal-premier"><time>28/12</time><span><span class="t">Arsenal segura a liderança, City não descola</span><span class="s">Premier League</span></span></a></li>
+<li><a href="#artigo/nba-natal-wembanyama"><time>25/12</time><span><span class="t">Wembanyama faz 41 e cala o Garden no Natal da NBA</span><span class="s">NBA</span></span></a></li>
+<li><a href="#artigo/richarlison-oficial"><time>24/12</time><span><span class="t">Richarlison troca o Tottenham pelo Trabzonspor</span><span class="s">Mercado da bola</span></span></a></li>
+<li><a href="#artigo/lazio-lider-supercoppa"><time>22/12</time><span><span class="t">Lazio campeã e líder invicta: a semana é biancoceleste</span><span class="s">Serie A · Supercoppa</span></span></a></li>
+</ul>
+</aside>
 </div>
 
 <div class="sec"><h2>Em destaque</h2><small>para ler a seguir</small></div>
-<div class="secundarias" id="secundarias"></div>
+<div class="secundarias" id="secundarias">
+<a class="artcard" href="#artigo/lazio-lider-supercoppa"><span class="ph"><span class="ini" aria-hidden="true">LAZ</span><img src="img/lazio-curva.jpg" alt="Curva Nord da Lazio cheia no Estádio Olímpico de Roma à noite" loading="lazy" style="object-position:center 45%"></span><span class="in" style="display:block"><span class="kick">Supercoppa Italiana · 22/12</span><h3>Lazio campeã e líder invicta: a semana é biancoceleste</h3><p>Inter 1–2 Lazio em San Siro, dois golos de Isaksen. Na Serie A, 42 pontos em 16 jogos sem perder.</p><span class="meta" style="display:block">22/12/2026 · F·L LAB</span><span class="cred">Curva Nord da Lazio no Olímpico, 2023 · Foto: Tremebondo89 · CC BY-SA 4.0</span></span></a>
+<a class="artcard" href="#artigo/arsenal-premier"><span class="ph"><span class="ini" aria-hidden="true">ARS</span><img src="img/arsenal-acao.jpg" alt="Jogadores do Arsenal em ação no Emirates Stadium" loading="lazy"></span><span class="in" style="display:block"><span class="kick">Premier League · Boxing Day</span><h3>Arsenal segura a liderança, City não descola</h3><p>Os Gunners empataram 1–1 no Crystal Palace e lideram com 38 pontos. O Man. City venceu em Newcastle e segue a quatro.</p><span class="meta" style="display:block">28/12/2026 · F·L LAB</span><span class="cred">Arsenal em ação no Emirates, 2015 · Foto: DSanchez17 · CC BY 2.0</span></span></a>
+<a class="artcard" href="#artigo/richarlison-oficial"><span class="ph"><span class="ini" aria-hidden="true">TOT</span><img src="img/tottenham-stadium.jpg" alt="Tottenham Hotspur Stadium, casa do Tottenham" loading="lazy"></span><span class="in" style="display:block"><span class="kick">Mercado · Oficial</span><h3>Richarlison troca o Tottenham pelo Trabzonspor</h3><p>Acordo confirmado pelos clubes na véspera de Natal, com entrada em vigor a 1 de janeiro, quando abre a janela.</p><span class="meta" style="display:block">24/12/2026 · F·L LAB</span><span class="cred">Tottenham Hotspur Stadium, 2020 · Foto: Hzh · CC BY-SA 4.0</span></span></a>
+</div>
+
+<div class="bloco aovivo">
+<div class="bloco-h"><span class="tag">Ao vivo / Hoje</span><h2>Resultados</h2><button class="vertudo" type="button" data-go="Hoje">Ver tudo →</button></div>
+<div id="aoVivo"><p class="hint">A carregar os jogos do coletor…</p></div>
+</div>
 
 <div class="bloco futebol">
-<div class="bloco-h"><span class="tag">Futebol</span><h2>Resultados e líderes</h2><button class="vertudo" type="button" data-go="Hoje">Ver tudo →</button></div>
-<div class="sec"><h2>Líderes das ligas</h2><small>toque para abrir a tabela</small></div>
-<div class="leaders" id="leaders"></div>
-<div class="minirow" style="margin-top:12px">
-<button class="dcard" type="button" data-go="Hoje"><img class="thumb" src="img/parc-des-princes.jpg" alt="Parc des Princes, casa do PSG, à noite" loading="lazy"><span class="kick">Copa Intercontinental · 16/12</span><h3>PSG campeão mundial</h3><p>Final vencida por 2–0 ao Mamelodi Sundowns, golos de Ferran Torres e Quentin Ndjantou.</p><span class="more">Final e caminho →</span></button>
-<button class="dcard" type="button" data-go="Taça de Portugal"><img class="thumb" src="img/estadio-da-luz.jpg" alt="Estádio da Luz, casa do Benfica, em Lisboa" loading="lazy"><span class="kick">Taça de Portugal</span><h3>Grandes sem tropeçar nos oitavos</h3><p>Sporting 7–1 ao Atlético CP, Porto 2–0 em Leiria, Benfica 3–1 ao Tondela. Restantes jogos a 31/12.</p><span class="more">Resultados da Taça →</span></button>
+<div class="bloco-h"><span class="tag">Futebol</span><h2>O essencial</h2><button class="vertudo" type="button" data-go="Hoje">Ver tudo →</button></div>
+<div class="bloco-grid">
+<button class="bloco-foto" type="button" data-go="Taça de Portugal"><span class="ph"><span class="ini" aria-hidden="true">SLB</span><img src="img/estadio-da-luz.jpg" alt="Estádio da Luz, casa do Benfica, em Lisboa" loading="lazy"></span><span class="in"><span class="kick">Taça de Portugal</span><h3>Grandes sem tropeçar nos oitavos</h3><p>Sporting 7–1 ao Atlético CP, Porto 2–0 em Leiria, Benfica 3–1 ao Tondela. Restantes jogos a 31/12.</p><span class="cred">Estádio da Luz, 2023 · Foto: Cismaciew · CC BY-SA 4.0</span></span></button>
+<ul class="titulos">
+<li><a href="#artigo/palmeiras-copa-do-brasil"><span class="t">Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha</span><small>Copa do Brasil · Final · 06/12</small></a></li>
+<li><a href="#artigo/cr7-selecao"><span class="t">CR7 deixa a seleção: o legado do maior da história de Portugal</span><small>Seleções · Portugal</small></a></li>
+<li><button type="button" data-go="Hoje"><span class="t">PSG campeão mundial: 2–0 ao Mamelodi Sundowns na final</span><small>Copa Intercontinental · 16/12</small></button></li>
+</ul>
 </div>
 </div>
 
 <div class="bloco nba">
 <div class="bloco-h"><span class="tag">NBA</span><h2>Basquetebol</h2><button class="vertudo" type="button" data-go="NBA">Ver tudo →</button></div>
-<div id="nbaCard"></div>
-<div class="next" id="next"></div>
+<div class="bloco-grid">
+<a class="bloco-foto" href="#artigo/nba-natal-wembanyama"><span class="ph"><span class="ini" aria-hidden="true">SAS</span><img src="img/wembanyama.jpg" alt="Victor Wembanyama com a camisola dos San Antonio Spurs" loading="lazy"></span><span class="in"><span class="kick">NBA · Natal</span><h3>Wembanyama faz 41 e cala o Garden no Natal da NBA</h3><p>Os Spurs venceram os Knicks por 93–91 em Nova York. Em Boston, os Celtics atropelaram o Heat por 131–85.</p><span class="cred">Wembanyama nos Spurs, NBA Cup 2025 · Foto: Daiei Onoguchi · CC BY 4.0</span></span></a>
+<ul class="titulos">
+<li><button type="button" data-go="NBA"><span class="t">Celtics, campeão da NBA Cup: 94–84 aos Spurs na final</span><small>NBA Cup · 11/12</small></button></li>
+<li><button type="button" data-go="NBA"><span class="t">Spurs lideram o Oeste com 27 vitórias e 6 derrotas</span><small>Conferência Oeste</small></button></li>
+<li><button type="button" data-go="NBA"><span class="t">Celtics lideram o Leste com 23 vitórias e 8 derrotas</span><small>Conferência Leste</small></button></li>
+</ul>
+</div>
+</div>
+
+<div class="bloco f1">
+<div class="bloco-h"><span class="tag">Fórmula 1</span><h2>Temporada encerrada</h2><button class="vertudo" type="button" data-go="Fórmula 1">Ver tudo →</button></div>
+<div class="bloco-grid">
+<button class="bloco-foto" type="button" data-go="Fórmula 1"><span class="ph"><span class="ini" aria-hidden="true">F1</span><img src="img/f1-verstappen.jpg" alt="Max Verstappen ao volante do Red Bull no Grande Prémio da Áustria de 2023" loading="lazy"></span><span class="in"><span class="kick">Fórmula 1 · Abu Dhabi, 6/12</span><h3>Verstappen vence a corrida final; Antonelli é o campeão</h3><p>Antonelli fecha 2026 com 442 pontos, 101 à frente de Verstappen. A Mercedes é campeã de construtores.</p><span class="cred">Verstappen no GP da Áustria, 2023 (arquivo) · Foto: Lukas Raich · CC BY-SA 4.0</span></span></button>
+<ul class="titulos">
+<li><button type="button" data-go="Fórmula 1"><span class="t">Antonelli campeão de pilotos com 442 pontos</span><small>Classificação final</small></button></li>
+<li><button type="button" data-go="Fórmula 1"><span class="t">Piastri 2º e Antonelli 3º na corrida final de Abu Dhabi</span><small>Corrida final · 6/12</small></button></li>
+<li><button type="button" data-go="Fórmula 1"><span class="t">Mercedes campeã de construtores; Ferrari 2ª, Red Bull 3ª</span><small>Construtores</small></button></li>
+</ul>
+</div>
 </div>
 
 <div class="bloco mercado">
 <div class="bloco-h"><span class="tag">Mercado da bola</span><h2>Transferências</h2><button class="vertudo" type="button" data-go="Mercado">Ver tudo →</button></div>
-<div id="mercadoCard"></div>
-<div class="minirow">
-<button class="dcard" type="button" data-go="Mercado"><span class="bd of">Oficial</span><h3>Richarlison: Tottenham → Trabzonspor</h3><p>Confirmado pelos clubes, em vigor a 1 de janeiro. Valores divergem entre fontes.</p><span class="more">Ler no Mercado →</span></button>
-<button class="dcard" type="button" data-go="Mercado"><span class="bd rm">Rumor</span><h3>Schlotterbeck no radar do Barcelona</h3><p>Cláusula de 50–60 M€ só no verão de 2027. Sem negociação nem oferta.</p><span class="more">Rumores com fonte →</span></button>
-</div>
+<ul class="titulos">
+<li><button type="button" data-go="Mercado"><span class="t">Richarlison: Tottenham → Trabzonspor, oficial a 1 de janeiro</span><small>Oficial · 24/12</small></button></li>
+<li><button type="button" data-go="Mercado"><span class="t">Schlotterbeck no radar do Barcelona, cláusula só no verão de 2027</span><small>Rumor · sem negociação nem oferta</small></button></li>
+<li><button type="button" data-go="Mercado"><span class="t">De Bruyne: PSV oferece 2 milhões, Napoli pede 7</span><small>Fonte confiável</small></button></li>
+</ul>
 </div>
 
 <div class="bloco podcast">
 <div class="bloco-h"><span class="tag">Podcast</span><h2>Noite de Champions</h2><button class="vertudo" type="button" data-go="Podcast">Ver tudo →</button></div>
-<button class="podcall" type="button" data-go="Podcast"><span><span class="kick">Muse + Alex · pós-jornada</span><h3>Noite de <em>Champions</em></h3><p>“E aí, galera, mais um podcast!” Um episódio por competição, transferências às segundas e quintas às 21h e a Central das ligas.</p></span><span class="podmini"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#F5B93F" stroke-width="5"/><polygon points="50,34 65,45 59,62 41,62 35,45" fill="#F5B93F"/><path d="M50 34V12M65 45l20-7M59 62l13 17M41 62L28 79M35 45L15 38" stroke="#F5B93F" stroke-width="4" fill="none"/></svg>NOITE DE<br>CHAMPIONS</span></button>
+<button class="podcall" type="button" data-go="Podcast"><span><span class="kick">Muse + Alex · episódio de 28/12</span><h3>Transferências da semana: Klauss no Grêmio e Yildiz disputado</h3><p>“E aí, galera, mais um podcast!” Seis fechados confirmados e cinco rumores com fonte — próximo episódio quarta, 30/12, às 21h de Lisboa.</p></span><span class="podmini"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#F5B93F" stroke-width="5"/><polygon points="50,34 65,45 59,62 41,62 35,45" fill="#F5B93F"/><path d="M50 34V12M65 45l20-7M59 62l13 17M41 62L28 79M35 45L15 38" stroke="#F5B93F" stroke-width="4" fill="none"/></svg>NOITE DE<br>CHAMPIONS</span></button>
 </div>
 
 <div class="bloco premios">
 <div class="bloco-h"><span class="tag">Prémios</span><h2>Corridas individuais</h2><button class="vertudo" type="button" data-go="Prémios">Ver tudo →</button></div>
-<div class="minirow">
-<button class="dcard" type="button" data-go="Prémios"><span class="kick">Chuteira de Ouro · 21/12</span><h3>Raphinha dispara na frente</h3><p>24 golos na La Liga, 48 pontos. Mbappé é 3º e Haaland 7º na corrida europeia.</p><span class="more">Classificação →</span></button>
-<button class="dcard" type="button" data-go="Prémios"><span class="kick">Luva de Ouro · Premier</span><h3>Verbruggen lidera, Raya persegue</h3><p>11 clean sheets do guarda-redes do Brighton; Raya, melhor do mundo, tem 7.</p><span class="more">Corrida completa →</span></button>
+<div class="bloco-grid">
+<button class="bloco-foto" type="button" data-go="Prémios"><span class="ph"><span class="ini" aria-hidden="true">GS</span><img src="img/globe-trofeus.jpg" alt="Troféus do Globe Soccer Awards alinhados na gala" loading="lazy"></span><span class="in"><span class="kick">Globe Soccer Awards 2026</span><h3>Mbappé, Yamal, Vitinha e CR7: os vencedores da gala</h3><p>Melhor do ano, MVP da temporada, melhor médio e The Greatest Award numa só noite em Dubai.</p><span class="cred">Troféus do Globe Soccer na gala de 2012 · Foto: Andreab 69 · CC BY-SA 3.0</span></span></button>
+<ul class="titulos">
+<li><button type="button" data-go="Prémios"><span class="t">Raphinha dispara na Chuteira de Ouro: 24 golos, 48 pontos</span><small>Chuteira de Ouro · 21/12</small></button></li>
+<li><button type="button" data-go="Prémios"><span class="t">Verbruggen lidera a Luva de Ouro, Raya persegue</span><small>Clean sheets · Premier League</small></button></li>
+<li><a href="#artigo/mbappe-globe-soccer"><span class="t">Três prémios numa noite para Mbappé</span><small>Globe Soccer · 28/12</small></a></li>
+</ul>
 </div>
+</div>
+
+<div class="bloco lideres">
+<div class="bloco-h"><span class="tag">Números</span><h2>Artilharia e líderes</h2><button class="vertudo" type="button" data-go="Liga Portugal">Ver tudo →</button></div>
+<div class="top5" id="top5"></div>
+<div class="sec"><h2>Líderes das ligas</h2><small>toque para abrir a tabela</small></div>
+<div class="leaders" id="leaders"></div>
+</div>
+
+<div class="ultimas">
+<h2>Últimas</h2>
+<ul class="ult-lista">
+<li><a href="#artigo/mbappe-globe-soccer"><time>28/12</time><span><span class="t">Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu</span><span class="s">Globe Soccer Awards 2026</span></span></a></li>
+<li><a href="#artigo/arsenal-premier"><time>28/12</time><span><span class="t">Arsenal segura a liderança, City não descola</span><span class="s">Premier League</span></span></a></li>
+<li><a href="#artigo/nba-natal-wembanyama"><time>25/12</time><span><span class="t">Wembanyama faz 41 e cala o Garden no Natal da NBA</span><span class="s">NBA</span></span></a></li>
+<li><a href="#artigo/richarlison-oficial"><time>24/12</time><span><span class="t">Richarlison troca o Tottenham pelo Trabzonspor</span><span class="s">Mercado da bola</span></span></a></li>
+<li><a href="#artigo/lazio-lider-supercoppa"><time>22/12</time><span><span class="t">Lazio campeã e líder invicta: a semana é biancoceleste</span><span class="s">Serie A · Supercoppa</span></span></a></li>
+<li><a href="#artigo/slavia-bayern"><time>08/12</time><span><span class="t">Slavia atropela o Bayern: 19 anos sem vencer e 40 jogos sem derrota em casa</span><span class="s">Champions League</span></span></a></li>
+<li><a href="#artigo/betis-atletico-6-5"><time>06/12</time><span><span class="t">Betis 6 x 5 Atlético: a maior loucura da La Liga em 76 anos</span><span class="s">La Liga</span></span></a></li>
+<li><a href="#artigo/palmeiras-copa-do-brasil"><time>06/12</time><span><span class="t">Palmeiras é pentacampeão da Copa do Brasil e fecha 2026 com dobradinha</span><span class="s">Copa do Brasil</span></span></a></li>
+</ul>
 </div>
 </section>
 <section id="artigo" aria-label="Artigo" hidden></section>
 <nav class="tabs" role="tablist" id="tabs"><span class="ul" id="ul"></span></nav>
 <div id="panels"></div>
-<p class="note">Fotografias reais com licença livre (Wikimedia Commons), sem imagens geradas por IA: Mbappé pela França no Mundial 2026 — <a href="https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-212.jpg" target="_blank" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Estádio Olímpico de Roma, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg" target="_blank" rel="noopener">Messapi</a>, CC BY-SA 4.0; adepto da Lazio na Curva Nord, 2007 — <a href="https://commons.wikimedia.org/wiki/File:Tifosi_curva_nord_lazio.jpg" target="_blank" rel="noopener">Andrew</a>, CC BY-SA 3.0; Cristiano Ronaldo no Al-Nassr, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_23.jpg" target="_blank" rel="noopener">Mehdi Marizad</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Victor Wembanyama nos Spurs, NBA Cup 2025 — <a href="https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg" target="_blank" rel="noopener">Daiei Onoguchi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; Emirates Stadium, casa do Arsenal, 2022 — <a href="https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg" target="_blank" rel="noopener">Arne Müseler</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>; Tottenham Hotspur Stadium, 2020 — <a href="https://commons.wikimedia.org/wiki/File:South_stand_of_Tottenham_Hotspur_Stadium,_December_2020.jpg" target="_blank" rel="noopener">Hzh</a>, CC BY-SA 4.0. Curva Nord da Lazio no Olímpico, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Curva_Nord_Lazio-Milan.jpg" target="_blank" rel="noopener">Tremebondo89</a>, CC BY-SA 4.0; Arsenal em ação no Emirates, 2015 — <a href="https://commons.wikimedia.org/wiki/File:Emirates_Cup_-_Arsenal_v_Wolfsburg_(20012494129).jpg" target="_blank" rel="noopener">DSanchez17</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>; troféus do Globe Soccer, gala de 2012 — <a href="https://commons.wikimedia.org/wiki/File:Globe_Soccer_Awards.jpg" target="_blank" rel="noopener">Andreab 69</a>, CC BY-SA 3.0; Parc des Princes, 2021 — <a href="https://commons.wikimedia.org/wiki/File:Parc_des_Princes_Paris_Saint_Germain_z_02.jpg" target="_blank" rel="noopener">Zakarie Faibis</a>, CC BY-SA 4.0; Estádio da Luz, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Estadio_da_Luz,_del_equipo_de_Benfica_en_Lisboa_Portugal.jpg" target="_blank" rel="noopener">Cismaciew</a>, CC BY-SA 4.0; Allianz Parque, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Allianz_Parque_-_Palmeiras_X_San_Lorenzo.jpg" target="_blank" rel="noopener">Leonef</a>, CC BY-SA 4.0. Fotos recortadas/redimensionadas para a página.</p>
+<p class="note">Fotografias reais com licença livre (Wikimedia Commons), sem imagens geradas por IA: Mbappé pela França no Mundial 2026 — <a href="https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-212.jpg" target="_blank" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Estádio Olímpico de Roma, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg" target="_blank" rel="noopener">Messapi</a>, CC BY-SA 4.0; adepto da Lazio na Curva Nord, 2007 — <a href="https://commons.wikimedia.org/wiki/File:Tifosi_curva_nord_lazio.jpg" target="_blank" rel="noopener">Andrew</a>, CC BY-SA 3.0; Cristiano Ronaldo no Al-Nassr, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_23.jpg" target="_blank" rel="noopener">Mehdi Marizad</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Victor Wembanyama nos Spurs, NBA Cup 2025 — <a href="https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg" target="_blank" rel="noopener">Daiei Onoguchi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; Emirates Stadium, casa do Arsenal, 2022 — <a href="https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg" target="_blank" rel="noopener">Arne Müseler</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>; Tottenham Hotspur Stadium, 2020 — <a href="https://commons.wikimedia.org/wiki/File:South_stand_of_Tottenham_Hotspur_Stadium,_December_2020.jpg" target="_blank" rel="noopener">Hzh</a>, CC BY-SA 4.0. Curva Nord da Lazio no Olímpico, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Curva_Nord_Lazio-Milan.jpg" target="_blank" rel="noopener">Tremebondo89</a>, CC BY-SA 4.0; Arsenal em ação no Emirates, 2015 — <a href="https://commons.wikimedia.org/wiki/File:Emirates_Cup_-_Arsenal_v_Wolfsburg_(20012494129).jpg" target="_blank" rel="noopener">DSanchez17</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>; troféus do Globe Soccer, gala de 2012 — <a href="https://commons.wikimedia.org/wiki/File:Globe_Soccer_Awards.jpg" target="_blank" rel="noopener">Andreab 69</a>, CC BY-SA 3.0; Parc des Princes, 2021 — <a href="https://commons.wikimedia.org/wiki/File:Parc_des_Princes_Paris_Saint_Germain_z_02.jpg" target="_blank" rel="noopener">Zakarie Faibis</a>, CC BY-SA 4.0; Estádio da Luz, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Estadio_da_Luz,_del_equipo_de_Benfica_en_Lisboa_Portugal.jpg" target="_blank" rel="noopener">Cismaciew</a>, CC BY-SA 4.0; Max Verstappen no GP da Áustria, 2023 (foto de arquivo) — <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Max_Verstappen.jpg" target="_blank" rel="noopener">Lukas Raich</a>, CC BY-SA 4.0; Allianz Parque, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Allianz_Parque_-_Palmeiras_X_San_Lorenzo.jpg" target="_blank" rel="noopener">Leonef</a>, CC BY-SA 4.0. Fotos recortadas/redimensionadas para a página.</p>
 <p class="note">Resultados, classificação, artilharia e assistências atualizam de hora a hora pelo coletor automático (ESPN); capa, Blog, Mercado, Podcast, NBA e F1 são editoriais. Horários de Lisboa.</p>
 </main>
 <script>
 var R=[["Shakhtar","Sporting",0,1],["Galatasaray","Stuttgart",2,0],["Atlético","Bayern",0,2],["Barcelona","Aston Villa",3,0],["Feyenoord","Inter",0,3],["Bodø/Glimt","Lille",0,0],["LASK","Slovan",4,0],["Man. United","Roma",3,2],["Villarreal","PSG",0,6]];
+/* ===== Escudos-monograma próprios F·L LAB (forma genérica + cores do clube + iniciais).
+   Escudos oficiais são marca registada: não descarregamos nem republicamos crests.
+   Mapa: nome -> [iniciais, cor de fundo, cor de faixa]. Texto automático por luminância. */
+var ESCUDOS={
+"Arsenal":["ARS","#EF0107","#FFFFFF"],"Manchester City":["MCI","#6CABDD","#1C2C5B"],"Man. City":["MCI","#6CABDD","#1C2C5B"],
+"Brighton & Hove Albion":["BHA","#0057B8","#FFFFFF"],"Brighton":["BHA","#0057B8","#FFFFFF"],"Liverpool":["LIV","#C8102E","#FFFFFF"],
+"Aston Villa":["AVL","#670E36","#95BFE5"],"Leeds United":["LEE","#FFFFFF","#FFCD00"],"Leeds":["LEE","#FFFFFF","#FFCD00"],
+"Brentford":["BRE","#E30613","#FFFFFF"],"Chelsea":["CHE","#034694","#FFFFFF"],"Hull City":["HUL","#F5A12D","#000000"],
+"Newcastle United":["NEW","#241F20","#FFFFFF"],"Newcastle":["NEW","#241F20","#FFFFFF"],
+"Tottenham Hotspur":["TOT","#FFFFFF","#132257"],"Tottenham":["TOT","#FFFFFF","#132257"],
+"AFC Bournemouth":["BOU","#DA291C","#000000"],"Bournemouth":["BOU","#DA291C","#000000"],
+"Nottingham Forest":["NFO","#DD0000","#FFFFFF"],"Nott. Forest":["NFO","#DD0000","#FFFFFF"],
+"Everton":["EVE","#003399","#FFFFFF"],"Sunderland":["SUN","#EB172B","#FFFFFF"],
+"Coventry City":["COV","#5EB2E4","#FFFFFF"],"Coventry":["COV","#5EB2E4","#FFFFFF"],
+"Manchester United":["MUN","#DA291C","#FBE122"],"Man. United":["MUN","#DA291C","#FBE122"],
+"Fulham":["FUL","#FFFFFF","#000000"],"Ipswich Town":["IPS","#3A64A3","#FFFFFF"],"Ipswich":["IPS","#3A64A3","#FFFFFF"],
+"Crystal Palace":["CRY","#1B458F","#C4122E"],"Bradford City":["BFD","#7A1E2B","#F2A900"],"Fleetwood Town":["FLE","#E03A31","#FFFFFF"],
+"Barcelona":["BAR","#A50044","#004D98"],"Real Madrid":["RMA","#FFFFFF","#00529F"],
+"Atlético Madrid":["ATM","#CB3524","#FFFFFF"],"Atlético":["ATM","#CB3524","#FFFFFF"],
+"Real Betis":["BET","#00954C","#FFFFFF"],"Betis":["BET","#00954C","#FFFFFF"],"Sevilla":["SEV","#FFFFFF","#F43333"],
+"Athletic Club":["ATH","#EE2523","#FFFFFF"],"Athletic":["ATH","#EE2523","#FFFFFF"],
+"Villarreal":["VIL","#FFE667","#005187"],"Real Sociedad":["RSO","#0067B1","#FFFFFF"],
+"Alavés":["ALA","#0761AF","#FFFFFF"],"Espanyol":["RCD","#007FC8","#FFFFFF"],
+"Rayo Vallecano":["RAY","#FFFFFF","#E53027"],"Rayo":["RAY","#FFFFFF","#E53027"],
+"Racing Santander":["RAC","#009A44","#FFFFFF"],"Racing":["RAC","#009A44","#FFFFFF"],
+"Deportivo":["DEP","#0055A4","#FFFFFF"],"Osasuna":["OSA","#D21034","#0A1E3C"],"Valencia":["VAL","#FFFFFF","#000000"],
+"Getafe":["GET","#005999","#FFFFFF"],"Celta Vigo":["RCV","#8AC3EE","#FFFFFF"],"Celta":["RCV","#8AC3EE","#FFFFFF"],
+"Levante":["LUD","#005CA9","#A6192E"],"Elche":["ELC","#FFFFFF","#009A44"],"Málaga":["MAL","#009FE3","#FFFFFF"],
+"Lazio":["LAZ","#87D8F7","#FFFFFF"],"Internazionale":["INT","#0068A8","#000000"],"Inter":["INT","#0068A8","#000000"],
+"AC Milan":["ACM","#FB090B","#000000"],"Milan":["ACM","#FB090B","#000000"],
+"AS Roma":["ROM","#8E1F2F","#E87722"],"Roma":["ROM","#8E1F2F","#E87722"],"Como":["COM","#0057A8","#FFFFFF"],
+"Juventus":["JUV","#000000","#FFFFFF"],"Frosinone":["FRO","#FFE600","#003DA5"],"Bologna":["BOL","#A21C26","#1A2F48"],
+"Atalanta":["ATA","#1E71B8","#000000"],"Napoli":["NAP","#12A0D7","#FFFFFF"],"Torino":["TOR","#8A1538","#FFFFFF"],
+"Monza":["MON","#E30613","#FFFFFF"],"Cagliari":["CAG","#002B5C","#D21034"],"Genoa":["GEN","#C8102E","#002B5C"],
+"Sassuolo":["SAS","#00A651","#000000"],"Lecce":["LEC","#FFE600","#E30613"],"Fiorentina":["FIO","#582C83","#FFFFFF"],
+"Udinese":["UDI","#000000","#FFFFFF"],"Venezia":["VFC","#000000","#F26522"],"Parma":["PRM","#FFD200","#0057A8"],
+"Mantova":["MNT","#FFFFFF","#D21034"],"Palermo":["PLM","#F4A6C0","#000000"],"Cremonese":["CRE","#8A8D8F","#C8102E"],
+"Hellas Verona":["VER","#002B5C","#FFE600"],
+"Bayer Leverkusen":["B04","#E32221","#000000"],"Leverkusen":["B04","#E32221","#000000"],
+"SC Freiburg":["SCF","#E2001A","#FFFFFF"],"Freiburg":["SCF","#E2001A","#FFFFFF"],"Friburgo":["SCF","#E2001A","#FFFFFF"],
+"Borussia Dortmund":["BVB","#FDE100","#000000"],"Dortmund":["BVB","#FDE100","#000000"],
+"Bayern Munich":["FCB","#DC052D","#FFFFFF"],"Bayern":["FCB","#DC052D","#FFFFFF"],
+"RB Leipzig":["RBL","#DD0741","#FFFFFF"],"Leipzig":["RBL","#DD0741","#FFFFFF"],
+"FC Augsburg":["FCA","#BA3733","#46714D"],"Augsburg":["FCA","#BA3733","#46714D"],"Augsburgo":["FCA","#BA3733","#46714D"],
+"SV Elversberg":["ELV","#000000","#FFFFFF"],"Elversberg":["ELV","#000000","#FFFFFF"],
+"Eintracht Frankfurt":["SGE","#E1000F","#000000"],"Frankfurt":["SGE","#E1000F","#000000"],
+"TSG Hoffenheim":["TSG","#1C63B7","#FFFFFF"],"Hoffenheim":["TSG","#1C63B7","#FFFFFF"],
+"Werder Bremen":["SVW","#1D9053","#FFFFFF"],"Werder":["SVW","#1D9053","#FFFFFF"],
+"FC Cologne":["KOL","#ED1C24","#FFFFFF"],"Köln":["KOL","#ED1C24","#FFFFFF"],"Colónia":["KOL","#ED1C24","#FFFFFF"],
+"Mainz":["M05","#ED1C24","#FFFFFF"],"VfB Stuttgart":["VFB","#FFFFFF","#E32219"],"Stuttgart":["VFB","#FFFFFF","#E32219"],
+"Hamburg SV":["HSV","#005CA9","#FFFFFF"],"HSV":["HSV","#005CA9","#FFFFFF"],
+"SC Paderborn 07":["PAD","#005CA9","#000000"],"Paderborn":["PAD","#005CA9","#000000"],
+"Schalke 04":["S04","#004B9B","#FFFFFF"],"Schalke":["S04","#004B9B","#FFFFFF"],
+"1. FC Union Berlin":["FCU","#EB1923","#FFF200"],"Union Berlin":["FCU","#EB1923","#FFF200"],
+"Borussia Mönchengladbach":["BMG","#FFFFFF","#000000"],"Gladbach":["BMG","#FFFFFF","#000000"],"Mönchengladbach":["BMG","#FFFFFF","#000000"],
+"Paris Saint-Germain":["PSG","#004170","#DA291C"],"PSG":["PSG","#004170","#DA291C"],
+"Marseille":["OM","#2FAEE0","#FFFFFF"],"Marselha":["OM","#2FAEE0","#FFFFFF"],
+"Paris FC":["PFC","#0B1F4A","#5EB2E4"],"Lyon":["OL","#FFFFFF","#DA0012"],
+"AS Monaco":["ASM","#E63312","#FFFFFF"],"Monaco":["ASM","#E63312","#FFFFFF"],"Mónaco":["ASM","#E63312","#FFFFFF"],
+"Stade Rennais":["SRF","#E30613","#000000"],"Rennes":["SRF","#E30613","#000000"],
+"Lille":["LIL","#E01E13","#002B5C"],"Lorient":["LOR","#F26522","#000000"],"Brest":["SBR","#E30613","#FFFFFF"],
+"Lens":["RCL","#FFF200","#E30613"],"Nice":["NIC","#E30613","#000000"],"Toulouse":["TFC","#5B2C83","#FFFFFF"],
+"Le Mans":["LEM","#E30613","#FFF200"],"Troyes":["TRO","#005CA9","#FFFFFF"],"Strasbourg":["RCS","#009FE3","#FFFFFF"],
+"Estrasburgo":["RCS","#009FE3","#FFFFFF"],"AJ Auxerre":["AJA","#FFFFFF","#005CA9"],"Auxerre":["AJA","#FFFFFF","#005CA9"],
+"Angers":["SCO","#000000","#FFFFFF"],"Le Havre AC":["HAC","#5EB2E4","#0B1F4A"],"Le Havre":["HAC","#5EB2E4","#0B1F4A"],
+"PSV Eindhoven":["PSV","#ED1C24","#FFFFFF"],"PSV":["PSV","#ED1C24","#FFFFFF"],
+"Ajax Amsterdam":["AJX","#D2122E","#FFFFFF"],"Ajax":["AJX","#D2122E","#FFFFFF"],
+"AZ Alkmaar":["AZ","#E30613","#FFFFFF"],"Feyenoord Rotterdam":["FEY","#E30613","#FFFFFF"],"Feyenoord":["FEY","#E30613","#FFFFFF"],
+"FC Twente":["TWE","#E30613","#FFFFFF"],"FC Utrecht":["UTR","#E30613","#FFFFFF"],
+"FC Groningen":["GRO","#009A44","#FFFFFF"],"Groningen":["GRO","#009A44","#FFFFFF"],
+"Heerenveen":["HEE","#005CA9","#FFFFFF"],"NEC Nijmegen":["NEC","#E30613","#009A44"],"N.E.C.":["NEC","#E30613","#009A44"],
+"Excelsior":["EXC","#E30613","#000000"],"Fortuna Sittard":["FOR","#FFF200","#009A44"],
+"Go Ahead Eagles":["GAE","#E30613","#FFF200"],"PEC Zwolle":["ZWO","#005CA9","#FFFFFF"],
+"Sparta Rotterdam":["SPR","#E30613","#FFFFFF"],"ADO Den Haag":["ADO","#FFF200","#009A44"],
+"SC Cambuur":["CMB","#FFF200","#005CA9"],"Cambuur":["CMB","#FFF200","#005CA9"],
+"Telstar":["TEL","#FFFFFF","#005CA9"],"Willem II":["WIL","#E30613","#005CA9"],
+"FC Porto":["FCP","#003DA5","#FFFFFF"],"Porto":["FCP","#003DA5","#FFFFFF"],
+"SL Benfica":["BEN","#E30613","#FFFFFF"],"Benfica":["BEN","#E30613","#FFFFFF"],
+"Sporting CP":["SCP","#008057","#FFFFFF"],"Sporting":["SCP","#008057","#FFFFFF"],
+"Braga":["SCB","#E30613","#FFFFFF"],"SC Braga":["SCB","#E30613","#FFFFFF"],
+"Vitória de Guimaraes":["VSC","#FFFFFF","#000000"],"Santa Clara":["SCL","#E30613","#FFFFFF"],
+"Moreirense":["MOR","#009A44","#FFFFFF"],"Gil Vicente":["GIL","#E30613","#005CA9"],
+"FC Famalicao":["FAM","#005CA9","#FFFFFF"],"Famalicão":["FAM","#005CA9","#FFFFFF"],
+"Estoril":["EST","#FFF200","#005CA9"],"Casa Pia":["CPA","#000000","#FFFFFF"],"Rio Ave":["RAV","#009A44","#FFFFFF"],
+"Arouca":["ARO","#FFF200","#005CA9"],"Alverca":["ALV","#E30613","#005CA9"],"C.D. Nacional":["NAC","#000000","#FFFFFF"],
+"Estrela":["CFE","#E30613","#009A44"],"Académico de Viseu":["ACV","#000000","#FFFFFF"],
+"Maritimo":["MAR","#009A44","#E30613"],"Marítimo":["MAR","#009A44","#E30613"],
+"Atlético CP":["ACP","#FFF200","#005CA9"],"União de Leiria":["UDL","#E30613","#FFFFFF"],
+"Tondela":["TON","#FFF200","#009A44"],"Vianense":["VIA","#005CA9","#FFFFFF"],"Mafra":["MAF","#FFF200","#009A44"],
+"Torreense":["TSE","#005CA9","#E30613"],"Felgueiras":["FEL","#E30613","#FFFFFF"],
+"Estrela da Amadora":["CFE","#E30613","#009A44"],"Farense":["FAR","#000000","#FFFFFF"],
+"Académica":["AAC","#000000","#FFFFFF"],"Lusitânia de Lourosa":["LUS","#E30613","#FFFFFF"],
+"Flamengo":["FLA","#E30613","#000000"],"Palmeiras":["PAL","#006437","#FFFFFF"],
+"Cruzeiro":["CRU","#003DA5","#FFFFFF"],"Fluminense":["FLU","#7A1226","#009A44"],
+"Bahia":["BAH","#005CA9","#E30613"],"Athletico Paranaense":["CAP","#E30613","#000000"],"Athletico-PR":["CAP","#E30613","#000000"],
+"Santos":["SAN","#FFFFFF","#000000"],"Red Bull Bragantino":["RBB","#FFFFFF","#E30613"],"Bragantino":["RBB","#FFFFFF","#E30613"],
+"Vasco da Gama":["VAS","#000000","#FFFFFF"],"Vasco":["VAS","#000000","#FFFFFF"],
+"Atlético-MG":["CAM","#000000","#FFFFFF"],"São Paulo":["SAO","#FFFFFF","#E30613"],
+"Coritiba":["CFC","#009A44","#FFFFFF"],"Corinthians":["COR","#FFFFFF","#000000"],
+"Vitória":["VIT","#E30613","#000000"],"Mirassol":["MIR","#FFF200","#009A44"],
+"Grêmio":["GRE","#0D80BF","#000000"],"Botafogo":["BOT","#000000","#FFFFFF"],
+"Internacional":["SCI","#E30613","#FFFFFF"],"Remo":["REM","#002B5C","#5EB2E4"],
+"Chapecoense":["CHA","#009A44","#FFFFFF"],"Boca Juniors":["BOC","#0B2C6B","#F2C500"],
+"Estudiantes":["EDL","#E30613","#FFFFFF"],
+"AEK Athens":["AEK","#FFF200","#000000"],"AEK":["AEK","#FFF200","#000000"],
+"Galatasaray":["GAL","#E30613","#F2A900"],"Fenerbahce":["FEN","#FFF200","#002B5C"],"Fenerbahçe":["FEN","#FFF200","#002B5C"],
+"Shakhtar Donetsk":["SHA","#F26522","#000000"],"Shakhtar":["SHA","#F26522","#000000"],
+"Slavia Prague":["SLA","#E30613","#FFFFFF"],"Slavia":["SLA","#E30613","#FFFFFF"],
+"Slovan Bratislava":["SLO","#5EB2E4","#FFFFFF"],"Slovan":["SLO","#5EB2E4","#FFFFFF"],
+"Club Brugge":["BRU","#005CA9","#000000"],"Brugge":["BRU","#005CA9","#000000"],
+"Bodo/Glimt":["BOD","#FFF200","#000000"],"Bodø/Glimt":["BOD","#FFF200","#000000"],
+"Viking FK":["VIK","#002B5C","#FFFFFF"],"Viking":["VIK","#002B5C","#FFFFFF"],
+"Sabah FK":["SAB","#E30613","#FFFFFF"],"Sabah":["SAB","#E30613","#FFFFFF"],
+"LASK Linz":["LAS","#000000","#FFFFFF"],"LASK":["LAS","#000000","#FFFFFF"],
+"Besiktas":["BJK","#000000","#FFFFFF"],"Beşiktaş":["BJK","#000000","#FFFFFF"],
+"Celtic":["CEL","#018749","#FFFFFF"],"Olympiacos":["OLY","#E30613","#FFFFFF"],
+"Dinamo Zagreb":["DIN","#005CA9","#FFFFFF"],
+"Viktoria Plzen":["PLZ","#005CA9","#E30613"],"Viktoria Plzeň":["PLZ","#005CA9","#E30613"],
+"Ferencvaros":["FTC","#009A44","#FFFFFF"],"Ferencváros":["FTC","#009A44","#FFFFFF"],
+"Sparta Prague":["SPA","#7A1226","#FFF200"],"Sparta Praga":["SPA","#7A1226","#FFF200"],
+"Anderlecht":["AND","#5B2C83","#FFFFFF"],"Union St.-Gilloise":["USG","#FFF200","#005CA9"],"Union SG":["USG","#FFF200","#005CA9"],
+"Hapoel Be'er":["HBS","#E30613","#FFFFFF"],"Hapoel Beer-Sheva":["HBS","#E30613","#FFFFFF"],
+"Jagiellonia Bialystok":["JAG","#FFF200","#E30613"],"Jagiellonia":["JAG","#FFF200","#E30613"],
+"Lech Poznan":["LPO","#005CA9","#FFFFFF"],"Lech Poznań":["LPO","#005CA9","#FFFFFF"],
+"Levski Sofia":["LEV","#005CA9","#FFFFFF"],"Levski":["LEV","#005CA9","#FFFFFF"],
+"Lillestrom":["LLS","#FFF200","#000000"],"Lillestrøm":["LLS","#FFF200","#000000"],
+"OFI Crete":["OFI","#000000","#FFFFFF"],"OFI Creta":["OFI","#000000","#FFFFFF"],"OFI":["OFI","#000000","#FFFFFF"],
+"Omonia Nicosia":["OMO","#009A44","#FFFFFF"],"Omonia":["OMO","#009A44","#FFFFFF"],
+"RB Salzburg":["RBS","#E30613","#FFFFFF"],"Salzburg":["RBS","#E30613","#FFFFFF"],
+"SK Sturm Graz":["STU","#000000","#FFFFFF"],"Sturm Graz":["STU","#000000","#FFFFFF"],
+"Ararat-Armenia":["ARA","#E30613","#FFFFFF"],"NK Celje":["NKC","#005CA9","#FFF200"],"Celje":["NKC","#005CA9","#FFF200"],
+"AGF":["AGF","#FFFFFF","#002B5C"],"Borac Banja Luka":["BOR","#E30613","#005CA9"],
+"CSKA Sofia":["CSK","#E30613","#FFFFFF"],"Egnatia":["EGN","#009A44","#FFFFFF"],
+"F.C. København":["FCK","#FFFFFF","#005CA9"],"FC Lugano":["LUG","#FFFFFF","#000000"],
+"FC Midtjylland":["FCM","#000000","#E30613"],"FC Nordsjælland":["FCN","#E30613","#FFF200"],"Nordsjælland":["FCN","#E30613","#FFF200"],
+"FC Thun":["THU","#E30613","#FFFFFF"],"Hajduk Split":["HAJ","#FFFFFF","#005CA9"],
+"Heart of Midlothian":["HEA","#7A1226","#FFFFFF"],"Iberia 1999":["IBE","#5EB2E4","#FFFFFF"],
+"Inter D'Escaldes":["IDE","#005CA9","#E30613"],"Jablonec":["JAB","#009A44","#FFFFFF"],
+"KAA Gent":["GNT","#005CA9","#FFFFFF"],"Kairat Almaty":["KAI","#FFF200","#000000"],
+"Kauno Zalgiris":["KZA","#009A44","#FFFFFF"],"KuPS Kuopio":["KUP","#FFF200","#000000"],
+"Lincoln Red Imps":["LIN","#E30613","#FFFFFF"],"Mjällby AIF":["MJA","#FFF200","#000000"],
+"Pafos":["PAF","#005CA9","#FFFFFF"],"Panathinaikos":["PAO","#009A44","#FFFFFF"],
+"Red Star Belgrade":["CZV","#E30613","#FFFFFF"],"Riga FC":["RIG","#005CA9","#FFFFFF"],"Riga":["RIG","#005CA9","#FFFFFF"],
+"SK Brann":["BRN","#E30613","#FFFFFF"],"Sint-Truidense":["STV","#FFF200","#005CA9"],"Sint-Truiden":["STV","#FFF200","#005CA9"],
+"Trabzonspor":["TRA","#7A1226","#5EB2E4"],"Universitatea Craiova":["UCV","#005CA9","#FFFFFF"],
+"Portugal":["POR","#E30613","#009A44"],"Espanha":["ESP","#C60B1E","#FFC400"],"França":["FRA","#002654","#FFFFFF"],
+"Alemanha":["GER","#FFFFFF","#000000"],"Holanda":["NED","#F26522","#FFFFFF"],"Bélgica":["BEL","#E30613","#000000"],
+"Itália":["ITA","#0064AA","#FFFFFF"],"Inglaterra":["ENG","#FFFFFF","#002B5C"],"Croácia":["CRO","#E30613","#FFFFFF"],
+"Dinamarca":["DEN","#C8102E","#FFFFFF"],"Noruega":["NOR","#BA0C2F","#00205B"],"Gales":["WAL","#E30613","#009A44"],
+"Grécia":["ELL","#005CA9","#FFFFFF"],"Sérvia":["SRB","#C6363C","#0C4076"],"Tchéquia":["CZE","#E30613","#11457E"],
+"Türkiye":["TUR","#E30A17","#FFFFFF"],"Hungria":["HUN","#E30613","#009A44"],"Irlanda":["IRL","#009A44","#FFFFFF"],
+"Irlanda do Norte":["NIR","#009A44","#005CA9"],"Israel":["ISR","#005CA9","#FFFFFF"],"Áustria":["AUT","#ED2939","#FFFFFF"],
+"Ucrânia":["UKR","#005BBB","#FFD500"],"Geórgia":["GEO","#FFFFFF","#E30613"],"Kosovo":["KOS","#005CA9","#FFD100"],
+"Bósnia":["BIH","#002B5C","#FFD100"],"Romênia":["ROU","#FFD100","#002B7F"],"Polônia":["POL","#FFFFFF","#DC143C"],
+"Suécia":["SWE","#FFCD00","#006AA7"],"Brasil":["BRA","#FFDF00","#009C3B"],"Argentina":["ARG","#75AADB","#FFFFFF"],
+"Uruguai":["URU","#5CBFEB","#FFFFFF"],"Paraguai":["PAR","#E30613","#FFFFFF"],"Japão":["JPN","#002B5C","#FFFFFF"],
+"Coreia do Sul":["KOR","#E30613","#002B5C"],"Arábia Saudita":["KSA","#006C35","#FFFFFF"],"Catar":["QAT","#8A1538","#FFFFFF"],
+"Uzbequistão":["UZB","#0099B5","#1EB53A"],"Jordânia":["JOR","#E30613","#FFFFFF"],"Austrália":["AUS","#FFCD00","#00843D"],
+"Iraque":["IRQ","#009A44","#FFFFFF"],"Irã":["IRN","#FFFFFF","#009A44"],"Emirados":["UAE","#FFFFFF","#E30613"],
+"Síria":["SYR","#E30613","#FFFFFF"],"China":["CHN","#DE2910","#FFDE00"],"Bahrein":["BHR","#CE1126","#FFFFFF"],
+"Singapura":["SGP","#EF3340","#FFFFFF"],"Rússia":["RUS","#E30613","#005CA9"],"Venezuela":["VEN","#7A1226","#FFD100"],
+"Celtics":["BOS","#007A33","#FFFFFF"],"76ers":["PHI","#006BB6","#ED174C"],"Heat":["MIA","#98002E","#F9A01B"],
+"Hawks":["ATL","#E03A3E","#FFC72C"],"Pistons":["DET","#C8102E","#1D42BA"],"Magic":["ORL","#0077C0","#000000"],
+"Knicks":["NYK","#F58426","#006BB6"],"Cavaliers":["CLE","#860038","#FDBB30"],"Pacers":["IND","#002D62","#FDBB30"],
+"Bulls":["CHI","#CE1148","#000000"],"Hornets":["CHA","#1D1160","#00788C"],"Raptors":["TOR","#CE1148","#000000"],
+"Nets":["BKN","#000000","#FFFFFF"],"Wizards":["WAS","#002B5C","#E31837"],"Bucks":["MIL","#00471B","#EEE1C6"],
+"Spurs":["SAS","#000000","#C4CED4"],"Lakers":["LAL","#552583","#FDB927"],"Rockets":["HOU","#CE1148","#000000"],
+"Grizzlies":["MEM","#5D76A9","#12173F"],"Timberwolves":["MIN","#0C2340","#78BE20"],"Mavericks":["DAL","#00538C","#B8C4CA"],
+"Nuggets":["DEN","#0E2240","#FEC524"],"Trail Blazers":["POR","#E03A3E","#000000"],"Thunder":["OKC","#007AC1","#EF3B24"],
+"Warriors":["GSW","#1D428A","#FFC72C"],"Suns":["PHX","#1D1160","#E56020"],"Jazz":["UTA","#002B5C","#F9A01B"],
+"Pelicans":["NOP","#0C2340","#C8102E"],"Clippers":["LAC","#C8102E","#1D428A"],"Kings":["SAC","#5A2D81","#63727A"],
+/* equipas das copas 2026/27 */
+"Wimborne":["WIM","#FFFFFF","#000000"],"Wycombe":["WYC","#005CA9","#5EB2E4"],"MK Dons":["MKD","#FFFFFF","#000000"],
+"Chesterfield":["CHE","#005CA9","#FFFFFF"],"Cheltenham":["CTN","#E30613","#FFFFFF"],"Exeter":["EXE","#E30613","#FFFFFF"],
+"Stevenage":["STE","#E30613","#FFFFFF"],"Grimsby":["GRI","#000000","#FFFFFF"],"Oldham":["OLD","#005CA9","#FFFFFF"],
+"Colchester":["COL","#005CA9","#FFFFFF"],"Mansfield":["MAN","#FFD100","#005CA9"],"Port Vale":["PVL","#FFFFFF","#000000"],
+"Leyton Orient":["LEY","#E30613","#FFFFFF"],"Reading":["REA","#005CA9","#FFFFFF"],"Stockport":["STO","#005CA9","#FFFFFF"],
+"Rochdale":["ROC","#005CA9","#FFFFFF"],"Newport":["NEW","#FFD100","#000000"],"Rotherham":["ROT","#E30613","#FFFFFF"],
+"Bristol Rovers":["BRR","#005CA9","#FFFFFF"],"Shrewsbury":["SHR","#005CA9","#FFD100"],"Burton":["BUR","#FFD100","#000000"],
+"Wigan":["WIG","#005CA9","#FFFFFF"],"Barnsley":["BAR","#E30613","#FFFFFF"],"York":["YOR","#E30613","#FFFFFF"],
+"Carlisle":["CAR","#005CA9","#FFFFFF"],"Dover":["DOV","#FFFFFF","#000000"],"Leicester":["LEI","#003DA5","#FFFFFF"],
+"Barrow":["BRW","#005CA9","#FFFFFF"],"Kidderminster":["KID","#E30613","#FFFFFF"],"Salisbury":["SAL","#FFFFFF","#000000"],
+"Blackpool":["BLP","#F26522","#FFFFFF"],"Fylde":["FYL","#FFFFFF","#005CA9"],"Luton":["LUT","#F26522","#002B5C"],
+"Crewe":["CRE","#E30613","#FFFFFF"],"Plymouth":["PLY","#009A44","#FFFFFF"],"Plymouth Parkway":["PPW","#FFD100","#005CA9"],
+"Barnet":["BNT","#F26522","#000000"],"Guiseley":["GUI","#005CA9","#FFFFFF"],"Notts County":["NOT","#000000","#FFFFFF"],
+"Blackburn":["BLB","#005CA9","#FFFFFF"],
+"Europa":["EUR","#005CA9","#FFFFFF"],"Zamora":["ZAM","#E30613","#FFFFFF"],"Zaragoza":["ZAR","#FFFFFF","#005CA9"],
+"Cartagena":["CTG","#000000","#FFFFFF"],"Antequera":["ANT","#009A44","#FFFFFF"],"Castellón":["CAS","#FFFFFF","#000000"],
+"Albacete":["ALB","#FFFFFF","#000000"],"Girona":["GIR","#E30613","#FFFFFF"],"Reus":["REU","#E30613","#000000"],
+"Arosa":["ARO","#E30613","#FFFFFF"],"Mirandés":["MIR","#E30613","#FFFFFF"],"Rayo Majadahonda":["MAJ","#005CA9","#FFFFFF"],
+"Sant Andreu":["SAN","#FFD100","#E30613"],"Cádiz":["CAD","#FFD100","#005CA9"],"Sporting Gijón":["SPG","#E30613","#FFFFFF"],
+"Andorra":["AND","#005CA9","#FFD100"],"Tenerife":["TEN","#FFFFFF","#005CA9"],"Granada":["GRA","#E30613","#FFFFFF"],
+"Real Ávila":["AVI","#E30613","#FFFFFF"],
+"Holstein Kiel":["KIE","#005CA9","#E30613"],"Dynamo Dresden":["DRE","#FFD100","#000000"],"Hertha":["BSC","#005CA9","#FFFFFF"],
+"Darmstadt":["DAR","#005CA9","#FFFFFF"],"Kaiserslautern":["FCK","#E30613","#FFFFFF"],"Bochum":["BOC","#005CA9","#FFFFFF"],
+"Milizac":["MIL","#E30613","#FFFFFF"],"Castanet":["CAS","#005CA9","#FFFFFF"],"Sablé":["SAB","#000000","#FFFFFF"],
+"Riviera":["RIV","#005CA9","#FFFFFF"],"Oberlauterbach":["OBE","#009A44","#FFFFFF"],"Nancy":["NAN","#E30613","#FFFFFF"],
+"Reipertswiller":["REI","#005CA9","#FFFFFF"],"Bayonne":["BAY","#005CA9","#FFFFFF"],"Sochaux":["SOC","#FFD100","#005CA9"],
+"Versailles":["VER","#005CA9","#FFFFFF"],"Clermont":["CLF","#E30613","#005CA9"],"Red Star":["RED","#009A44","#FFFFFF"],
+"Nîmes":["NIM","#E30613","#FFFFFF"],"Montpellier":["MTP","#005CA9","#F26522"],"Endoume":["END","#005CA9","#FFFFFF"],
+"Concarneau":["CON","#005CA9","#FFFFFF"],"Les Ulis":["ULI","#FFD100","#000000"],"Chambly":["CHA","#000000","#FFFFFF"],
+"Thaon":["THA","#005CA9","#FFFFFF"],"Saint-Pryvé":["STP","#005CA9","#FFFFFF"],"Anglet":["ANG","#E30613","#FFFFFF"],
+"Annecy":["ANN","#E30613","#FFFFFF"],"Reims":["REI","#E30613","#FFFFFF"],"Besançon":["BES","#005CA9","#FFFFFF"],
+"Saint-Étienne":["ASSE","#009A44","#FFFFFF"],
+"Al-Ahli":["AHL","#009A44","#FFFFFF"],"Auckland FC":["AUC","#005CA9","#000000"],
+"Mamelodi Sundowns":["SUN","#FFD100","#009A44"],"Toluca":["TOL","#E30613","#FFFFFF"],
+"Jacuipense":["JAC","#009A44","#FFFFFF"],"Fortaleza":["FOR","#005CA9","#E30613"],"Confiança":["CON","#005CA9","#FFFFFF"]
+};
+function escudoDe(nome){
+ if(ESCUDOS[nome])return ESCUDOS[nome];
+ var limpo=String(nome||"").normalize("NFD").replace(/[̀-ͯ]/g,"")
+  .replace(/\b(FC|CF|SC|AC|AS|CD|RCD|UD|NK|SK|FK|Club|de|do|da|the)\b/gi," ")
+  .replace(/[^A-Za-z0-9 ]/g," ").trim().split(/\s+/).filter(Boolean);
+ var ini=limpo.length>1?limpo.slice(0,3).map(function(p){return p[0]}).join(""):(limpo[0]||"?").slice(0,3);
+ return [ini.toUpperCase(),"#1A2F48","#FFFFFF"]}
+function _lum(hex){var n=parseInt(hex.slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;
+ return (0.299*r+0.587*g+0.114*b)/255}
+var _crestId=0;
+function crest(nome,cls){
+ var e=escudoDe(nome),ini=e[0],bg=e[1],faixa=e[2],tx=_lum(bg)>0.62?"#10214f":"#ffffff";
+ var id="cr"+(++_crestId);
+ return '<svg class="crest '+(cls||"")+'" viewBox="0 0 40 44" role="img" aria-label="Escudo-monograma '+nome+'" focusable="false">'
+ +'<defs><clipPath id="'+id+'"><path d="M20 2 L36 6 V22 C36 32 29 39 20 42 C11 39 4 32 4 22 V6 Z"/></clipPath></defs>'
+ +'<g clip-path="url(#'+id+')"><rect width="40" height="44" fill="'+bg+'"/>'
+ +'<path d="M-6 34 L46 2 L46 14 L-6 46 Z" fill="'+faixa+'" opacity="0.92"/></g>'
+ +'<path d="M20 2 L36 6 V22 C36 32 29 39 20 42 C11 39 4 32 4 22 V6 Z" fill="none" stroke="rgba(16,33,79,.35)" stroke-width="1.6"/>'
+ +'<text x="20" y="27" text-anchor="middle" font-family="Montserrat,system-ui,sans-serif" font-size="'+(ini.length>2?10.5:12.5)+'" font-weight="800" fill="'+tx+'" stroke="'+(tx==="#ffffff"?"rgba(0,0,0,.35)":"rgba(255,255,255,.45)")+'" stroke-width="0.6" paint-order="stroke">'+ini+'</text></svg>'}
+window.crest=crest;
+
 var R2=[["AEK","Real Madrid",2,3],["Fenerbahçe","Liverpool",3,2],["Dortmund","Betis",2,1],["Porto","Napoli",4,1],["PSV","Brugge",1,2],["Leipzig","Man. City",2,3],["Lens","Como",1,9],["Slavia","Arsenal",1,2],["Viking","Sabah",4,1]];
 var PL=[["Arsenal",11,5,1,38],["Man. City",10,4,3,34],["Brighton",10,3,4,33],["Liverpool",8,6,3,30],["Aston Villa",7,7,3,28],["Leeds",7,6,4,27],["Brentford",6,8,3,26],["Chelsea",8,2,7,26],["Hull City",6,7,4,25],["Newcastle",7,4,6,25],["Tottenham",6,5,6,23],["Bournemouth",6,5,6,23],["Nott. Forest",4,6,7,18],["Everton",4,6,7,18],["Sunderland",4,5,8,17],["Coventry",5,1,11,16],["Man. United",3,5,9,14],["Fulham",2,7,8,13],["Ipswich",3,4,10,13],["Crystal Palace",3,4,10,13]];
 var LL=[["Barcelona",17,0,1,51],["Real Madrid",14,1,3,43],["Atlético",12,2,4,38],["Betis",9,4,4,31],["Sevilla",8,5,4,29],["Athletic",7,6,4,27],["Villarreal",8,3,6,27],["Real Sociedad",8,1,9,25],["Alavés",6,6,5,24],["Espanyol",5,6,6,21],["Rayo",6,3,8,21],["Racing",6,3,8,21],["Deportivo",4,7,6,19],["Osasuna",5,4,8,19],["Valencia",4,5,8,17],["Getafe",4,4,9,16],["Celta",2,8,7,14],["Levante",2,7,8,13],["Elche",2,6,9,12],["Málaga",0,5,12,5]];
@@ -565,10 +880,10 @@ var BL=[["Leverkusen",10,1,3,31],["Freiburg",9,3,2,30],["Dortmund",9,3,2,30],["B
 var L1=[["PSG",11,2,1,35],["Marseille",9,0,5,27],["Paris FC",7,3,4,24],["Lyon",7,2,5,23],["Monaco",6,5,3,23],["Rennes",7,2,5,23],["Lille",6,4,4,22],["Lorient",6,4,4,22],["Brest",6,3,5,21],["Lens",6,2,6,20],["Nice",6,2,6,20],["Toulouse",4,6,4,18],["Le Mans",3,6,5,15],["Troyes",4,2,8,14],["Strasbourg",4,1,9,13],["Auxerre",3,4,7,13],["Angers",3,2,9,11],["Le Havre",2,2,10,8]];
 var C=[{n:"Champions",cl:1,slug:"uefa.champions"},{n:"Europa League",slug:"uefa.europa"},{n:"Conference",slug:"uefa.europa.conf"},{n:"Libertadores"},{n:"Sul-Americana"},{n:"Brasileirão",slug:"bra.1"},{n:"Premier League",t:PL,z:3,slug:"eng.1"},{n:"La Liga",t:LL,z:3,slug:"esp.1"},{n:"Serie A",t:SA,z:3,slug:"ita.1"},{n:"Bundesliga",t:BL,z:2,slug:"ger.1"},{n:"Ligue 1",t:L1,z:2,slug:"fra.1"},{n:"Eredivisie",slug:"ned.1"},{n:"Liga Portugal",slug:"por.1"},{n:"Mercado",h:mercadoH},{n:"Blog",h:blogH}];
 var cupE="Chaveamento, jogos e resultados desta copa chegam aqui quando o script de coleta estiver ligado a ela.";
-C.splice(11,0,{n:"Copa da Inglaterra",e:cupE},{n:"Carabao Cup",e:cupE},{n:"Copa do Brasil",e:cupE},{n:"Coppa Italia",e:cupE},{n:"Copa da Alemanha",e:cupE},{n:"Copa del Rey",e:cupE},{n:"Copa da França",e:cupE},{n:"Taça de Portugal",e:cupE},{n:"Supercopas",e:"Community Shield, Supercopa da Espanha, Supercoppa Italiana, Supercopa da Alemanha, Troféu dos Campeões e Supercopa do Brasil entram aqui."});
-var GRUPO={"Brasileirão":"ligas","Premier League":"ligas","La Liga":"ligas","Serie A":"ligas","Bundesliga":"ligas","Ligue 1":"ligas","Eredivisie":"ligas","Liga Portugal":"ligas","Copa da Inglaterra":"copas","Carabao Cup":"copas","Copa do Brasil":"copas","Coppa Italia":"copas","Copa da Alemanha":"copas","Copa del Rey":"copas","Copa da França":"copas","Taça de Portugal":"copas","Supercopas":"copas","Mercado":"mercado","Blog":"blog"};C.forEach(function(x){x.g=GRUPO[x.n]||"continentais"});
+C.splice(11,0,{n:"Copa da Inglaterra",e:cupE},{n:"Carabao Cup",e:cupE},{n:"Copa do Brasil",e:cupE},{n:"Coppa Italia",e:cupE},{n:"Copa da Alemanha",e:cupE},{n:"Copa del Rey",e:cupE},{n:"Copa da França",e:cupE},{n:"Taça de Portugal",e:cupE},{n:"Intercontinental",e:cupE},{n:"Supercopas",e:"Community Shield, Supercopa da Espanha, Supercoppa Italiana, Supercopa da Alemanha, Troféu dos Campeões e Supercopa do Brasil entram aqui."});
+var GRUPO={"Brasileirão":"ligas","Premier League":"ligas","La Liga":"ligas","Serie A":"ligas","Bundesliga":"ligas","Ligue 1":"ligas","Eredivisie":"ligas","Liga Portugal":"ligas","Copa da Inglaterra":"copas","Carabao Cup":"copas","Copa do Brasil":"copas","Coppa Italia":"copas","Copa da Alemanha":"copas","Copa del Rey":"copas","Copa da França":"copas","Taça de Portugal":"copas","Intercontinental":"copas","Supercopas":"copas","Mercado":"mercado","Blog":"blog"};C.forEach(function(x){x.g=GRUPO[x.n]||"continentais"});
 var BR=[["Flamengo",24,10,4,82],["Palmeiras",21,12,5,75],["Cruzeiro",22,6,10,72],["Fluminense",18,9,11,63],["Bahia",16,12,10,60],["Athletico-PR",16,10,12,58],["Santos",15,11,12,56],["Bragantino",15,8,15,53],["Vasco",15,8,15,53],["Atlético-MG",14,10,14,52],["São Paulo",13,10,15,49],["Coritiba",12,11,15,47],["Corinthians",12,11,15,47],["Vitória",12,8,18,44],["Mirassol",11,11,16,44],["Grêmio",11,11,16,44],["Botafogo",11,10,17,43],["Internacional",10,11,17,41],["Remo",7,11,20,32],["Chapecoense",5,10,23,25]];
-function setH(nome,fn){var i=C.findIndex(function(x){return x.n===nome});if(i>=0)C[i].h=fn}setH("Europa League",elH);setH("Carabao Cup",carabaoH);setH("Copa do Brasil",cdbH);setH("Coppa Italia",coppaH);setH("Taça de Portugal",tacaH);setH("Supercopas",superH);setH("Libertadores",libH);setH("Sul-Americana",sulH);setH("Brasileirão",brH);
+function setH(nome,fn){var i=C.findIndex(function(x){return x.n===nome});if(i>=0)C[i].h=fn}setH("Europa League",elH);setH("Carabao Cup",carabaoH);setH("Copa do Brasil",cdbH);setH("Coppa Italia",coppaH);setH("Taça de Portugal",tacaH);setH("Supercopas",superH);setH("Copa da Inglaterra",faH);setH("Copa del Rey",reyH);setH("Copa da Alemanha",dfbH);setH("Copa da França",franceH);setH("Intercontinental",interH);setH("Libertadores",libH);setH("Sul-Americana",sulH);setH("Brasileirão",brH);
 var NE=[["Celtics",23,8],["76ers",20,11],["Heat",20,11],["Hawks",18,12],["Pistons",18,13],["Magic",16,14],["Knicks",15,16],["Cavaliers",14,17],["Pacers",14,17],["Bulls",13,18],["Hornets",12,18],["Raptors",12,19],["Nets",12,19],["Wizards",12,20],["Bucks",5,27]];
 var NW=[["Spurs",27,6],["Lakers",23,8],["Rockets",22,8],["Grizzlies",22,11],["Timberwolves",21,11],["Mavericks",19,11],["Nuggets",17,12],["Trail Blazers",17,14],["Thunder",17,14],["Warriors",15,16],["Suns",15,16],["Jazz",8,24],["Pelicans",8,25],["Clippers",6,24],["Kings",4,25]];
 function nbaT(t){return t.map(function(r,k){var g=r[1]+r[2],d=k*40,c=k<6?" z1":"";return '<button class="row'+c+'" type="button"><div class="rg"><span class="p">'+(k+1)+'</span><span class="n">'+r[0]+'</span><div class="sb">'+seg("--w",r[1]/g*100,d)+seg("--l",r[2]/g*100,d+40)+'</div><span class="num cu" data-v="'+r[1]+'">'+r[1]+'</span></div><div class="det">'+r[1]+'V '+r[2]+'D · aproveitamento de '+Math.round(r[1]/g*100)+'%</div></button>'}).join("")}
@@ -592,27 +907,116 @@ var BF=[["Remo x Corinthians","O Corinthians (44) se salva com um empate."],["Gr
 function sulH(){return '<h2>Sul-Americana 2026</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Boca Juniors, tricampeão</div><p>O Boca venceu o Atlético-MG por 2 a 0 na final, sábado (21/11), em Barranquilla, com gols de Ascacíbar e Merentiel. É o terceiro título do clube na competição, que o torna o maior campeão da Sul-Americana. O Brasil chegou ao sexto vice seguido, e o Galo perdeu a terceira final continental em sequência.</p></div><h2 style="font-size:20px;margin-top:22px">Final</h2>'+res([["Boca Juniors","Atlético-MG",2,0]])+'<p class="hint">O Boca passou pelo Vasco na semifinal: perdeu por 1 a 0 na Bombonera e venceu por 3 a 1 no Maracanã.</p>'}
 function libH(){return '<h2>Libertadores 2026</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Palmeiras, tetracampeão da América</div><p>O Palmeiras venceu o Estudiantes por 1 a 0 na final, sábado (28/11), no Estádio Centenário, em Montevidéu, com gol do paraguaio Ramón Sosa no início do segundo tempo. O goleiro Carlos Miguel fez a defesa decisiva para segurar o placar. É o quarto título do clube (1999, 2020, 2021 e 2026), que iguala o Flamengo como o brasileiro com mais Libertadores. O Brasil chega a 26 títulos, a maior marca entre os países.</p></div><h2 style="font-size:20px;margin-top:22px">Final</h2>'+res([["Palmeiras","Estudiantes",1,0]])+'<h2 style="font-size:20px;margin-top:22px">O caminho</h2><div class="m"><div class="mt"><span>Palmeiras</span></div><p class="hint" style="margin:6px 0 0">Oitavas: Cerro Porteño (2-1 no agregado). Quartas: LDU, nos pênaltis (4-3, depois de 3-3 no agregado). Semifinal: Fluminense, nos pênaltis.</p></div><div class="m"><div class="mt"><span>Estudiantes</span></div><p class="hint" style="margin:6px 0 0">Oitavas: Universidad Católica (4-1). Quartas: Corinthians (2-1). Semifinal: Flamengo, o atual campeão, nos pênaltis.</p></div><p class="hint">O título do Palmeiras elevou para sete as vagas do Brasileirão na Libertadores de 2027.</p>'}
 function elH(){return '<h2>Europa League</h2><div class="m post" style="border-color:var(--ac)"><span class="bd cf">Rodada 6</span><div class="t">Juventus assume a liderança e o Bournemouth cai</div><p>Com 5 a 1 no Hapoel Beer-Sheva, a Juventus foi a 16 pontos e lidera a fase de liga, um à frente de Leverkusen, Benfica e Bournemouth. O Bournemouth perdeu pela primeira vez na competição, por 3 a 2 para o Viktoria Plzeň, que já tinha goleado o Benfica na rodada anterior. Juventus, Leverkusen, Benfica, Ferencváros e N.E.C. também garantiram vaga no mata-mata.</p></div><h2 style="font-size:20px;margin-top:22px">Quinta, 10/12</h2><p class="hint">As 18 partidas da rodada.</p>'+res([["Milan","Sunderland",3,0],["Bournemouth","Viktoria Plzeň",2,3],["Benfica","OFI Creta",6,1],["Hapoel Beer-Sheva","Juventus",1,5],["Jagiellonia","Crystal Palace",2,2],["Omonia","Celtic",2,3],["AZ Alkmaar","Sturm Graz",1,0],["Ararat-Armenia","N.E.C.",2,3],["Lech Poznań","Ferencváros",2,1],["Levski","Lillestrøm",3,3],["Marseille","Celta",1,1],["Rennes","Dinamo Zagreb",2,1],["Celje","Olympiacos",1,1],["Anderlecht","Hoffenheim",1,4],["Leverkusen","Beşiktaş",4,0],["Salzburg","Sparta Praga",1,0],["Real Sociedad","Torreense",3,2],["Lyon","Union SG",2,2]])+'<h2 style="font-size:20px;margin-top:22px">Rodada 5, quinta 26/11</h2>'+res([["Celta","Bournemouth",1,2],["Viktoria Plzeň","Benfica",4,0],["Olympiacos","Milan",2,4],["Dinamo Zagreb","Leverkusen",0,2],["Beşiktaş","Hapoel Beer-Sheva",2,1],["Salzburg","Ararat-Armenia",2,0],["Marseille","Levski",1,0],["Union SG","Lech Poznań",2,2],["Sparta Praga","AZ Alkmaar",2,4],["Crystal Palace","Real Sociedad",2,1],["Torreense","Celtic",1,2]])}
-function superH(){return '<h2>Supercopas</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Lazio vence a Supercoppa Italiana</div><p>A Lazio bateu a Inter por 2 a 1 na final, terça (22/12), em San Siro, com dois gols de Gustav Isaksen, aos 29 e aos 56 minutos. Djed Spence descontou aos 76, e Christos Mandas segurou o resultado no fim. É a sexta Supercoppa da Lazio e o primeiro troféu do clube desde 2019. Quatro dias antes, a Lazio tinha feito 6 a 2 no Frosinone e segue líder invicta da Serie A, com 42 pontos em 16 jogos, cinco à frente da Inter.</p></div><h2 style="font-size:20px;margin-top:22px">Final (22/12)</h2>'+res([["Inter","Lazio",1,2]])+'<p class="hint">As outras supercopas (Community Shield, Supercopa da Espanha, Supercopa da Alemanha, Troféu dos Campeões e Supercopa do Brasil) entram aqui quando forem jogadas ou coletadas.</p>'}
-function carabaoH(){return '<h2>Carabao Cup</h2><p class="hint">Quartas de final, de 15 a 17/12. Semifinais em dois jogos: Man. City x Everton e Liverpool x Crystal Palace, idas na semana de 11/01 e voltas na de 01/02. Final em Wembley, 21/03/2027.</p>'+res([["Man. City","Bradford City",5,0],["Crystal Palace","Sunderland",1,0],["Liverpool","Bournemouth",4,2],["Fleetwood Town","Everton",0,4]])}
-function tacaH(){return '<h2>Taça de Portugal</h2><p class="hint">Oitavos de final (5ª eliminatória), 16 e 17/12. Os jogos restantes desta fase estão marcados para 31/12.</p>'+res([["Sporting","Atlético CP",7,1],["União de Leiria","Porto",0,2],["Benfica","Tondela",3,1],["Vianense","Mafra",0,0]])+'<p class="hint">O Mafra eliminou o Vianense nos pênaltis, por 5 a 3.</p>'}
+function superH(){return '<h2>Supercopas</h2><p class="hint">As supercopas da época 2026/27: quatro já decididas, duas marcadas para janeiro e fevereiro. Atualizado a 29/12/2026.</p>'
++'<div class="m post" style="border-color:var(--ac)"><span class="bd of">Supercoppa Italiana · campeão</span><div class="t">Lazio vence a Supercoppa Italiana</div><p>A Lazio bateu a Inter por 2 a 1 na final, terça (22/12), em San Siro, com dois gols de Gustav Isaksen, aos 29 e aos 56 minutos. Djed Spence descontou aos 76, e Christos Mandas segurou o resultado no fim. É a sexta Supercoppa da Lazio e o primeiro troféu do clube desde 2019.</p></div>'
++res([["Inter","Lazio",1,2]])
++'<div class="sec"><h2>Já decididas</h2><small>agosto/2026</small></div>'
++res([["Arsenal","Man. City",3,0],["Dortmund","Bayern",1,2],["Lens","PSG",1,0]])
++'<p class="hint"><b>Community Shield:</b> Arsenal campeão, 3–0 ao Man. City a 16/08, no Principality Stadium, Cardiff. <b>DFL-Supercup:</b> Bayern campeão, 2–1 em Dortmund a 22/08 — o Bayern tinha ganho liga e taça, o Dortmund entrou como vice da Bundesliga. <b>Trophée des Champions:</b> Lens campeão, 1–0 ao PSG a 16/08, em Bollaert-Delelis.</p>'
++'<div class="sec"><h2>Marcadas</h2><small>janeiro–fevereiro/2027</small></div><div class="bracket">'
++'<div class="tie"><small>Supercopa do Brasil · 24/01/2027 · 19h00 Lisboa · Mané Garrincha</small><b>Flamengo x Palmeiras</b> — jogo único, penáltis se empatar</div>'
++'<div class="tie"><small>Supercopa de España · meia 1 · 02/02/2027 · 19h00 Lisboa · Istambul</small><b>Barcelona x Atlético</b></div>'
++'<div class="tie"><small>Supercopa de España · meia 2 · 03/02/2027 · 19h00 Lisboa · Istambul</small><b>Real Sociedad x Real Madrid</b></div>'
++'<div class="tie"><small>Supercopa de España · final · 06/02/2027 · 19h00 Lisboa · RAMS Park</small><b>Vencedores das meias</b></div></div>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa/a/cbf-divulga-documentos-da-supercopa-rei-2027-flamengo-e-palmeiras-se-enfrentam-em-24-de-janeiro" target="_blank" rel="noopener">CBF</a>, <a href="https://ohmyfootball.com/news/3886/supercopa-de-espana-2027-dates-venues-and-kick-off-times" target="_blank" rel="noopener">Oh My Football</a>, <a href="https://fcbayern.com/en/news/matchreports/2026/08/match-report-franz-beckenbauer-supercup-borussia-dortmund-v-fc-bayern-220826" target="_blank" rel="noopener">FC Bayern</a>, <a href="https://futebolmundial.com.br/inglaterra/campeonatos/community-shield/" target="_blank" rel="noopener">Futebol Mundial</a> e <a href="https://guriball.com/super-cups/" target="_blank" rel="noopener">Guriball</a>.</p>'}
+function carabaoH(){return '<h2>Carabao Cup 2026/27</h2><p class="hint">Quartas de final jogadas de 15 a 17/12. Semifinais em dois jogos, datas confirmadas pela EFL a 22/12.</p>'
++'<div class="sec"><h2>Semifinais</h2><small>ida e volta · 20h00 Lisboa</small></div><div class="bracket">'
++'<div class="tie"><small>Ida · 12/01/2027 · Hill Dickinson Stadium</small><b>Everton x Man. City</b></div>'
++'<div class="tie"><small>Ida · 13/01/2027 · Anfield</small><b>Liverpool x Crystal Palace</b></div>'
++'<div class="tie"><small>Volta · 03/02/2027 · Selhurst Park</small><b>Crystal Palace x Liverpool</b></div>'
++'<div class="tie"><small>Volta · 04/02/2027 · Etihad</small><b>Man. City x Everton</b></div></div>'
++'<div class="sec"><h2>Quartas de final</h2><small>15–17/12/2026</small></div>'
++res([["Man. City","Bradford City",5,0],["Crystal Palace","Sunderland",1,0],["Liverpool","Bournemouth",4,2],["Fleetwood Town","Everton",0,4]])
++'<p class="hint"><b>Final: domingo, 21/03/2027, Wembley</b> (hora por confirmar).</p>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace" target="_blank" rel="noopener">Sky Sports</a>, <a href="https://bbcfootball.co.uk/carabao-cup-semi-final-dates-tv-channels/" target="_blank" rel="noopener">BBC Football</a> e <a href="https://www.vavel.com/en/football/2026/12/17/1284277-cherki-stars-as-heavyweights-reach-carabao-cup-semi-finals.html" target="_blank" rel="noopener">VAVEL</a>.</p>'}
+function tacaH(){return '<h2>Taça de Portugal 2026/27</h2><p class="hint">Oitavos de final (5ª eliminatória) em curso: 5 apurados para os quartos, 3 jogos por disputar. Nenhum jogo entre 18 e 29/12.</p>'
++'<div class="sec"><h2>Oitavos · já jogados</h2><small>16–17/12/2026</small></div>'
++res([["Vianense","Mafra",0,0],["Marítimo","Lusitânia de Lourosa",4,1],["Sporting","Atlético CP",7,1],["União de Leiria","Porto",0,2],["Benfica","Tondela",3,1]])
++'<p class="hint">O Mafra eliminou o Vianense nos penáltis, por 5 a 3.</p>'
++'<div class="sec"><h2>Oitavos · por jogar</h2><small>horas de Lisboa</small></div><div class="bracket">'
++'<div class="tie"><small>31/12/2026 · 11h00</small><b>Felgueiras x Estrela da Amadora</b></div>'
++'<div class="tie"><small>03/01/2027 · 15h30</small><b>Farense x Académica</b></div>'
++'<div class="tie"><small>03/01/2027 · 18h00</small><b>Gil Vicente x Braga</b></div></div>'
++'<div class="sec"><h2>Quartos de final</h2><small>sorteio de 21/12 · previstos 2–4/02/2027</small></div><div class="bracket">'
++'<div class="tie"><b>Sporting x vencedor de Felgueiras/Estrela</b></div>'
++'<div class="tie"><b>Porto x Mafra</b></div>'
++'<div class="tie"><b>Vencedor de Gil Vicente/Braga x Marítimo</b></div>'
++'<div class="tie"><b>Benfica x vencedor de Farense/Académica</b></div></div>'
++'<p class="hint">Dia e hora de cada quarto ainda por confirmar. Meias previstas em jogo único, em campo neutro, a 22–23/05/2027. <b>Final: 30/05/2027, Jamor.</b></p>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://betbrothers.pt/noticias/taca-de-portugal-oitavos-2026-27-horarios-onde-ver/" target="_blank" rel="noopener">BetBrothers PT</a>, <a href="https://www.dazn.com/pt-pt/news/futebol/taca-de-portugal-quando-e-o-sorteio-e-que-clubes-estao-apurados/116puhlk8yyey1hteoat2jrsb6" target="_blank" rel="noopener">DAZN</a> e <a href="https://apostasdesportivas.tv/match-center/futebol/portugal/taca-de-portugal/?amp=1" target="_blank" rel="noopener">ApostasDesportivas.tv</a>.</p>'}
+function faH(){return '<h2>FA Cup 2026/27</h2><p class="hint">A aguardar a 3ª ronda (64 equipas), com a entrada da Premier League e do Championship. Detentor: Man. City.</p>'
++'<div class="sec"><h2>3ª ronda</h2><small>8–11/01/2027 · jogo único</small></div><div class="bracket">'
++'<div class="tie"><small>08/01</small><b>Bradford City x Arsenal</b></div>'
++'<div class="tie"><small>09/01</small><b>Nott. Forest x Liverpool</b></div>'
++'<div class="tie"><small>09/01</small><b>Exeter x Man. City</b></div>'
++'<div class="tie"><small>10/01</small><b>Chelsea x Man. United</b></div>'
++'<div class="tie"><small>10/01</small><b>Coventry x Barrow</b> — o Barrow é o único non-League apurado</div>'
++'<div class="tie"><small>11/01</small><b>Blackburn x Newcastle</b></div></div>'
++'<div class="sec"><h2>2ª ronda</h2><small>4–7/12/2026</small></div>'
++res([["Wimborne","Bradford City",0,2],["Wycombe","MK Dons",0,2],["Chesterfield","Cheltenham",3,1],["Exeter","Stevenage",3,1],["Grimsby","Oldham",3,2],["Colchester","Mansfield",0,1],["Reading","Stockport",2,1],["Rotherham","Bristol Rovers",3,0],["Shrewsbury","Burton",3,2],["Wigan","Barnsley",2,1],["York","Carlisle",6,2],["Dover","Leicester",0,5],["Salisbury","Blackpool",0,3],["Fylde","Luton",2,4],["Plymouth Parkway","Barnet",0,1],["Guiseley","Notts County",2,4]])
++'<p class="hint">Nos penáltis/prolongamento: Port Vale 2–2 Leyton Orient (3–5 pen.), Rochdale 2–3 Newport (prol.), Barrow 3–3 Kidderminster (5–3 pen.), Crewe 3–2 Plymouth (prol.).</p>'
++'<p class="hint">Calendário previsto: 4ª ronda 13/02, 5ª ronda 06/03, quartos 03/04, meias 24/04. <b>Final: 22/05/2027, Wembley.</b></p>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://thefa.com/competitions/thefacup/round-dates" target="_blank" rel="noopener">The FA</a>, <a href="https://www.nbcsports.com/soccer/news/2026-27-fa-cup-schedule-results-third-round-draw-as-premier-league-teams-enter-the-fray" target="_blank" rel="noopener">NBC Sports</a> e <a href="https://sportstats.ru/en/tournaments/fa-cup/results" target="_blank" rel="noopener">SportStats</a>.</p>'}
+function reyH(){return '<h2>Copa del Rey 2026/27</h2><p class="hint">16-avos concluídos (15–17/12); oitavos a jogo único de 5 a 7/01/2027. Detentor: Real Sociedad.</p>'
++'<div class="sec"><h2>Oitavos de final</h2><small>5–7/01/2027 · horas de Lisboa</small></div><div class="bracket">'
++'<div class="tie"><small>05/01 · 20h00</small><b>Rayo Majadahonda x Atlético</b></div>'
++'<div class="tie"><small>06/01 · 15h30</small><b>Antequera x Real Sociedad</b></div>'
++'<div class="tie"><small>06/01 · 17h45 · San Mamés</small><b>Athletic x Deportivo</b></div>'
++'<div class="tie"><small>06/01 · 20h00</small><b>Europa x Real Madrid</b></div>'
++'<div class="tie"><small>07/01 · 18h00</small><b>Castellón x Betis</b></div>'
++'<div class="tie"><small>07/01 · 19h00</small><b>Tenerife x Sevilla</b></div>'
++'<div class="tie"><small>07/01 · 20h00</small><b>Valencia x Alavés</b></div>'
++'<div class="tie"><small>07/01 · 20h00</small><b>Sporting Gijón x Barcelona</b></div></div>'
++'<div class="sec"><h2>16-avos</h2><small>15–17/12/2026</small></div>'
++res([["Europa","Málaga",1,0],["Zamora","Betis",0,3],["Zaragoza","Barcelona",0,3],["Castellón","Albacete",3,1],["Girona","Alavés",0,3],["Reus","Real Sociedad",1,2],["Arosa","Atlético",0,5],["Mirandés","Deportivo",1,2],["Rayo Majadahonda","Osasuna",2,1],["Sant Andreu","Valencia",1,2],["Granada","Athletic",0,6],["Real Ávila","Real Madrid",1,3]])
++'<p class="hint">Nos penáltis/prolongamento: Cartagena 1–1 Sevilla (0–2 pen.), Antequera 1–1 Villarreal (4–2 pen.), Cádiz 2–4 Sporting Gijón (prol.), Andorra 1–1 Tenerife (1–3 pen.). Surpresa: o Villarreal, da La Liga, caiu com o Antequera.</p>'
++'<p class="hint">Previsto: quartos 12–14/01; meias a duas mãos (idas 9–10/02, voltas 2–3/03). <b>Final: 24/04/2027, La Cartuja, Sevilha.</b></p>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://onefootball.com/es/noticias/copa-del-rey-real-madrid-barcelona-y-atletico-ya-estan-en-octavos-todos-los-resultados-de-dieciseisavos-43981223" target="_blank" rel="noopener">OneFootball</a>, <a href="https://www.eurosport.es/futbol/copa-del-rey/2026-2027/dieciseisavos-emparejamientos-rivales-real-madrid-barcelona-atletico-fechas-horarios-donde-ver-tv-online_sto23361514/story.shtml" target="_blank" rel="noopener">Eurosport</a> e <a href="https://www.movistarplus.es/blog/real-avila-real-madrid-que-se-juegan-en-la-copa-del-rey-y-donde-ver-el-partido" target="_blank" rel="noopener">Movistar Plus</a>.</p>'}
+function dfbH(){return '<h2>DFB-Pokal 2026/27</h2><p class="hint">Oitavos concluídos (1–2/12); restam 8 equipas — 6 da Bundesliga e 2 da 2. Bundesliga. Detentor: Bayern.</p>'
++'<div class="sec"><h2>Quartos de final</h2><small>fevereiro/2027 · 19h45 Lisboa</small></div><div class="bracket">'
++'<div class="tie"><small>02/02/2027</small><b>Frankfurt x Friburgo</b></div>'
++'<div class="tie"><small>03/02/2027</small><b>Augsburgo x Bayern</b></div>'
++'<div class="tie"><small>09/02/2027</small><b>Holstein Kiel x Stuttgart</b></div>'
++'<div class="tie"><small>10/02/2027</small><b>Darmstadt x Leipzig</b></div></div>'
++'<div class="sec"><h2>Oitavos</h2><small>1–2/12/2026</small></div>'
++res([["Holstein Kiel","Colónia",5,2],["Stuttgart","Dynamo Dresden",2,1],["Bayern","Hertha",6,1],["Mönchengladbach","Darmstadt",1,2],["Kaiserslautern","Friburgo",1,2],["Frankfurt","Dortmund",5,2],["Bochum","Augsburgo",1,2]])
++'<p class="hint">O jogo da ronda: Leverkusen 4–5 Leipzig, no prolongamento — o Leipzig segue para os quartos e o Leverkusen fica pelo caminho.</p>'
++'<p class="hint">Meias previstas a 20–21/04/2027. <b>Final: 29/05/2027, Olympiastadion, Berlim.</b></p>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://www.dfb.de/news/viertelfinale-zeitgenau-angesetzt-drei-spiele-im-free-tv/" target="_blank" rel="noopener">DFB (quartos)</a>, <a href="https://www.dfb.de/news/fc-bayern-im-viertelfinale-nach-augsburg-kiel-empfaengt-stuttgart/" target="_blank" rel="noopener">DFB (oitavos)</a> e <a href="https://www.wetten.eu/dfb-pokal-wetten/" target="_blank" rel="noopener">Wetten.eu</a>.</p>'}
+function franceH(){return '<h2>Coupe de France 2026/27</h2><p class="hint">32-avos concluídos (18–20/12, com a entrada da Ligue 1); 16-avos de 8 a 10/01/2027. Detentor: Lens.</p>'
++'<div class="sec"><h2>16-avos</h2><small>8–10/01/2027 · sorteio de 20/12</small></div><div class="bracket">'
++'<div class="tie"><small>08/01</small><b>Nîmes x Montpellier</b> · <b>Endoume x Lyon</b></div>'
++'<div class="tie"><small>09/01</small><b>Estrasburgo x Le Havre</b> · <b>Clermont x Le Mans</b> · <b>Brest x Rennes</b> · <b>Concarneau x PSG</b></div>'
++'<div class="tie"><small>10/01</small><b>Les Ulis x Lorient</b> · <b>Chambly x Mónaco</b> · <b>Thaon x Marselha</b></div>'
++'<div class="tie"><small>Quadro completo</small>Saint-Pryvé–Sochaux · Anglet–Annecy · Lens–Auxerre · Bayonne–Nice · Reims–Versailles · Besançon–Saint-Étienne · Lille–Troyes</div></div>'
++'<div class="sec"><h2>32-avos · destaques</h2><small>18–20/12/2026</small></div>'
++res([["Milizac","PSG",0,6],["Castanet","Marselha",0,5],["Sablé","Rennes",0,6],["Riviera","Mónaco",0,6],["Oberlauterbach","Estrasburgo",0,8],["Lens","Reipertswiller",2,0],["Bayonne","Angers",3,0],["Paris FC","Sochaux",2,3],["Nice","Toulouse",3,1],["Versailles","Nantes",3,0]])
++'<p class="hint">Lyon 2–2 Nancy, com o Lyon a passar nos penáltis (4–1). Clermont 6–1 Red Star confirmado a 23/12, após recurso rejeitado. Angers, Paris FC e Nantes foram as equipas da Ligue 1 eliminadas.</p>'
++'<p class="hint">Previsto: oitavos 03/02, quartos 03/03, meias 21/04. <b>Final: 15/05/2027, Stade de France.</b></p>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://www.fff.fr/article/18020-les-16es-sont-tires.html" target="_blank" rel="noopener">FFF</a>, <a href="https://www.psg.fr/content/resultats-des-32es-de-finale-de-coupe-de-france-psg-coupe-de-france-2026-2027" target="_blank" rel="noopener">PSG</a> e <a href="https://sport-minute.com/fr/football/coupe-de-france-2026-2027-16es-de-finale" target="_blank" rel="noopener">Sport Minute</a>.</p>'}
+function interH(){return '<h2>Copa Intercontinental FIFA 2026</h2><div class="m post" style="border-color:var(--ac)"><span class="ph" style="margin:-12px -14px 12px"><span class="ini" aria-hidden="true">PSG</span><img src="img/parc-des-princes.jpg" alt="Parc des Princes, casa do PSG, à noite" loading="lazy"></span><span class="cred" style="margin:0 0 10px">Parc des Princes, 2021 · Foto: Zakarie Faibis · CC BY-SA 4.0</span><span class="bd of">Campeão mundial</span><div class="t">PSG, bicampeão mundial</div><p>Na final de 16/12, no Ahmad Bin Ali, em Al Rayyan, o PSG venceu o Mamelodi Sundowns por 2 a 0, com golos de Ferran Torres (44\') e Quentin Ndjantou (87\').</p></div>'
++'<div class="sec"><h2>O torneio</h2><small>5 jogos · agosto a dezembro</small></div>'
++res([["Al-Ahli","Auckland FC",1,0],["Mamelodi Sundowns","Al-Ahli",2,1],["Palmeiras","Toluca",2,1],["Palmeiras","Mamelodi Sundowns",0,0],["PSG","Mamelodi Sundowns",2,0]])
++'<p class="hint">Playoff África-Ásia-Pacífico a 26/08, em Jeddah; Copa África-Ásia-Pacífico a 19/09, em Pretória; Dérbi das Américas a 09/12 e Copa Challenger a 12/12, em Doha — o Sundowns passou o Palmeiras nos penáltis (4–5) depois do 0–0.</p>'
++'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://www.fifa.com/pt/tournaments/mens/intercontinentalcup/2026" target="_blank" rel="noopener">FIFA</a>, <a href="https://portaldesports.com.br/copa-intercontinental/" target="_blank" rel="noopener">Portal de Sports</a> e <a href="https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA_de_2026" target="_blank" rel="noopener">Wikipédia PT</a>.</p>'}
 function coppaH(){return '<h2>Coppa Italia 2026/27</h2><p class="hint">Chaveamento real até 28/12/2026. Atenção: o título da Lazio em dezembro foi a <b>Supercoppa Italiana</b> (Inter 1–2 Lazio, 22/12) — na Coppa Italia, a Lazio caiu logo na estreia.</p>'
 +'<div class="m post" style="border-color:var(--l)"><span class="bd rm">Lazio eliminada</span><div class="t">Lazio 0–2 Mantova, logo na primeira eliminatória</div><p>Em 16 de agosto, no Olímpico, a Lazio perdeu por 2 a 0 com o Mantova, da Serie B: Ruocco aos 75 minutos e Cajazzo nos descontos, os dois com assistência de Bragantini, que tinha entrado aos 56. A Lazio teve 70% de posse e 21 remates, mas só 3 no alvo. O Mantova caiu depois nos 16-avos, goleado por 5 a 2 pelo Palermo, que por sua vez perdeu nos penáltis com o Bologna nos oitavos.</p></div>'
 +'<div class="sec"><h2>Oitavos de final</h2><small>5 jogados · 3 em janeiro</small></div><div class="bracket">'
-+'<div class="tie"><small>1/12 · Fim</small><b>Inter 1–0 Genoa</b> → Inter nos quartos</div>'
-+'<div class="tie"><small>2/12 · Fim</small><b>Como 0–2 Cremonese</b> → Cremonese nos quartos</div>'
-+'<div class="tie"><small>3/12 · Fim</small><b>Juventus 2–1 Sassuolo</b> → Juventus nos quartos</div>'
-+'<div class="tie"><small>15/12 · Penáltis</small><b>Bologna 1–1 Palermo</b> (Bologna venceu nos penáltis) → Bologna nos quartos</div>'
-+'<div class="tie"><small>16/12 · Penáltis</small><b>Napoli 1–1 Fiorentina</b> (4–5 pen.) → Fiorentina nos quartos</div>'
-+'<div class="tie"><small>12/01/2027 · 20:00 Lisboa</small><b>Roma x Hellas Verona</b></div>'
-+'<div class="tie"><small>13/01/2027 · 20:00 Lisboa</small><b>Milan x Monza</b></div>'
-+'<div class="tie"><small>26/01/2027 · 20:00 Lisboa</small><b>Atalanta x Udinese</b></div></div>'
++'<div class="tie"><small>1/12 · Fim</small><b>'+crest('Inter','sm')+' Inter 1–0 Genoa</b> → Inter nos quartos</div>'
++'<div class="tie"><small>2/12 · Fim</small><b>'+crest('Como','sm')+' Como 0–2 Cremonese</b> → Cremonese nos quartos</div>'
++'<div class="tie"><small>3/12 · Fim</small><b>'+crest('Juventus','sm')+' Juventus 2–1 Sassuolo</b> → Juventus nos quartos</div>'
++'<div class="tie"><small>15/12 · Penáltis</small><b>'+crest('Bologna','sm')+' Bologna 1–1 Palermo</b> (Bologna venceu nos penáltis) → Bologna nos quartos</div>'
++'<div class="tie"><small>16/12 · Penáltis</small><b>'+crest('Napoli','sm')+' Napoli 1–1 Fiorentina</b> (4–5 pen.) → Fiorentina nos quartos</div>'
++'<div class="tie"><small>12/01/2027 · 20:00 Lisboa</small><b>'+crest('Roma','sm')+' Roma x Hellas Verona</b></div>'
++'<div class="tie"><small>13/01/2027 · 20:00 Lisboa</small><b>'+crest('Milan','sm')+' Milan x Monza</b></div>'
++'<div class="tie"><small>26/01/2027 · 20:00 Lisboa</small><b>'+crest('Atalanta','sm')+' Atalanta x Udinese</b></div></div>'
 +'<div class="sec"><h2>Quartos de final</h2><small>3 e 10/02/2027 · jogo único</small></div><div class="bracket">'
-+'<div class="tie"><b>Inter x Bologna</b></div>'
-+'<div class="tie"><b>Cremonese x vencedor de Milan/Monza</b></div>'
-+'<div class="tie"><b>Juventus x vencedor de Roma/Verona</b></div>'
-+'<div class="tie"><b>Fiorentina x vencedor de Atalanta/Udinese</b></div></div>'
++'<div class="tie"><b>'+crest('Inter','sm')+' Inter x Bologna</b></div>'
++'<div class="tie"><b>'+crest('Cremonese','sm')+' Cremonese x vencedor de Milan/Monza</b></div>'
++'<div class="tie"><b>'+crest('Juventus','sm')+' Juventus x vencedor de Roma/Verona</b></div>'
++'<div class="tie"><b>'+crest('Fiorentina','sm')+' Fiorentina x vencedor de Atalanta/Udinese</b></div></div>'
 +'<p class="hint" style="margin-top:14px">Meias-finais a duas mãos em março/abril; final a 19/05/2027, em Roma. Fontes: <a href="https://www.inter.it/en/news/coppa-italia-2026-2027-bracket" target="_blank" rel="noopener">Inter (chaveamento oficial)</a>, <a href="https://matchcalendar.football/pt/competition/coppa-italia/results/" target="_blank" rel="noopener">MatchCalendar</a> e TotalFTBL (Lazio–Mantova), consultadas a 28/12/2026.</p>'}
-function cdbH(){return '<h2>Copa do Brasil 2026</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Palmeiras, pentacampeão</div><p>O Palmeiras venceu o Grêmio por 2 a 1 na final, domingo (6/12), na Arena Mané Garrincha, em Brasília, a primeira decisão em jogo único da história da Copa do Brasil. Flaco López, de pênalti, e Jhon Arias fizeram os gols no primeiro tempo, e o Wallace descontou para o Grêmio. O Vitor Roque foi expulso. É o quinto título do Palmeiras, que iguala Grêmio e Flamengo, atrás só do Cruzeiro, com seis, e fecha 2026 com a dobradinha Libertadores e Copa do Brasil.</p></div><h2 style="font-size:20px;margin-top:22px">Final</h2>'+res([["Grêmio","Palmeiras",1,2]])+'<h2 style="font-size:20px;margin-top:22px">O caminho</h2><div class="m"><div class="mt"><span>Palmeiras</span></div><p class="hint" style="margin:6px 0 0">5ª fase: Jacuipense (7-1 no agregado). Oitavas: Fortaleza (5-3). Quartas: Santos (3-0). Semifinal: Vasco, nos pênaltis (5-4, depois de 2-2 no agregado).</p></div><div class="m"><div class="mt"><span>Grêmio</span></div><p class="hint" style="margin:6px 0 0">5ª fase: Confiança (5-0). Oitavas: Mirassol (2-1). Semifinal: Atlético-MG (3-1 no agregado). Chegou invicto à final.</p></div>'}
+function cdbH(){return '<h2>Copa do Brasil 2026</h2><div class="m post" style="border-color:var(--ac)"><span class="bd of">Campeão</span><div class="t">Palmeiras, pentacampeão</div><p>O Palmeiras venceu o Grêmio por 2 a 1 na final, domingo (6/12), na Arena Mané Garrincha, em Brasília, a primeira decisão em jogo único da história da Copa do Brasil. Flaco López, de pênalti, e Jhon Arias fizeram os gols no primeiro tempo, e o Wallace descontou para o Grêmio. O Vitor Roque foi expulso. É o quinto título do Palmeiras, que iguala Grêmio e Flamengo, atrás só do Cruzeiro, com seis, e fecha 2026 com a dobradinha Libertadores e Copa do Brasil.</p></div><h2 style="font-size:20px;margin-top:22px">Final</h2>'+res([["Grêmio","Palmeiras",1,2]])+'<div class="sec"><h2>Semifinais</h2><small>agregado</small></div>'+res([["Palmeiras","Vasco",1,0],["Vasco","Palmeiras",2,1],["Grêmio","Atlético-MG",2,0],["Atlético-MG","Grêmio",1,1]])+'<p class="hint">Palmeiras–Vasco: 2–2 no agregado, Palmeiras 5–4 nos penáltis. Grêmio–Atlético-MG: 3–1 no agregado.</p><div class="sec"><h2>Quartas de final</h2><small>ida e volta</small></div>'+res([["Cruzeiro","Atlético-MG",1,1],["Atlético-MG","Cruzeiro",2,1],["Palmeiras","Santos",3,0],["Santos","Palmeiras",0,0],["Vasco","Vitória",1,0],["Vitória","Vasco",0,2],["Internacional","Grêmio",0,0],["Grêmio","Internacional",3,1]])+'<h2 style="font-size:20px;margin-top:22px">O caminho</h2><div class="m"><div class="mt"><span>Palmeiras</span></div><p class="hint" style="margin:6px 0 0">5ª fase: Jacuipense (7-1 no agregado). Oitavas: Fortaleza (5-3). Quartas: Santos (3-0). Semifinal: Vasco, nos pênaltis (5-4, depois de 2-2 no agregado).</p></div><div class="m"><div class="mt"><span>Grêmio</span></div><p class="hint" style="margin:6px 0 0">5ª fase: Confiança (5-0). Oitavas: Mirassol (2-1). Semifinal: Atlético-MG (3-1 no agregado). Chegou invicto à final.</p></div>'+'<p class="hint" style="margin-top:14px">Fontes consultadas a 29/12/2026: <a href="https://portaldesports.com.br/copa-do-brasil-datas-das-semifinais-confirmadas/" target="_blank" rel="noopener">Portal de Sports</a>, <a href="https://chaveamento.com.br/copa-do-brasil-2026" target="_blank" rel="noopener">Chaveamento</a> e <a href="https://replayfutebol.com.br/competicoes/copa-do-brasil/2026/" target="_blank" rel="noopener">Replay Futebol</a>.</p>'}
 function unl(){return '<h2>Liga A</h2><p class="hint">Fase de liga. A fase de liga terminou. Os dois primeiros de cada grupo vão às quartas de final. Toque em um time para ver os gols.</p>'+UA.map(function(g){return '<h2 style="font-size:20px;margin-top:20px">'+g[0]+'</h2>'+g[1].map(function(r,k){var j=r[1]+r[2]+r[3],d=k*50,c=k<2?" z1":"";return '<button class="row'+c+'" type="button"><div class="rg"><span class="p">'+(k+1)+'</span><span class="n">'+r[0]+'</span><div class="sb">'+seg("--w",r[1]/j*100,d)+seg("--d",r[2]/j*100,d+30)+seg("--l",r[3]/j*100,d+60)+'</div><span class="num cu" data-v="'+r[6]+'">'+r[6]+'</span></div><div class="det">'+j+' jogos · '+r[1]+'V '+r[2]+'E '+r[3]+'D · gols '+r[4]+':'+r[5]+' (saldo '+(r[4]-r[5])+')</div></button>'}).join("")}).join("")+'<p class="lg"><span><b style="background:var(--w)"></b>vitórias</span><span><b style="background:var(--d)"></b>empates</span><span><b style="background:var(--l)"></b>derrotas</span><span><b style="background:var(--ac)"></b>zona de classificação (top 2)</span></p>'+'<h2>Terça, 17/11</h2>'+res([["Dinamarca","Noruega",2,3],["Gales","Portugal",2,3],["Hungria","Irlanda do Norte",1,1],["Ucrânia","Geórgia",1,0],["Israel","Áustria",1,1],["Irlanda","Kosovo",3,0],["Bósnia","Romênia",2,1],["Polônia","Suécia",1,1]])+'<h2>Segunda, 16/11</h2>'+res([["Alemanha","Holanda",5,0],["Grécia","Sérvia",1,0]])+'<h2>Domingo, 15/11</h2>'+res([["Bélgica","Itália",4,1],["França","Türkiye",2,1],["Espanha","Inglaterra",2,3],["Croácia","Tchéquia",2,1]])}
 var FD=[["Terça, 17/11",[["Singapura","Brasil",0,7],["Japão","Paraguai",1,2],["Catar","Coreia do Sul",0,1],["Arábia Saudita","Uzbequistão",1,2],["Jordânia","Austrália",2,0],["Iraque","Irã",1,1],["Emirados","Síria",4,2],["China","Bahrein",2,2],["Rússia","Venezuela",2,0]]],["Quinta a sábado, 12 a 14/11",[["Japão","Brasil",3,2],["Catar","Austrália",0,3],["Arábia Saudita","Coreia do Sul",3,2],["Uzbequistão","Rússia",2,3],["Argentina","Uruguai",1,2]]]];
 function fifa(){return '<h2>Data FIFA</h2><p class="hint">Resultados dos amistosos e dos jogos de seleções fora da Europa. Os placares sobem contando.</p>'+FD.map(function(d){return '<h2 style="font-size:20px;margin-top:20px">'+d[0]+'</h2>'+res(d[1])}).join("")}
@@ -626,7 +1030,7 @@ function table(t,z,tp,lb){tp=tp||4;var h='<h2>Tabela</h2><p class="hint">Toque e
 h+=t.map(function(r,k){var g=r[1]+r[2]+r[3],d=k*40,c=k<tp?" z1":(k>=t.length-z?" z3":""),ap=Math.round(r[4]/(3*g)*100);
 return '<button class="row'+c+'" type="button"><div class="rg"><span class="p">'+(k+1)+'</span><span class="n">'+r[0]+'</span><div class="sb">'+seg("--w",r[1]/g*100,d)+seg("--d",r[2]/g*100,d+30)+seg("--l",r[3]/g*100,d+60)+'</div><span class="num cu" data-v="'+r[4]+'">'+r[4]+'</span></div><div class="det">'+r[1]+'V '+r[2]+'E '+r[3]+'D · '+g+' jogos · aproveitamento de '+ap+'%</div></button>'}).join("");
 return h+'<p class="lg"><span><b style="background:var(--w)"></b>vitórias</span><span><b style="background:var(--d)"></b>empates</span><span><b style="background:var(--l)"></b>derrotas</span><span><b style="background:var(--ac)"></b>'+(lb?lb[0]:'top '+tp)+'</span><span><b style="background:var(--l)"></b>'+(lb?lb[1]:'rebaixamento')+'</span></p>'}
-function res(a){return a.map(function(m){return '<div class="m"><div class="sc"><span>'+m[0]+'</span><b><span class="cu" data-v="'+m[2]+'">'+m[2]+'</span> - <span class="cu" data-v="'+m[3]+'">'+m[3]+'</span></b><span>'+m[1]+'</span></div></div>'}).join("")}
+function res(a){return a.map(function(m){return '<div class="m"><div class="sc"><span class="tmn home"><span>'+m[0]+'</span>'+crest(m[0])+'</span><b><span class="cu" data-v="'+m[2]+'">'+m[2]+'</span> - <span class="cu" data-v="'+m[3]+'">'+m[3]+'</span></b><span class="tmn">'+crest(m[1])+'<span>'+m[1]+'</span></span></div></div>'}).join("")}
 var CL=[["Real Madrid",6,0,0,18],["Barcelona",5,0,1,15],["PSG",4,2,0,14],["Como",4,1,1,13],["Betis",4,1,1,13],["Dortmund",4,1,1,13],["Liverpool",4,0,2,12],["Sporting",3,2,1,11],["Arsenal",3,2,1,11],["Aston Villa",3,1,2,10],["Man. City",3,1,2,10],["Galatasaray",3,1,2,10],["Inter",3,0,3,9],["Porto",3,0,3,9],["Brugge",3,0,3,9],["Villarreal",3,0,3,9],["Fenerbahçe",2,3,1,9],["Bayern",2,2,2,8],["Atlético",2,2,2,8],["Man. United",2,2,2,8],["Shakhtar",2,1,3,7],["LASK",2,1,3,7],["Stuttgart",2,1,3,7],["Viking",2,1,3,7],["Napoli",2,1,3,7],["Leipzig",2,1,3,7],["Lille",2,1,3,7],["Bodø/Glimt",2,1,3,7],["Roma",1,3,2,6],["Lens",2,0,4,6],["PSV",1,2,3,5],["Slavia",1,1,4,4],["AEK",1,1,4,4],["Feyenoord",1,0,5,3],["Sabah",1,0,5,3],["Slovan",0,0,6,0]];
 var R6a=[["Viking","Feyenoord",3,2],["Villarreal","Sabah",4,2],["AEK","Galatasaray",3,3],["Roma","Sporting",0,0],["Aston Villa","PSG",1,1],["Barcelona","Man. City",2,1],["Bayern","Slavia",3,5],["Man. United","Leipzig",1,1],["Napoli","Brugge",2,1]];
 var R6b=[["Betis","Como",0,0],["Slovan","Shakhtar",0,3]];
@@ -634,59 +1038,59 @@ var R6c=[["Arsenal","Real Madrid",2,4],["Dortmund","Inter",2,1],["LASK","Fenerba
 function champ(){return table(CL,12,8,["oitavas direto (1º a 8º)","eliminados (25º a 36º)"])+'<p class="hint">Tabela depois da rodada 6, de 8. O Real Madrid, com 100% de aproveitamento, já está nas oitavas. Faltam duas rodadas.</p><h2>Rodada 6</h2><h2 style="font-size:20px;margin-top:6px">Terça, 8/12</h2>'+res(R6a)+'<h2 style="font-size:20px;margin-top:20px">Quarta, 9/12, 17:45</h2>'+res(R6b)+'<h2 style="font-size:20px;margin-top:20px">Quarta, 9/12, 20:00</h2>'+res(R6c)}
 function chRes(){var h3='<h2 style="font-size:20px;margin-top:20px">';return '<h2>Rodada 6</h2><h2 style="font-size:20px;margin-top:6px">Terça, 8/12</h2><p class="hint">Os placares sobem contando.</p>'+res(R6a)+h3+'Quarta, 9/12, 17:45</h2>'+res(R6b)+h3+'Quarta, 9/12, 20:00</h2>'+res(R6c)+'<h2>Rodada 5</h2><h2 style="font-size:20px;margin-top:6px">Quarta, 25/11</h2>'+res([["Sabah","Barcelona",1,4],["Slavia","Villarreal",0,1],["Atlético","Viking",2,0],["Brugge","Liverpool",0,3],["Inter","Stuttgart",2,0],["Shakhtar","Fenerbahçe",0,1],["Lille","Bayern",2,1],["PSG","Roma",2,2],["Sporting","Man. United",2,2]])+h3+'Terça, 24/11</h2>'+res([["Bodø/Glimt","LASK",1,0],["Galatasaray","Aston Villa",1,0],["Arsenal","Dortmund",1,1],["Como","AEK",1,0],["Feyenoord","Porto",0,1],["Man. City","Napoli",2,2],["Leipzig","Lens",3,1],["Real Madrid","PSV",5,1],["Slovan","Betis",0,2]])+'<h2>Rodada 4</h2><h2 style="font-size:20px;margin-top:6px">Quarta, 4/11</h2>'+res(R2)+h3+'Terça, 3/11</h2>'+res(R)}
 
-/* ===== Podcast Noite de Champions + Central das ligas (conteúdo datado de 9–23/12/2026) ===== */
+/* ===== Podcast Noite de Champions + Central das ligas (conteúdo sincronizado a 28/12/2026) ===== */
 var EPS=[
-{ep:"Transferências",liga:"Mercado da bola",data:"23/12/2026",dur:"11min40",titulo:"Neymar fica, Richarlison a caminho da Turquia e Sam Kerr volta para casa",resumo:"O retrato do mercado a 23/12: o que estava fechado, o que era rumor e o giro pelo mundo, sempre com a fonte de cada item.",placares:[],cap:[["Abertura","O ponto de situação do mercado na véspera de Natal, com fechados separados de rumores."],["Fechados confirmados","Neymar renova no Santos, Prestianni no Benfica, Hincapié no Arsenal e Sam Kerr de volta ao Chelsea."],["Rumores com fonte","Richarlison, Balogun, Lamine Camara, Manzambi e Maxi Araújo — nenhum fechado a 23/12."],["Giro pelo mundo","Japão, MLS, Austrália e as copas: o resto do mapa das transferências."],["Fecho","O que esperar da janela de janeiro e onde acompanhar: a aba Mercado, atualizada."]]},
-{ep:"EP5",liga:"Conference League",data:"17/12/2026",dur:"9min09",titulo:"Ajax desaba no fim, Braga vai ao playoff e Monaco fecha em primeiro",resumo:"A última jornada da fase de liga da Conference: Braga no playoff, Ajax fora e Monaco no topo.",placares:[["Braga","Egnatia",4,2],["Ajax","Getafe",1,2],["Monaco","Lincoln Red Imps",6,0]],cap:[["Abertura","O fecho da fase de liga da Conference League, jogo a jogo."],["Braga 4×2 Egnatia","Os arsenalistas vencem e garantem o playoff."],["Ajax 1×2 Getafe","O Ajax desaba no fim e fica pelo caminho."],["Monaco, Atalanta e Brighton","Monaco fecha em primeiro; o resto do topo da tabela."],["Curiosidade + fecho","O dado que só quem viu os números encontra, e a despedida."]]},
-{ep:"EP7",liga:"Eredivisie",data:"13/12/2026",dur:"8min17",titulo:"Eredivisie maluca: Groningen 6 a 5 no Feyenoord, PSV líder e Ajax sofre contra o Cambuur",resumo:"Onze golos num jogo só: a jornada mais louca da época na Holanda.",placares:[["Groningen","Feyenoord",6,5],["PSV","Telstar",4,1],["Ajax","Cambuur",2,1]],cap:[["Abertura","Uma jornada de Eredivisie para a história."],["Groningen 6×5 Feyenoord","Onze golos e reviravoltas até ao fim."],["PSV 4×1 Telstar","O líder não treme em casa."],["Ajax 2×1 Cambuur","Sofrimento até ao apito final."],["Curiosidade + fecho","Os números da jornada maluca."]]},
-{ep:"EP6",liga:"Bundesliga",data:"13/12/2026",dur:"9min10",titulo:"Bayern perde a primeira, Leverkusen assume o segundo lugar e Freiburg voa",resumo:"Hoffenheim derruba o Bayern e mexe com o topo da Bundesliga.",placares:[["Hoffenheim","Bayern",3,1],["Werder","Leverkusen",0,3],["Dortmund","Augsburg",4,2]],cap:[["Abertura","O topo da Bundesliga depois da jornada."],["Hoffenheim 3×1 Bayern","A primeira derrota dos bávaros."],["Werder 0×3 Leverkusen","Leverkusen assume o segundo lugar."],["Dortmund 4×2 Augsburg","Golos e sustos em Dortmund."],["Curiosidade + fecho","Freiburg a voar e o dado da rodada."]]},
-{ep:"EP5",liga:"Ligue 1",data:"13/12/2026",dur:"8min22",titulo:"Gouiri decide o clássico e o Marseille se isola em segundo",resumo:"Clássico decidido por Gouiri e PSG a vencer o dérbi de Paris.",placares:[["Lyon","Marseille",1,2],["PSG","Paris FC",2,0],["Rennes","Monaco",4,2]],cap:[["Abertura","A jornada da Ligue 1 em destaque."],["Lyon 1×2 Marseille","Gouiri decide o clássico e isola o Marseille em segundo."],["PSG 2×0 Paris FC","O dérbi da capital fica para o PSG."],["Rennes 4×2 Monaco","Festival de golos na Bretanha."],["Curiosidade + fecho","O número escondido da jornada."]]},
-{ep:"EP4",liga:"Conference League",data:"11/12/2026",dur:"±9min",titulo:"Atalanta goleia e Sint-Truiden derruba o Ajax",resumo:"Seis da Atalanta e mais uma noite difícil para o Ajax na Conference.",placares:[["Atalanta","Riga",6,1],["Sint-Truiden","Ajax",2,0],["Brighton","Monaco",2,2]],cap:[["Abertura","A penúltima jornada da fase de liga."],["Atalanta 6×1 Riga","Goleada sem discussão."],["Sint-Truiden 2×0 Ajax","O Ajax cai na Bélgica."],["Brighton 2×2 Monaco","Empate com golos em Inglaterra."],["Curiosidade + fecho","O que fica para a última jornada."]]},
-{ep:"EP3",liga:"Liga Europa",data:"10/12/2026",dur:"±7min",titulo:"Benfica atropela o OFI por 6 a 1",resumo:"Noite europeia de goleadas: Benfica, Milan e Leverkusen sem piedade.",placares:[["Benfica","OFI",6,1],["Milan","Sunderland",3,0],["Leverkusen","Besiktas",4,0]],cap:[["Abertura","A rodada da Liga Europa."],["Benfica 6×1 OFI","Atropelo na Luz."],["Milan 3×0 Sunderland","Noite tranquila dos rossoneri."],["Leverkusen 4×0 Besiktas","Quatro sem resposta."],["Curiosidade + fecho","Os números da rodada."]]},
-{ep:"EP2",liga:"Champions",data:"09/12/2026",dur:"±8min",titulo:"Real Madrid atropela o Arsenal e Porto vira em Anfield",resumo:"A rodada 6 da Champions: Real perfeito, Porto histórico e Dortmund a vencer a Inter.",placares:[["Arsenal","Real Madrid",2,4],["Liverpool","Porto",1,2],["Dortmund","Inter",2,1]],cap:[["Abertura","A noite grande da Champions League."],["Arsenal 2×4 Real Madrid","O Real mantém os 100% de aproveitamento."],["Liverpool 1×2 Porto","Virada histórica em Anfield."],["Dortmund 2×1 Inter","Os alemães levam a melhor."],["Curiosidade + fecho","O Como em 4º, à frente de gigantes."]]},
-{ep:"EP1",liga:"Estreia",data:"09/12/2026",dur:"7min",titulo:"Noite de Champions: Arsenal × Real Madrid e os jogos de 9 de dezembro",resumo:"A estreia do formato: Muse apresenta, Alex comenta, um episódio por competição.",placares:[],cap:[["Abertura","“E aí, galera, mais um podcast!” — nasce o Noite de Champions."],["O formato","Um episódio pós-jornada por competição, com tabela, placares e curiosidade."],["Arsenal × Real Madrid","O jogo grande da noite de estreia."],["Fecho","O que vem a seguir, liga a liga."]]}
+{ep:"Transferências",liga:"Mercado da bola",data:"28/12/2026",dur:"12min32",titulo:"Transferências da semana: João Klauss no Grêmio, Araujo no México e Yildiz disputado por Arsenal e PSG",resumo:"O retrato do mercado a 28/12: seis fechados confirmados, cinco rumores com fonte e ressalva — e a curiosidade de quem fica.",placares:[],audio_url:"",cap:[["Abertura","Segunda-feira, 21h de Lisboa: o ponto de situação do mercado entre o Natal e o Ano Novo, com fechados separados de rumores."],["Fechados confirmados","João Klauss no Grêmio, Wagner Leonardo no Bahia, Julián Araujo no Monterrey, Hamache no Villarreal, Prpic no Levante e João Victor no Shimizu."],["Rumores com fonte","Yildiz disputado por Arsenal e PSG — disputa, não negociação fechada (TEAMtalk/Gazzetta, com negação reportada via L'Équipe). Rashford só com sondagens iniciais, sem contacto entre clubes (The Athletic/Sky Sports News)."],["Rumores com fonte (2)","Schlotterbeck: interesse verdadeiro, mas o Dortmund não quer saída em janeiro (Romano). André a caminho do Napoli, com valores divergentes entre fontes — sem número único. Lucas Barbosa acordado com o Palmeiras e com exames, anúncio dependente de Erick Belé."],["Curiosidade + fecho","Balde fica no Barcelona (Mundo Deportivo/Cadena SER). Exceção de fim de ano: próximo episódio quarta, 30/12, às 21h de Lisboa; sem episódio a 31/12."]]},
+{ep:"Transferências",liga:"Mercado da bola",data:"23/12/2026",dur:"11min40",titulo:"Neymar fica, Richarlison a caminho da Turquia e Sam Kerr volta para casa",resumo:"O retrato do mercado a 23/12: o que estava fechado, o que era rumor e o giro pelo mundo, sempre com a fonte de cada item.",placares:[],audio_url:"",cap:[["Abertura","O ponto de situação do mercado na véspera de Natal, com fechados separados de rumores."],["Fechados confirmados","Neymar renova no Santos, Prestianni no Benfica, Hincapié no Arsenal e Sam Kerr de volta ao Chelsea."],["Rumores com fonte","Richarlison, Balogun, Lamine Camara, Manzambi e Maxi Araújo — nenhum fechado a 23/12."],["Giro pelo mundo","Japão, MLS, Austrália e as copas: o resto do mapa das transferências."],["Fecho","O que esperar da janela de janeiro e onde acompanhar: a aba Mercado, atualizada."]]},
+{ep:"EP5",liga:"Conference League",data:"17/12/2026",dur:"9min09",titulo:"Ajax desaba no fim, Braga vai ao playoff e Monaco fecha em primeiro",resumo:"A última jornada da fase de liga da Conference: Braga no playoff, Ajax fora e Monaco no topo.",placares:[["Braga","Egnatia",4,2],["Ajax","Getafe",1,2],["Monaco","Lincoln Red Imps",6,0]],audio_url:"",cap:[["Abertura","O fecho da fase de liga da Conference League, jogo a jogo."],["Braga 4×2 Egnatia","Os arsenalistas vencem e garantem o playoff."],["Ajax 1×2 Getafe","O Ajax desaba no fim e fica pelo caminho."],["Monaco, Atalanta e Brighton","Monaco fecha em primeiro; o resto do topo da tabela."],["Curiosidade + fecho","O dado que só quem viu os números encontra, e a despedida."]]},
+{ep:"EP7",liga:"Eredivisie",data:"13/12/2026",dur:"8min17",titulo:"Eredivisie maluca: Groningen 6 a 5 no Feyenoord, PSV líder e Ajax sofre contra o Cambuur",resumo:"Onze golos num jogo só: a jornada mais louca da época na Holanda.",placares:[["Groningen","Feyenoord",6,5],["PSV","Telstar",4,1],["Ajax","Cambuur",2,1]],audio_url:"",cap:[["Abertura","Uma jornada de Eredivisie para a história."],["Groningen 6×5 Feyenoord","Onze golos e reviravoltas até ao fim."],["PSV 4×1 Telstar","O líder não treme em casa."],["Ajax 2×1 Cambuur","Sofrimento até ao apito final."],["Curiosidade + fecho","Os números da jornada maluca."]]},
+{ep:"EP6",liga:"Bundesliga",data:"13/12/2026",dur:"9min10",titulo:"Bayern perde a primeira, Leverkusen assume o segundo lugar e Freiburg voa",resumo:"Hoffenheim derruba o Bayern e mexe com o topo da Bundesliga.",placares:[["Hoffenheim","Bayern",3,1],["Werder","Leverkusen",0,3],["Dortmund","Augsburg",4,2]],audio_url:"",cap:[["Abertura","O topo da Bundesliga depois da jornada."],["Hoffenheim 3×1 Bayern","A primeira derrota dos bávaros."],["Werder 0×3 Leverkusen","Leverkusen assume o segundo lugar."],["Dortmund 4×2 Augsburg","Golos e sustos em Dortmund."],["Curiosidade + fecho","Freiburg a voar e o dado da rodada."]]},
+{ep:"EP5",liga:"Ligue 1",data:"13/12/2026",dur:"8min22",titulo:"Gouiri decide o clássico e o Marseille se isola em segundo",resumo:"Clássico decidido por Gouiri e PSG a vencer o dérbi de Paris.",placares:[["Lyon","Marseille",1,2],["PSG","Paris FC",2,0],["Rennes","Monaco",4,2]],audio_url:"",cap:[["Abertura","A jornada da Ligue 1 em destaque."],["Lyon 1×2 Marseille","Gouiri decide o clássico e isola o Marseille em segundo."],["PSG 2×0 Paris FC","O dérbi da capital fica para o PSG."],["Rennes 4×2 Monaco","Festival de golos na Bretanha."],["Curiosidade + fecho","O número escondido da jornada."]]},
+{ep:"EP4",liga:"Conference League",data:"11/12/2026",dur:"±9min",titulo:"Atalanta goleia e Sint-Truiden derruba o Ajax",resumo:"Seis da Atalanta e mais uma noite difícil para o Ajax na Conference.",placares:[["Atalanta","Riga",6,1],["Sint-Truiden","Ajax",2,0],["Brighton","Monaco",2,2]],audio_url:"",cap:[["Abertura","A penúltima jornada da fase de liga."],["Atalanta 6×1 Riga","Goleada sem discussão."],["Sint-Truiden 2×0 Ajax","O Ajax cai na Bélgica."],["Brighton 2×2 Monaco","Empate com golos em Inglaterra."],["Curiosidade + fecho","O que fica para a última jornada."]]},
+{ep:"EP3",liga:"Liga Europa",data:"10/12/2026",dur:"±7min",titulo:"Benfica atropela o OFI por 6 a 1",resumo:"Noite europeia de goleadas: Benfica, Milan e Leverkusen sem piedade.",placares:[["Benfica","OFI",6,1],["Milan","Sunderland",3,0],["Leverkusen","Besiktas",4,0]],audio_url:"",cap:[["Abertura","A rodada da Liga Europa."],["Benfica 6×1 OFI","Atropelo na Luz."],["Milan 3×0 Sunderland","Noite tranquila dos rossoneri."],["Leverkusen 4×0 Besiktas","Quatro sem resposta."],["Curiosidade + fecho","Os números da rodada."]]},
+{ep:"EP2",liga:"Champions",data:"09/12/2026",dur:"±8min",titulo:"Real Madrid atropela o Arsenal e Porto vira em Anfield",resumo:"A rodada 6 da Champions: Real perfeito, Porto histórico e Dortmund a vencer a Inter.",placares:[["Arsenal","Real Madrid",2,4],["Liverpool","Porto",1,2],["Dortmund","Inter",2,1]],audio_url:"",cap:[["Abertura","A noite grande da Champions League."],["Arsenal 2×4 Real Madrid","O Real mantém os 100% de aproveitamento."],["Liverpool 1×2 Porto","Virada histórica em Anfield."],["Dortmund 2×1 Inter","Os alemães levam a melhor."],["Curiosidade + fecho","O Como em 4º, à frente de gigantes."]]},
+{ep:"EP1",liga:"Estreia",data:"09/12/2026",dur:"7min",titulo:"Noite de Champions: Arsenal × Real Madrid e os jogos de 9 de dezembro",resumo:"A estreia do formato: Muse apresenta, Alex comenta, um episódio por competição.",placares:[],audio_url:"",cap:[["Abertura","“E aí, galera, mais um podcast!” — nasce o Noite de Champions."],["O formato","Um episódio pós-jornada por competição, com tabela, placares e curiosidade."],["Arsenal × Real Madrid","O jogo grande da noite de estreia."],["Fecho","O que vem a seguir, liga a liga."]]}
 ];
 var TRF_OK=[
-["Neymar renova com o Santos até 31/12/2027",""],
-["Prestianni renova com o Benfica até 2031, cláusula de €110M","Record"],
-["Hincapié renova com o Arsenal até 2032","BBC Sport"],
-["Bruno Rodrigues no Grêmio até 2029","Custo zero apenas reportado, sem confirmação oficial"],
-["Sam Kerr: Gotham → Chelsea em janeiro, contrato de 3,5 anos","Valor não divulgado"]
+["João Klauss no Grêmio",""],
+["Wagner Leonardo no Bahia",""],
+["Julián Araujo no Monterrey",""],
+["Hamache no Villarreal",""],
+["Prpic no Levante",""],
+["João Victor no Shimizu",""]
 ];
 var TRF_RM=[
-["Richarlison: Tottenham → Trabzonspor, €10M + €2M + 20% de mais-valia","BBC Sport, The Sun e Fabrizio Romano — a 23/12 era rumor; entretanto foi oficializado, ver a aba Mercado"],
-["Balogun no radar de Man. United, Milan e Juventus, €40–50M","L'Équipe"],
-["Lamine Camara monitorado pelo Liverpool","Fabrizio Romano e ESPN"],
-["Manzambi observado por Bayern, Barcelona e PSG","TEAMtalk"],
-["Maxi Araújo interessa ao Milan, €35–40M, sem negociações","Dia de Jogo"],
-["Lucas Barbosa encaminhado para o Palmeiras, cerca de €7M","ge"],
-["Felipe Anderson buscado pelo Athletico-PR","ESPN"]
+["Yildiz disputado por Arsenal e PSG","TEAMtalk/Gazzetta — disputa, não negociação fechada; negação reportada via L'Équipe"],
+["Rashford com sondagens iniciais","The Athletic/Sky Sports News — sem contacto entre clubes"],
+["Schlotterbeck com interesse verdadeiro","Fabrizio Romano — o Dortmund não quer saída em janeiro"],
+["André a caminho do Napoli","Valores divergentes entre fontes — sem número único confirmado"],
+["Lucas Barbosa acordado com o Palmeiras, com exames","Anúncio dependente de Erick Belé — ainda sem oficialização a 28/12"]
 ];
 var CENTRAL=[
-["Champions","09/12/2026","Champions","Real Madrid perfeito, Como surpreende","Top 8 da fase de liga a 9/12: Real Madrid 18, Barcelona 15, PSG 14, Como 13, Betis 13, Dortmund 13, Liverpool 12 e Sporting 11 — o Arsenal é 9º, também com 11. Na rodada: Arsenal 2×4 Real Madrid, Liverpool 1×2 Porto e Dortmund 2×1 Inter.","Curiosidade: o Como, em 4º, está à frente de Dortmund, Liverpool e Arsenal.",7],
-["Liga Europa","12/12/2026","Europa League","Rodada 6 com goleadas","Benfica 6×1 OFI, Milan 3×0 Sunderland e Leverkusen 4×0 Besiktas marcaram a rodada contada no EP3.","A tabela e os resultados completos estão na aba Liga Europa, atualizados pelo coletor.",6],
-["Conference","17/12/2026","Conference","Fase de liga fechada","Braga 4×2 Egnatia e no playoff, Ajax 1×2 Getafe e fora, Monaco 6×0 e em primeiro — o fecho contado no EP5.","A aba Conference tem a classificação automática atualizada.",1],
+["Champions","09/12/2026","Champions","Real Madrid perfeito, Como surpreende","Top 8 da fase de liga a 9/12: Real Madrid 18, Barcelona 15, PSG 14, Como 13, Betis 13, Dortmund 13, Liverpool 12 e Sporting 11 — o Arsenal é 9º, também com 11. Na rodada: Arsenal 2×4 Real Madrid, Liverpool 1×2 Porto e Dortmund 2×1 Inter.","Curiosidade: o Como, em 4º, está à frente de Dortmund, Liverpool e Arsenal.",8],
+["Liga Europa","12/12/2026","Europa League","Rodada 6 com goleadas","Benfica 6×1 OFI, Milan 3×0 Sunderland e Leverkusen 4×0 Besiktas marcaram a rodada contada no EP3.","A tabela e os resultados completos estão na aba Liga Europa, atualizados pelo coletor.",7],
+["Conference","17/12/2026","Conference","Fase de liga fechada","Braga 4×2 Egnatia e no playoff, Ajax 1×2 Getafe e fora, Monaco 6×0 e em primeiro — o fecho contado no EP5.","A aba Conference tem a classificação automática atualizada.",2],
 ["Premier League","21/12/2026","Premier League","Arsenal na frente","Retrato do podcast a 21/12; entretanto o Arsenal empatou 1–1 no Crystal Palace e lidera com 38 pontos.","A tabela, a artilharia e as assistências atuais estão na aba Premier League.",-1],
 ["La Liga","22/12/2026","La Liga","Barcelona dispara","Retrato do podcast a 22/12, com o Barcelona líder destacado e pausa de inverno a seguir.","A classificação atual está na aba La Liga.",-1],
 ["Serie A","21/12/2026","Serie A","Lazio líder invicta","Retrato do podcast a 21/12; a Lazio fechou o ano líder sem perder e campeã da Supercoppa.","A tabela atual está na aba Serie A.",-1],
-["Bundesliga","20/12/2026","Bundesliga","Bayern tropeça, Leverkusen sobe","Hoffenheim 3×1 Bayern e Werder 0×3 Leverkusen mexeram com o topo, contado no EP6. Pausa de inverno.","A classificação atual está na aba Bundesliga.",3],
-["Ligue 1","13/12/2026","Ligue 1","Marseille isolado em segundo","Gouiri decidiu o clássico Lyon 1×2 Marseille e o PSG venceu o dérbi de Paris, contado no EP5. Pausa de inverno.","A tabela atual está na aba Ligue 1.",4],
-["Eredivisie","20/12/2026","Eredivisie","Jornada maluca na Holanda","Groningen 6×5 Feyenoord, PSV líder e Ajax a sofrer contra o Cambuur, contado no EP7.","A classificação automática está na aba Eredivisie.",2],
+["Bundesliga","20/12/2026","Bundesliga","Bayern tropeça, Leverkusen sobe","Hoffenheim 3×1 Bayern e Werder 0×3 Leverkusen mexeram com o topo, contado no EP6. Pausa de inverno.","A classificação atual está na aba Bundesliga.",4],
+["Ligue 1","13/12/2026","Ligue 1","Marseille isolado em segundo","Gouiri decidiu o clássico Lyon 1×2 Marseille e o PSG venceu o dérbi de Paris, contado no EP5. Pausa de inverno.","A tabela atual está na aba Ligue 1.",5],
+["Eredivisie","20/12/2026","Eredivisie","Jornada maluca na Holanda","Groningen 6×5 Feyenoord, PSV líder e Ajax a sofrer contra o Cambuur, contado no EP7.","A classificação automática está na aba Eredivisie.",3],
 ["Liga Portugal","12/12/2026","Liga Portugal","Retrato de dezembro","O ponto de situação do podcast a 12/12; a jornada 16 fecha no dérbi Benfica–Sporting.","A tabela automática atual está na aba Liga Portugal. Episódio dedicado em breve.",-1]
 ];
 function podFeat(i,cap){
 var e=EPS[i];cap=cap||0;
 var h='<span class="eyebrow">'+(i===0?'Episódio mais recente':'Em destaque')+' · '+e.ep+' · '+e.liga+' · '+e.data+' · '+e.dur+'</span>';
 h+='<h3>'+e.titulo+'</h3><p>'+e.resumo+'</p>';
-if(e.placares.length)h+='<div class="scores">'+e.placares.map(function(m){return '<span>'+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+'</span>'}).join("")+'</div>';
+if(e.placares.length)h+='<div class="scores">'+e.placares.map(function(m){return '<span>'+crest(m[0],"sm")+' '+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+' '+crest(m[1],"sm")+'</span>'}).join("")+'</div>';
 h+='<div class="chappills" role="group" aria-label="Capítulos do episódio">'+e.cap.map(function(c,k){return '<button type="button" data-chap="'+k+'" aria-pressed="'+(k===cap)+'">'+c[0]+'</button>'}).join("")+'</div>';
 h+='<div class="chapbar" aria-hidden="true"><i style="width:'+Math.round((cap+1)/e.cap.length*100)+'%"></i></div>';
 h+='<div class="chapsum"><b>'+e.cap[cap][0]+'.</b> '+e.cap[cap][1]+'</div>';
-h+='<div class="podaudio"><span aria-hidden="true">🎧</span><span><b>Áudio em breve</b> — a caminho do Spotify, Apple e YouTube. Por agora, sinopses, placares e capítulos de cada episódio.</span></div>';
+h+=e.audio_url?'<div class="podaudio"><audio controls preload="none" src="'+e.audio_url+'" style="width:100%"></audio></div>':'<div class="podaudio"><span aria-hidden="true">🎧</span><span><b>Áudio em breve</b> — a caminho do Spotify, Apple e YouTube. Por agora, sinopses, placares e capítulos de cada episódio.</span></div>';
 return h}
 function epCard(e,i,sel){
 return '<button class="ep" type="button" data-ep="'+i+'" aria-pressed="'+!!sel+'"><span class="eppill">'+e.ep+' · '+e.liga+(i===0?' · mais recente':'')+'</span><h3>'+e.titulo+'</h3><p>'+e.resumo+'</p>'
-+e.placares.map(function(m){return '<p class="sc2">'+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+'</p>'}).join("")
++e.placares.map(function(m){return '<p class="sc2">'+crest(m[0],"sm")+' '+m[0]+' <b>'+m[2]+'×'+m[3]+'</b> '+m[1]+' '+crest(m[1],"sm")+'</p>'}).join("")
 +'<div class="epmeta">'+e.data+' · '+e.dur+'</div></button>'}
 function centralPanel(i){
 var c=CENTRAL[i];
@@ -706,18 +1110,19 @@ h+='<div class="podbtns"><button class="podbtn solid" type="button" data-podscro
 h+='<figure class="podcover" style="margin:0">'+ball+'<div class="ct">Noite de<br><em>Champions</em></div><div class="cs">Muse + Alex · pós-jornada</div><figcaption>Capa do podcast</figcaption></figure></div>';
 h+='<div class="sec" id="podFeatSec"><h2>Episódio em destaque</h2><small>toque num capítulo</small></div>';
 h+='<article class="podfeat" id="podFeat" data-ep-atual="0">'+podFeat(0,0)+'</article>';
-h+='<div class="sec" id="podEps"><h2>Episódios</h2><small>9–23/12/2026 · toque para destacar</small></div>';
+h+='<div class="sec" id="podEps"><h2>Episódios</h2><small>9–28/12/2026 · toque para destacar</small></div>';
 h+='<div class="epgrid" id="epGrid">'+EPS.map(function(e,i){return epCard(e,i,i===0)}).join("")+'</div>';
-h+='<p class="hint" style="margin-top:10px">A numeração é a original do podcast — há dois EP5, um da Conference League e outro da Ligue 1, ambos de dezembro. A renumeração está por decidir.</p>';
-h+='<div class="sec"><h2>Transferências</h2><small>episódio de 23/12/2026 · 11min40</small></div>';
+h+='<p class="hint" style="margin-top:10px">A numeração é a original do podcast — há dois EP5, um da Conference League e outro da Ligue 1. A renumeração até EP20 está proposta e por aprovar: a Ligue 1 de 13/12 manteria o EP5 e a Conference de 17/12 passaria a EP13. O EP1 pré-jogo fica de fora até decisão.</p>';
+h+='<div class="sec"><h2>Transferências</h2><small>episódio de 28/12/2026 · 12min32</small></div>';
 h+='<div class="trgrid">';
 h+='<div class="trcard"><h3>Fechados confirmados</h3><ul class="trlist">'+TRF_OK.map(function(x){return '<li>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</li>'}).join("")+'</ul></div>';
-h+='<div class="trcard"><h3>Rumores — com fonte, nenhum fechado a 23/12</h3><ul class="trlist">'+TRF_RM.map(function(x){return '<li>'+x[0]+'<small>'+x[1]+'</small></li>'}).join("")+'</ul></div>';
-h+='<div class="trcard wide"><h3>Giro pelo mundo</h3><ul class="trlist"><li>Hugo (Corinthians) com proposta do Japão<small>UOL</small></li><li>Renato Kayzer entre Tokyo Verdy e Houston<small>Vene Casagrande</small></li><li>Matheus Gonçalves a caminho do Vasco, cerca de €10M<small>ge</small></li><li>MLS: Samson Kpardeh no San Jose; Laborda do Vancouver para o Pumas; Bovalina do Vancouver para Sydney</li><li>Curiosidade: Sam Kerr volta ao Chelsea seis meses depois de ter saído</li><li>Copas a 23/12: meias da Carabao Cup Everton × Man. City e Liverpool × Crystal Palace; quartos da Taça de Portugal com Porto × Mafra entre os jogos</li></ul></div>';
+h+='<div class="trcard"><h3>Rumores — com fonte, nenhum fechado a 28/12</h3><ul class="trlist">'+TRF_RM.map(function(x){return '<li>'+x[0]+'<small>'+x[1]+'</small></li>'}).join("")+'</ul></div>';
+h+='<div class="trcard wide"><h3>Curiosidade e calendário</h3><ul class="trlist"><li>Balde fica no Barcelona<small>Mundo Deportivo/Cadena SER</small></li><li>Richarlison, rumor no episódio de 23/12, entretanto oficializou<small>desfecho na aba Mercado</small></li><li>Exceção de fim de ano: próximo episódio de transferências quarta-feira, 30/12, às 21h de Lisboa; a 31/12 não há episódio. O ritmo normal — segundas e quintas, 21h de Lisboa — retoma a 4 e 7 de janeiro de 2027.</li></ul></div>';
+h+='<div class="trcard wide" style="margin-top:12px"><h3>Previsto · Liga Portugal, jornada 16</h3><p style="margin:0">Episódio dedicado esta noite, 29/12, por volta das 23h de Lisboa, depois do dérbi Benfica–Sporting. Título, resumo e curiosidade entram após o apito final. A tabela viva continua na aba Liga Portugal — aqui fica só o resumo do episódio, sem tabela duplicada. Fecho da aba da Central e tabela final a 03/01/2027 à noite.</p></div>';
 h+='</div>';
-h+='<button class="m" type="button" data-go="Mercado" style="cursor:pointer;width:100%;text-align:left;color:var(--tx);font:inherit;margin-top:12px"><div class="mt"><span>Mercado atualizado</span><small>abrir →</small></div><p class="hint" style="margin:6px 0 0">Oficial, fonte confiável ou rumor — com selo em cada notícia. Próximo episódio de transferências: quinta, 21h de Lisboa.</p></button>';
+h+='<button class="m" type="button" data-go="Mercado" style="cursor:pointer;width:100%;text-align:left;color:var(--tx);font:inherit;margin-top:12px"><div class="mt"><span>Mercado atualizado</span><small>abrir →</small></div><p class="hint" style="margin:6px 0 0">Oficial, fonte confiável ou rumor — com selo em cada notícia. Próximo episódio de transferências: quarta, 30/12, 21h de Lisboa (exceção de fim de ano).</p></button>';
 h+='<div class="sec" id="podCentral"><h2>Central das ligas</h2><small>10 competições</small></div>';
-h+='<p class="hint">O ponto de situação de cada competição no podcast, com a data da última atualização conhecida. As tabelas vivas estão nas abas de cada liga — aqui fica o retrato datado, sem duplicar.</p>';
+h+='<p class="hint">Central das ligas: retrato do podcast de 9 a 23/12/2026, nas 10 competições — Champions só com o top-8 e Liga Europa só com o top-6. As tabelas vivas estão nas abas de cada liga; aqui fica o retrato datado, sem duplicar e sem botões de áudio temporários.</p>';
 h+='<div class="centralpills" id="centralPills" role="group" aria-label="Escolher competição">'+CENTRAL.map(function(c,i){return '<button type="button" data-central="'+i+'" aria-pressed="'+(i===0)+'">'+c[0]+'</button>'}).join("")+'</div>';
 h+='<article class="centralpanel" id="centralPanel">'+centralPanel(0)+'</article>';
 h+='<div class="sec"><h2>Como cada episódio nasce</h2></div><div class="steps">';
@@ -750,7 +1155,7 @@ return h}
 
 function hojeH(){
 function jogo(comp,estado,a,b,ga,gb,gols){
-return '<div class="hjogo" data-teams="'+a+'|'+b+'"><div class="sc"><button class="favbtn" type="button" data-fav="'+a+'" aria-label="Favoritar '+a+'">☆</button><span>'+a+'</span><b>'+(ga===null?'x':ga+' – '+gb)+'</b><span>'+b+'</span><button class="favbtn" type="button" data-fav="'+b+'" aria-label="Favoritar '+b+'">☆</button><span class="st">'+estado+'</span></div>'+(gols?'<p class="gols">'+gols+'</p>':'')+'</div>'}
+return '<div class="hjogo" data-teams="'+a+'|'+b+'"><div class="sc"><button class="favbtn" type="button" data-fav="'+a+'" aria-label="Favoritar '+a+'">☆</button>'+crest(a)+'<span>'+a+'</span><b>'+(ga===null?'x':ga+' – '+gb)+'</b>'+crest(b)+'<span>'+b+'</span><button class="favbtn" type="button" data-fav="'+b+'" aria-label="Favoritar '+b+'">☆</button><span class="st">'+estado+'</span></div>'+(gols?'<p class="gols">'+gols+'</p>':'')+'</div>'}
 var h='<h2>Hoje</h2><p class="hint">Resultados de 27–28/12/2026, horários de Lisboa. Atualização automática de hora a hora pelo coletor; se falhar, fica o registo manual abaixo.</p>';
 h+='<div class="favbar"><button type="button" id="favfilter" aria-pressed="false">Só as minhas equipas</button><span class="hint" style="margin:0">Toque na estrela para guardar favoritos neste aparelho. Sem alertas por agora.</span></div>';
 h+='<div id="hoje-auto" hidden></div><div id="hoje-manual">';
@@ -866,7 +1271,7 @@ var ARTIGOS=[
 function artBySlug(s){return ARTIGOS.find(function(a){return a.slug===s})}
 function artCard(a,comImg){
  return '<a class="artcard" href="#artigo/'+a.slug+'">'
- +(comImg&&a.img?'<img src="'+a.img+'" alt="'+a.alt+'" loading="lazy" style="object-position:'+(a.pos||"center")+'">':'')
+ +(comImg&&a.img?'<span class="ph"><span class="ini" aria-hidden="true">'+a.seccao.replace(/[^A-Za-zÀ-ÿ ]/g,"").split(" ").map(function(w){return w[0]}).join("").slice(0,3).toUpperCase()+'</span><img src="'+a.img+'" alt="'+a.alt+'" loading="lazy" style="object-position:'+(a.pos||"center")+'"></span>':'')
  +'<span class="in" style="display:block"><span class="kick">'+a.kick+'</span><h3>'+a.titulo+'</h3><p>'+a.sub+'</p>'
  +'<span class="meta" style="display:block">'+a.data+' · F·L LAB · Ler artigo →</span></span></a>'}
 
@@ -916,15 +1321,15 @@ var sec=document.getElementById("podFeatSec");if(sec)sec.scrollIntoView({behavio
 
 $(".logo").addEventListener("click",function(e){e.preventDefault();capa()});
 var STRIP=[["Premier League · 27/12","Man. United","Nott. Forest",2,0,"Hoje"],["Liga Portugal · 27/12","Santa Clara","Estrela",4,0,"Hoje"],["Premier League · 26/12","Aston Villa","Leeds",2,0,"Premier League"],["Premier League · 26/12","Tottenham","Bournemouth",1,0,"Premier League"],["Premier League · 26/12","Fulham","Brighton",0,4,"Premier League"],["Premier League · 26/12","Everton","Sunderland",0,2,"Premier League"],["Premier League · 26/12","Hull City","Liverpool",1,1,"Premier League"],["Premier League · 26/12","Newcastle","Man. City",1,2,"Premier League"],["Premier League · 27/12","Coventry","Chelsea",1,3,"Premier League"],["Supercoppa · 22/12","Inter","Lazio",1,2,"Supercopas"],["NBA · Natal","Knicks","Spurs",91,93,"NBA"],["NBA · Natal","Celtics","Heat",131,85,"NBA"],["NBA · Natal","Lakers","76ers",104,126,"NBA"],["NBA · Natal","Timberwolves","Thunder",107,114,"NBA"],["NBA · Natal","Warriors","Nuggets",108,116,"NBA"]];
-$("#strip").innerHTML=STRIP.map(function(m){return '<button class="scard" type="button" data-go="'+m[5]+'"><small>'+m[0]+'</small><span class="ln"><span class="'+(m[3]>m[4]?"wn":"")+'">'+m[1]+'</span><b>'+m[3]+'</b></span><span class="ln"><span class="'+(m[4]>m[3]?"wn":"")+'">'+m[2]+'</span><b>'+m[4]+'</b></span></button>'}).join("");
+$("#strip").innerHTML=STRIP.map(function(m){return '<button class="scard" type="button" data-go="'+m[5]+'"><small>'+m[0]+' · FIM</small><span class="ln"><span class="'+(m[3]>m[4]?"wn":"")+'">'+crest(m[1],"sm")+m[1]+'</span><b>'+m[3]+'</b></span><span class="ln"><span class="'+(m[4]>m[3]?"wn":"")+'">'+crest(m[2],"sm")+m[2]+'</span><b>'+m[4]+'</b></span></button>'}).join("");
+(function(){var grupos={},ordem=[];STRIP.forEach(function(m){var c=m[0].split(" · ")[0];if(!grupos[c]){grupos[c]=[];ordem.push(c)}grupos[c].push(m)});
+var el=$("#aoVivo");if(el)el.innerHTML=ordem.slice(0,3).map(function(c){return '<div class="comp"><div class="comp-h"><span class="chip">'+c+'</span><small>'+grupos[c].length+(grupos[c].length===1?" jogo":" jogos")+'</small></div>'
++grupos[c].map(function(m){return '<div class="match fim"><div class="when">FIM</div><div class="teams"><div class="trow'+(m[3]>m[4]?" win":m[4]>m[3]?" lose":"")+'">'+crest(m[1],"sm")+'<span class="nm">'+m[1]+'</span></div><div class="trow'+(m[4]>m[3]?" win":m[3]>m[4]?" lose":"")+'">'+crest(m[2],"sm")+'<span class="nm">'+m[2]+'</span></div></div><div class="score"><div>'+m[3]+'</div><div>'+m[4]+'</div></div></div>'}).join("")+'</div>'}).join("")})();
 $$("#strip [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
 var LDS=[["Premier League",PL],["La Liga",LL],["Serie A",SA],["Bundesliga",BL],["Ligue 1",L1]];
-$("#leaders").innerHTML=LDS.map(function(L){var r=L[1][0],j=r[1]+r[2]+r[3];return '<button class="lcard" type="button" data-go="'+L[0]+'"><small>'+L[0]+'</small><div class="who">'+r[0]+'</div><span class="pts">'+r[4]+' pts</span> <span class="sub2">· '+j+' jogos · '+r[1]+'V '+r[2]+'E '+r[3]+'D</span></button>'}).join("")
+$("#leaders").innerHTML=LDS.map(function(L){var r=L[1][0],j=r[1]+r[2]+r[3];return '<button class="lcard" type="button" data-go="'+L[0]+'"><small>'+L[0]+'</small><div class="who">'+crest(r[0])+r[0]+'</div><span class="pts">'+r[4]+' pts</span> <span class="sub2">· '+j+' jogos · '+r[1]+'V '+r[2]+'E '+r[3]+'D</span></button>'}).join("")
 ;
 $$("#leaders [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
-$("#next").innerHTML=NG.slice(0,4).map(function(g){return '<button class="m" type="button" data-go="NBA"><div class="mt"><span>'+g[1]+' x '+g[2]+'</span><small>'+g[0]+'</small></div><p class="hint" style="margin:6px 0 0">NBA · '+g[3]+'</p></button>'}).join("");
-+'<button class="m" type="button" data-go="Taça de Portugal"><div class="mt"><span>Taça de Portugal — restantes oitavos</span><small>31/12</small></div><p class="hint" style="margin:6px 0 0">Fecha-se a 5ª eliminatória no último dia do ano.</p></button>';
-$$("#next [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
 
 /* Favoritos locais (localStorage, sem alertas) */
 (function(){var KEY="fllab-favs",favs=[];
@@ -947,7 +1352,7 @@ function dataLisboa(d){return new Intl.DateTimeFormat("pt-PT",{timeZone:"Europe/
 var CURTO={"Manchester United":"Man. United","Manchester City":"Man. City","Brighton & Hove Albion":"Brighton","Tottenham Hotspur":"Tottenham","Newcastle United":"Newcastle","Nottingham Forest":"Nott. Forest","AFC Bournemouth":"Bournemouth","Coventry City":"Coventry","Leeds United":"Leeds","Hull City":"Hull City","FC Porto":"Porto","Sporting CP":"Sporting","SL Benfica":"Benfica","Benfica":"Benfica","AS Roma":"Roma","Bayer Leverkusen":"Leverkusen","RB Leipzig":"Leipzig","Stade Rennais":"Rennes","FC Groningen":"Groningen","Ajax Amsterdam":"Ajax","PSV Eindhoven":"PSV","AS Monaco":"Monaco","NEC Nijmegen":"N.E.C.","FC Nordsjælland":"Nordsjælland"};
 function curto(n){return CURTO[n]||n}
 function estadoJogo(j){
- if(j.estado==="post")return"Fim";
+ if(j.estado==="post")return"FIM";
  if(j.estado==="in")return j.detalhe==="HT"?"Intervalo":(j.detalhe||"Ao vivo");
  return horaLisboa(new Date(j.inicio_iso))}
 function matchCard(j,comp){
@@ -956,10 +1361,10 @@ function matchCard(j,comp){
  var wc=fim&&gc>gf,wf=fim&&gf>gc;
  var when=live?'<span class="live"><span class="dot"></span>'+esc(estadoJogo(j))+'</span>':esc(estadoJogo(j))+(j.estado==="pre"?'<br><span style="font-weight:500">'+dataLisboa(new Date(j.inicio_iso))+'</span>':'');
  var sc=j.estado==="pre"?'<div>–</div><div>–</div>':'<div class="'+(wf?"lose":"")+'">'+esc(gc)+'</div><div class="'+(wc?"lose":"")+'">'+esc(gf)+'</div>';
- return '<div class="match hjogo'+(live?" live":"")+'" data-teams="'+esc(curto(j.casa))+'|'+esc(curto(j.fora))+'">'
+ return '<div class="match hjogo'+(live?" live":fim?" fim":"")+'" data-teams="'+esc(curto(j.casa))+'|'+esc(curto(j.fora))+'">'
  +'<div class="when">'+when+'</div><div class="teams">'
- +'<div class="trow'+(wc?" win":wf?" lose":"")+'"><button class="favbtn" type="button" data-fav="'+esc(curto(j.casa))+'" aria-label="Favoritar '+esc(curto(j.casa))+'">☆</button><span class="nm">'+esc(curto(j.casa))+'</span></div>'
- +'<div class="trow'+(wf?" win":wc?" lose":"")+'"><button class="favbtn" type="button" data-fav="'+esc(curto(j.fora))+'" aria-label="Favoritar '+esc(curto(j.fora))+'">☆</button><span class="nm">'+esc(curto(j.fora))+'</span></div>'
+ +'<div class="trow'+(wc?" win":wf?" lose":"")+'"><button class="favbtn" type="button" data-fav="'+esc(curto(j.casa))+'" aria-label="Favoritar '+esc(curto(j.casa))+'">☆</button>'+crest(j.casa)+'<span class="nm">'+esc(curto(j.casa))+'</span></div>'
+ +'<div class="trow'+(wf?" win":wc?" lose":"")+'"><button class="favbtn" type="button" data-fav="'+esc(curto(j.fora))+'" aria-label="Favoritar '+esc(curto(j.fora))+'">☆</button>'+crest(j.fora)+'<span class="nm">'+esc(curto(j.fora))+'</span></div>'
  +'</div><div class="score">'+sc+'</div></div>'}
 var ZONAS={
 "eng.1":[[4,"z-ucl","Champions"],[5,"z-uel","Europa League"],[6,"z-uecl","Conference"]],
@@ -993,14 +1398,14 @@ function standHTML(c,quando){
  h+=t.map(function(r){
   var cls=zonaClasse(c.slug,r.pos,t.length);
   var sg=r.sg==null?"–":(r.sg>0?"+"+r.sg:r.sg);
-  return '<tr><td class="pos"><span class="zb '+cls+'">'+r.pos+'</span></td><td class="tm">'+esc(curto(r.equipa))+'</td><td>'+esc(r.j)+'</td><td class="hideS">'+esc(r.v)+'</td><td class="hideS">'+esc(r.e)+'</td><td class="hideS">'+esc(r.d)+'</td><td>'+sg+'</td><td class="pts">'+esc(r.pts)+'</td></tr>'}).join("");
+  return '<tr><td class="pos"><span class="zb '+cls+'">'+r.pos+'</span></td><td class="tm">'+crest(r.equipa,"sm")+esc(curto(r.equipa))+'</td><td>'+esc(r.j)+'</td><td class="hideS">'+esc(r.v)+'</td><td class="hideS">'+esc(r.e)+'</td><td class="hideS">'+esc(r.d)+'</td><td>'+sg+'</td><td class="pts">'+esc(r.pts)+'</td></tr>'}).join("");
  h+='</tbody></table></div>'+legenda(c.slug);
  return h}
 function leadersHTML(c){
  function card(titulo,lista,unidade){
   if(!lista||!lista.length)return '<div class="statcard"><span class="kick">'+titulo+'</span><h3>'+titulo+'</h3><p class="hint">Indisponível nesta competição por agora.</p></div>';
   return '<div class="statcard"><span class="kick">'+titulo+'</span><h3>'+titulo+'</h3>'+lista.map(function(x,i){
-   return '<div class="srow top'+(i+1)+'"><span class="rk">'+(i+1)+'</span><span class="who"><b>'+esc(x.jogador)+'</b><small>'+esc(curto(x.equipa||""))+(x.jogos?' · '+x.jogos+' jogos':'')+'</small></span><span class="val">'+esc(x.valor)+'</span></div>'}).join("")+'</div>'}
+   return '<div class="srow top'+(i+1)+'"><span class="rk">'+(i+1)+'</span><span class="who"><b>'+esc(x.jogador)+'</b><small>'+(x.equipa?crest(x.equipa,"sm"):"")+esc(curto(x.equipa||""))+(x.jogos?' · '+x.jogos+' jogos':'')+'</small></span><span class="val">'+esc(x.valor)+'</span></div>'}).join("")+'</div>'}
  if(!c.artilharia&&!c.assistencias)return"";
  return '<div class="sec"><h2>Artilharia e assistências</h2><small>top 10 · automático</small></div><div class="statgrid">'
  +card("Artilharia",c.artilharia)+card("Assistências",c.assistencias)+'</div>'}
@@ -1021,21 +1426,35 @@ if(total){
  auto.hidden=false;if(manual)manual.hidden=true;
  if(window.__paintFavs)window.__paintFavs();
 }
-/* Faixa da capa: últimos terminados (ontem+hoje) e ao vivo */
+/* Barra Hoje da capa: ao vivo primeiro, agendados de hoje, terminados de ontem/hoje */
 (d.competicoes||[]).forEach(function(c){
  (c.jogos||[]).forEach(function(j){
   var dia=j.inicio_iso?diaLisboa(new Date(j.inicio_iso)):"";
-  if((dia===hoje||dia===ontem)&&(j.estado==="post"||j.estado==="in"))
+  if((dia===hoje&&j.estado==="in")||(dia===hoje&&j.estado==="pre")||((dia===hoje||dia===ontem)&&j.estado==="post"))
    strip.push({c:c.nome,j:j})})});
-strip.sort(function(a,b){return (b.j.estado==="in")-(a.j.estado==="in")||String(b.j.inicio_iso).localeCompare(String(a.j.inicio_iso))});
+strip.sort(function(a,b){var pa=a.j.estado==="in"?0:a.j.estado==="pre"?1:2,pb=b.j.estado==="in"?0:b.j.estado==="pre"?1:2;
+ return pa-pb||String(a.j.inicio_iso).localeCompare(String(b.j.inicio_iso))});
 if(strip.length){
  $("#strip").innerHTML=strip.slice(0,14).map(function(x){
   var j=x.j,wc=j.golos_casa>j.golos_fora,wf=j.golos_fora>j.golos_casa;
-  var st=j.estado==="in"?'<span class="live" style="color:var(--l)"><span class="dot"></span>'+esc(estadoJogo(j))+'</span>':esc(x.c);
+  var st=j.estado==="in"?'<span class="live"><span class="dot"></span>'+esc(estadoJogo(j))+'</span> · '+esc(x.c)
+    :j.estado==="pre"?esc(horaLisboa(new Date(j.inicio_iso)))+" · "+esc(x.c):esc(x.c)+" · FIM";
+  var gc=j.estado==="pre"?"–":esc(j.golos_casa),gf=j.estado==="pre"?"–":esc(j.golos_fora);
   return '<button class="scard" type="button" data-go="Hoje"><small>'+st+'</small>'
-  +'<span class="ln"><span class="'+(wc?"wn":"")+'">'+esc(curto(j.casa))+'</span><b>'+esc(j.golos_casa)+'</b></span>'
-  +'<span class="ln"><span class="'+(wf?"wn":"")+'">'+esc(curto(j.fora))+'</span><b>'+esc(j.golos_fora)+'</b></span></button>'}).join("");
+  +'<span class="ln"><span class="'+(wc?"wn":"")+'">'+crest(j.casa,"sm")+esc(curto(j.casa))+'</span><b>'+gc+'</b></span>'
+  +'<span class="ln"><span class="'+(wf?"wn":"")+'">'+crest(j.fora,"sm")+esc(curto(j.fora))+'</span><b>'+gf+'</b></span></button>'}).join("");
  $$("#strip [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
+}
+/* Ao vivo / Hoje da capa: agrupado por competição, estilo app */
+if(total){
+ var av=$("#aoVivo");
+ if(av){av.innerHTML=html;if(window.__paintFavs)window.__paintFavs()}
+}
+/* Artilharia top 5 (Liga Portugal) a partir do coletor */
+var lp=porSlug["por.1"];
+if(lp&&lp.artilharia&&lp.artilharia.length&&$("#top5")){
+ $("#top5").innerHTML='<div class="statcard"><span class="kick">Liga Portugal · automático · '+quando+'</span><h3>Artilharia — top 5</h3>'
+ +lp.artilharia.slice(0,5).map(function(x,i){return '<div class="srow top'+(i+1)+'"><span class="rk">'+(i+1)+'</span><span class="who"><b>'+esc(x.jogador)+'</b><small>'+(x.equipa?crest(x.equipa,"sm"):"")+esc(curto(x.equipa||""))+(x.jogos?" · "+x.jogos+" jogos":"")+'</small></span><span class="val">'+esc(x.valor)+'</span></div>'}).join("")+'</div>';
 }
 /* Classificação + líderes nas abas de liga */
 $$(".auto-slot").forEach(function(slot){
@@ -1052,7 +1471,7 @@ $$(".auto-slot").forEach(function(slot){
 var ordem=[["eng.1","Premier League"],["esp.1","La Liga"],["ita.1","Serie A"],["ger.1","Bundesliga"],["fra.1","Ligue 1"],["por.1","Liga Portugal"],["ned.1","Eredivisie"]];
 var cards=ordem.filter(function(o){return porSlug[o[0]]&&porSlug[o[0]].tabela&&porSlug[o[0]].tabela.length})
  .map(function(o){var r=porSlug[o[0]].tabela[0];
-  return '<button class="lcard" type="button" data-go="'+o[1]+'"><small>'+o[1]+'</small><div class="who">'+esc(curto(r.equipa))+'</div><span class="pts">'+esc(r.pts)+' pontos</span> <span class="sub2">· '+esc(r.j)+' jogos</span></button>'});
+  return '<button class="lcard" type="button" data-go="'+o[1]+'"><small>'+o[1]+'</small><div class="who">'+crest(r.equipa)+esc(curto(r.equipa))+'</div><span class="pts">'+esc(r.pts)+' pontos</span> <span class="sub2">· '+esc(r.j)+' jogos</span></button>'});
 if(cards.length){
  $("#leaders").innerHTML=cards.join("");
  $$("#leaders [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
@@ -1084,66 +1503,6 @@ function rota(){
  $("#artigo").hidden=true;document.title="F·L LAB Football";
  if(!$("#capa").hidden||$("#panels").style.display==="none")capa()}
 window.addEventListener("hashchange",rota);
-/* Carrossel de destaques */
-(function(){
- var slides=["mbappe-globe-soccer","lazio-lider-supercoppa","arsenal-premier","nba-natal-wembanyama","richarlison-oficial"].map(artBySlug);
- var tr=$("#carTr"),dots=$("#carDots");if(!tr)return;
- tr.innerHTML=slides.map(function(a,i){
-  return '<a class="slide" href="#artigo/'+a.slug+'" aria-label="'+a.titulo+'"'+(i>0?' tabindex="-1"':'')+'>'
-  +'<img src="'+a.img+'" alt="'+a.alt+'" '+(i===0?'fetchpriority="high"':'loading="lazy"')+' style="object-position:'+(a.pos||"center")+'">'
-  +'<span class="veil"></span><span class="imgcred">Foto:'+(a.cred.split("· Foto:")[1]||" "+a.cred)+'</span>'
-  +'<span class="txt"><span class="kick">'+a.kick+'</span><h2>'+a.titulo+'</h2><p>'+a.sub+'</p><span class="cta">Ler o artigo →</span></span></a>'}).join("");
- dots.innerHTML=slides.map(function(a,i){return '<button type="button" role="tab" aria-label="Destaque '+(i+1)+': '+a.seccao+'" aria-current="'+(i===0)+'"></button>'}).join("");
- var idx=0,timer=null,visivel=true;
- function go(i){idx=(i+slides.length)%slides.length;
-  tr.style.transform="translateX(-"+(idx*100)+"%)";
-  $$("#carDots button").forEach(function(b,k){b.setAttribute("aria-current",k===idx)});
-  $$("#carTr .slide").forEach(function(sl,k){sl.tabIndex=k===idx?0:-1})}
- function play(){stop();if(calm)return;timer=setInterval(function(){if(visivel&&!document.hidden&&!$("#capa").hidden)go(idx+1)},5200)}
- function stop(){if(timer)clearInterval(timer);timer=null}
- $("#carPrev").addEventListener("click",function(){go(idx-1);play()});
- $("#carNext").addEventListener("click",function(){go(idx+1);play()});
- $$("#carDots button").forEach(function(b,k){b.addEventListener("click",function(){go(k);play()})});
- var car=$("#car");
- car.addEventListener("pointerenter",stop);car.addEventListener("pointerleave",play);
- car.addEventListener("focusin",stop);car.addEventListener("focusout",play);
- var x0=null;
- car.addEventListener("touchstart",function(e){x0=e.touches[0].clientX;stop()},{passive:true});
- car.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
-  if(Math.abs(dx)>45)go(idx+(dx<0?1:-1));x0=null;play()},{passive:true});
- if("IntersectionObserver" in window)new IntersectionObserver(function(en){visivel=en[0].isIntersecting}).observe(car);
- go(0);play();
-})();
-/* Cartões de secção da capa (NBA / Mercado) */
-(function(){
- var nba=artBySlug("nba-natal-wembanyama"),mer=artBySlug("richarlison-oficial");
- if($("#nbaCard"))$("#nbaCard").innerHTML=artCard(nba,true);
- if($("#mercadoCard"))$("#mercadoCard").innerHTML=artCard(mer,true);
- var sec=$("#secundarias");
- if(sec)sec.innerHTML=["palmeiras-copa-do-brasil","cr7-selecao","slavia-bayern"].map(function(slug){return artCard(artBySlug(slug),true)}).join("");
-})();
-
-/* Ticker de destaques em carrossel */
-(function(){
- var tr=$("#tkTr"),dots=$("#tkDots"),box=$("#ticker");if(!tr||!box)return;
- var items=$$("#tkTr .tk-item"),idx=0,timer=null,visivel=true;
- dots.innerHTML=items.map(function(a,i){return '<button type="button" aria-label="Destaque '+(i+1)+'" aria-current="'+(i===0)+'"></button>'}).join("");
- function go(i){idx=(i+items.length)%items.length;
-  $$("#tkDots button").forEach(function(b,k){b.setAttribute("aria-current",k===idx)});
-  items.forEach(function(a,k){a.classList.toggle("on",k===idx);a.setAttribute("aria-hidden",k!==idx);a.tabIndex=k===idx?0:-1})}
- function play(){stop();if(calm)return;timer=setInterval(function(){if(visivel&&!document.hidden&&!$("#capa").hidden)go(idx+1)},3800)}
- function stop(){if(timer)clearInterval(timer);timer=null}
- $$("#tkDots button").forEach(function(b,k){b.addEventListener("click",function(){go(k);play()})});
- box.addEventListener("pointerenter",stop);box.addEventListener("pointerleave",play);
- box.addEventListener("focusin",stop);box.addEventListener("focusout",play);
- var x0=null;
- box.addEventListener("touchstart",function(e){x0=e.touches[0].clientX;stop()},{passive:true});
- box.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
-  if(Math.abs(dx)>40)go(idx+(dx<0?1:-1));x0=null;play()},{passive:true});
- if("IntersectionObserver" in window)new IntersectionObserver(function(en){visivel=en[0].isIntersecting}).observe(box);
- go(0);play();
-})();
-
 capa();rota();
 document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.classList.add('imgfail')},true);
 </script>
