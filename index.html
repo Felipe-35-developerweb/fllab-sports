@@ -7,10 +7,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f6fc;--card:#ffffff;--tx:#10214f;--mut:#5a678f;--line:#d9e0f1;--ac:#e8530f;--w:#16915a;--d:#b57900;--l:#d63a4c;--track:#e3e8f5;--fr:#10214f;--tr:#10214f;
+:root{--bg:#f4f6fc;--card:#ffffff;--tx:#10214f;--mut:#5a678f;--line:#d9e0f1;--ac:#e8530f;--w:#16915a;--d:#2f6fb2;--l:#d63a4c;--track:#e3e8f5;--fr:#10214f;--tr:#10214f;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a45;--card:#14265f;--tx:#ffffff;--mut:#a8b4d6;--line:#26387a;--ac:#ff6a24;--w:#3ddc97;--d:#ffc247;--l:#ff6275;--track:#1c3068;--fr:#ffffff;--tr:#7d97e0;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0d1a45;--card:#14265f;--tx:#ffffff;--mut:#a8b4d6;--line:#26387a;--ac:#ff6a24;--w:#3ddc97;--d:#ffc247;--l:#ff6275;--track:#1c3068;--fr:#ffffff;--tr:#7d97e0;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a45;--card:#14265f;--tx:#ffffff;--mut:#a8b4d6;--line:#26387a;--ac:#ff6a24;--w:#3ddc97;--d:#6ab0ff;--l:#ff6275;--track:#1c3068;--fr:#ffffff;--tr:#7d97e0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1a45;--card:#14265f;--tx:#ffffff;--mut:#a8b4d6;--line:#26387a;--ac:#ff6a24;--w:#3ddc97;--d:#6ab0ff;--l:#ff6275;--track:#1c3068;--fr:#ffffff;--tr:#7d97e0;color-scheme:dark}
 *,*::before,*::after{box-sizing:inherit}
 html{height:auto;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.55 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
@@ -113,85 +113,86 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:
 
 /* ===== Podcast Noite de Champions — visual navy/dourado (ilha escura nos dois temas) ===== */
 .bloco.podcast .tag{background:#F5B93F;color:#071224}
-.podcall{display:flex;gap:16px;align-items:center;width:100%;text-align:left;cursor:pointer;border:1px solid rgba(245,185,63,.45);border-radius:16px;padding:18px;color:#fff;font:inherit;background:radial-gradient(120% 160% at 85% -20%,#1d2f6e 0%,#071224 55%);margin-bottom:10px;position:relative;overflow:hidden}
-.podcall .kick{color:#F5B93F}
-.podcall h3{font:800 23px/1.15 Montserrat,system-ui,sans-serif;margin:6px 0 4px}
-.podcall h3 em{font-style:normal;color:#F5B93F}
-.podcall p{margin:0;font-size:14px;color:#c9d4f2;max-width:48ch}
-.podmini{flex:0 0 84px;width:84px;height:84px;border-radius:12px;background:linear-gradient(150deg,#10214f,#071224);border:1px solid rgba(245,185,63,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#F5B93F;font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-align:center;padding:6px}
-.podmini svg{width:26px;height:26px}
+.bloco.podcast .podcall{display:flex;gap:16px;align-items:center;width:100%;text-align:left;cursor:pointer;border:1px solid rgba(245,185,63,.45);border-radius:16px;padding:18px;color:#fff;font:inherit;background:radial-gradient(120% 160% at 85% -20%,#1d2f6e 0%,#071224 55%);margin-bottom:10px;position:relative;overflow:hidden}
+.bloco.podcast .podcall .kick{color:#F5B93F}
+.bloco.podcast .podcall h3{font:800 23px/1.15 Montserrat,system-ui,sans-serif;margin:6px 0 4px}
+.bloco.podcast .podcall h3 em{font-style:normal;color:#F5B93F}
+.bloco.podcast .podcall p{margin:0;font-size:14px;color:#c9d4f2;max-width:48ch}
+.bloco.podcast .podmini{flex:0 0 84px;width:84px;height:84px;border-radius:12px;background:linear-gradient(150deg,#10214f,#071224);border:1px solid rgba(245,185,63,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#F5B93F;font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-align:center;padding:6px}
+.bloco.podcast .podmini svg{width:26px;height:26px}
 .pod{--gold:#F5B93F;--navy:#071224;--navy2:#0d1d42;--podtx:#eef2ff;--podmut:#aebadd}
 .pod .kick{color:var(--gold)}
-.podhero{border-radius:18px;padding:26px 22px;color:var(--podtx);background:radial-gradient(130% 170% at 90% -30%,#1d2f6e 0%,var(--navy) 58%);border:1px solid rgba(245,185,63,.35);position:relative;overflow:hidden;margin-top:20px;display:grid;grid-template-columns:1fr 210px;gap:22px}
-@media(max-width:640px){.podhero{grid-template-columns:1fr}}
-.podpill{display:inline-block;background:var(--gold);color:var(--navy);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:20px;padding:6px 14px}
-.podhero h2{font-size:40px;line-height:1.02;margin:14px 0 10px;font-weight:800;letter-spacing:-.015em;color:#fff}
-.podhero h2 em{font-style:normal;color:var(--gold)}
-.podhero p{margin:0 0 10px;color:#c9d4f2;font-size:15px;max-width:54ch}
-.podhero .abertura{font:700 17px Montserrat,system-ui,sans-serif;color:#fff}
-.podinfo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
-@media(max-width:460px){.podinfo{grid-template-columns:1fr 1fr}}
-.podinfo div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 14px}
-.podinfo small{display:block;color:var(--gold);font:800 10px Montserrat,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
-.podinfo b{font:700 15px Montserrat,system-ui,sans-serif;color:#fff}
-.podinfo span{display:block;color:var(--podmut);font-size:13px;margin-top:2px}
-.podbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-.podbtn{border-radius:24px;padding:11px 20px;font:800 13px Montserrat,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;border:1px solid rgba(245,185,63,.6)}
-.podbtn.gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
-.podbtn.dark{background:rgba(255,255,255,.05);color:#fff}
-.podcover{align-self:start;border-radius:16px;background:linear-gradient(160deg,#10214f,var(--navy) 70%);border:1px solid rgba(245,185,63,.55);padding:20px 16px;text-align:center;box-shadow:0 16px 34px rgba(0,0,0,.45)}
-.podcover svg{width:64px;height:64px;margin:4px auto 10px;display:block}
-.podcover .ct{font:800 22px/1.1 Montserrat,system-ui,sans-serif;color:#fff}
-.podcover .ct em{font-style:normal;color:var(--gold)}
-.podcover .cs{color:var(--podmut);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:8px}
-.podcover figcaption{color:var(--podmut);font-size:11px;margin-top:12px}
-.podfeat{background:linear-gradient(160deg,var(--navy2),var(--navy));border:1px solid rgba(245,185,63,.4);border-radius:18px;padding:22px;color:var(--podtx);margin-top:12px}
-.podfeat .eyebrow{color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
-.podfeat h3{font:800 25px/1.18 Montserrat,system-ui,sans-serif;margin:8px 0;color:#fff}
-.podfeat p{color:#c9d4f2;font-size:15px;margin:0 0 10px}
-.podfeat .scores{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.podfeat .scores span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:6px 13px;font-size:13.5px}
-.podfeat .scores b{color:var(--gold)}
-.chappills{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 10px}
-.chappills button{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:8px 15px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer}
-.chappills button[aria-pressed="true"]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
-.chapbar{height:6px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden;margin:8px 0}
-.chapbar i{display:block;height:100%;background:var(--gold);border-radius:3px;transition:width .35s ease}
-@media (prefers-reduced-motion:reduce){.chapbar i{transition:none}}
-.chapsum{background:rgba(255,255,255,.05);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#dbe4fb;font-size:14.5px;margin:10px 0}
-.podaudio{display:flex;gap:10px;align-items:center;background:rgba(245,185,63,.1);border:1px dashed rgba(245,185,63,.55);border-radius:12px;padding:13px 16px;color:#f3e3b3;font-size:14px;margin-top:14px}
-.epgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-@media (max-width:560px){.epgrid{grid-template-columns:1fr}}
-.ep{text-align:left;background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;color:var(--podtx);font:inherit;cursor:pointer;width:100%}
-.ep[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
-.ep .eppill{display:inline-block;background:rgba(245,185,63,.16);color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:16px;padding:4px 11px}
-.ep h3{font:700 16px/1.3 Montserrat,system-ui,sans-serif;margin:10px 0 6px;color:#fff}
-.ep p{margin:0 0 8px;color:var(--podmut);font-size:13.5px}
-.ep .sc2{font-size:13.5px;color:#c9d4f2;margin:2px 0}
-.ep .sc2 b{color:var(--gold)}
-.ep .epmeta{margin-top:10px;color:var(--podmut);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-.trgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-@media(max-width:640px){.trgrid{grid-template-columns:1fr}}
-.trcard{background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;color:var(--podtx)}
-.trcard.wide{grid-column:1/-1}
-.trcard h3{font:800 16px Montserrat,system-ui,sans-serif;margin:0 0 6px;color:#fff}
+.pod .podhero{border-radius:18px;padding:26px 22px;color:var(--podtx);background:radial-gradient(130% 170% at 90% -30%,#1d2f6e 0%,var(--navy) 58%);border:1px solid rgba(245,185,63,.35);position:relative;overflow:hidden;margin-top:20px;display:grid;grid-template-columns:1fr 210px;gap:22px}
+@media(max-width:640px){.pod .podhero{grid-template-columns:1fr}}
+.pod .podpill{display:inline-block;background:var(--gold);color:var(--navy);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:20px;padding:6px 14px}
+.pod .podhero h2{font-size:40px;line-height:1.02;margin:14px 0 10px;font-weight:800;letter-spacing:-.015em;color:#fff}
+.pod .podhero h2 em{font-style:normal;color:var(--gold)}
+.pod .podhero p{margin:0 0 10px;color:#c9d4f2;font-size:15px;max-width:54ch}
+.pod .podhero .abertura{font:700 17px Montserrat,system-ui,sans-serif;color:#fff}
+.pod .podinfo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+@media(max-width:460px){.pod .podinfo{grid-template-columns:1fr 1fr}}
+.pod .podinfo div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 14px}
+.pod .podinfo small{display:block;color:var(--gold);font:800 10px Montserrat,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.pod .podinfo b{font:700 15px Montserrat,system-ui,sans-serif;color:#fff}
+.pod .podinfo span{display:block;color:var(--podmut);font-size:13px;margin-top:2px}
+.pod .podbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.pod .podbtn{border-radius:24px;padding:11px 20px;font:800 13px Montserrat,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;border:1px solid rgba(245,185,63,.6)}
+.pod .podbtn.solid{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.pod .podbtn.dark{background:rgba(255,255,255,.05);color:#fff}
+.pod .podcover{align-self:start;border-radius:16px;background:linear-gradient(160deg,#10214f,var(--navy) 70%);border:1px solid rgba(245,185,63,.55);padding:20px 16px;text-align:center;box-shadow:0 16px 34px rgba(0,0,0,.45)}
+.pod .podcover svg{width:64px;height:64px;margin:4px auto 10px;display:block}
+.pod .podcover .ct{font:800 22px/1.1 Montserrat,system-ui,sans-serif;color:#fff}
+.pod .podcover .ct em{font-style:normal;color:var(--gold)}
+.pod .podcover .cs{color:var(--podmut);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:8px}
+.pod .podcover figcaption{color:var(--podmut);font-size:11px;margin-top:12px}
+.pod .podfeat{background:linear-gradient(160deg,var(--navy2),var(--navy));border:1px solid rgba(245,185,63,.4);border-radius:18px;padding:22px;color:var(--podtx);margin-top:12px}
+.pod .podfeat .eyebrow{color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.pod .podfeat h3{font:800 25px/1.18 Montserrat,system-ui,sans-serif;margin:8px 0;color:#fff}
+.pod .podfeat p{color:#c9d4f2;font-size:15px;margin:0 0 10px}
+.pod .podfeat .scores{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.pod .podfeat .scores span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:6px 13px;font-size:13.5px}
+.pod .podfeat .scores b{color:var(--gold)}
+.pod .chappills{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 10px}
+.pod .chappills button{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:8px 15px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer}
+.pod .chappills button[aria-pressed="true"]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.pod .chapbar{height:6px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden;margin:8px 0}
+.pod .chapbar i{display:block;height:100%;background:var(--gold);border-radius:3px;transition:width .35s ease}
+@media (prefers-reduced-motion:reduce){.pod .chapbar i{transition:none}}
+.pod .chapsum{background:rgba(255,255,255,.05);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#dbe4fb;font-size:14.5px;margin:10px 0}
+.pod .podaudio{display:flex;gap:10px;align-items:center;background:rgba(245,185,63,.1);border:1px dashed rgba(245,185,63,.55);border-radius:12px;padding:13px 16px;color:#f3e3b3;font-size:14px;margin-top:14px}
+.pod .epgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media (max-width:560px){.pod .epgrid{grid-template-columns:1fr}}
+.pod .ep{text-align:left;background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;color:var(--podtx);font:inherit;cursor:pointer;width:100%}
+.pod .ep[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.pod .ep .eppill{display:inline-block;background:rgba(245,185,63,.16);color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:16px;padding:4px 11px}
+.pod .ep h3{font:700 16px/1.3 Montserrat,system-ui,sans-serif;margin:10px 0 6px;color:#fff}
+.pod .ep p{margin:0 0 8px;color:var(--podmut);font-size:13.5px}
+.pod .ep .sc2{font-size:13.5px;color:#c9d4f2;margin:2px 0}
+.pod .ep .sc2 b{color:var(--gold)}
+.pod .ep .epmeta{margin-top:10px;color:var(--podmut);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.pod .trgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media(max-width:640px){.pod .trgrid{grid-template-columns:1fr}}
+.pod .trcard{background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;color:var(--podtx)}
+.pod .trcard.wide{grid-column:1/-1}
+.pod .trcard h3{font:800 16px Montserrat,system-ui,sans-serif;margin:0 0 6px;color:#fff}
 .trlist{margin:0;padding:0;list-style:none}
 .trlist li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px}
 .trlist li:last-child{border-bottom:0}
 .trlist small{display:block;color:var(--podmut);font-size:12.5px;margin-top:2px}
-.centralpills{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 12px}
-.centralpills button{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:20px;padding:8px 16px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer}
-.centralpills button[aria-pressed="true"]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
-.centralpanel{background:var(--navy);border:1px solid rgba(245,185,63,.35);border-radius:16px;padding:20px;color:var(--podtx)}
-.centralpanel h3{font:800 21px Montserrat,system-ui,sans-serif;margin:6px 0;color:#fff}
-.centralpanel p{color:#c9d4f2;font-size:14.5px;margin:0 0 10px}
-.centralpanel .curio{background:rgba(255,255,255,.05);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#dbe4fb;font-size:14.5px;margin:12px 0}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
-@media (max-width:560px){.steps{grid-template-columns:1fr}}
-.step{background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;color:var(--podtx)}
-.step b{display:block;font:800 24px Montserrat,system-ui,sans-serif;color:var(--gold)}
-.step h3{font:700 15px Montserrat,system-ui,sans-serif;margin:4px 0;color:#fff}
-.step p{margin:0;color:var(--podmut);font-size:13.5px}
+.pod .centralpills{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 12px}
+.pod .centralpills button{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:20px;padding:8px 16px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer}
+.pod .centralpills button[aria-pressed="true"]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.pod .centralpanel .eyebrow{display:block;color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
+.pod .centralpanel{background:var(--navy);border:1px solid rgba(245,185,63,.35);border-radius:16px;padding:20px;color:var(--podtx)}
+.pod .centralpanel h3{font:800 21px Montserrat,system-ui,sans-serif;margin:6px 0;color:#fff}
+.pod .centralpanel p{color:#c9d4f2;font-size:14.5px;margin:0 0 10px}
+.pod .centralpanel .curio{background:rgba(255,255,255,.05);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#dbe4fb;font-size:14.5px;margin:12px 0}
+.pod .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+@media (max-width:560px){.pod .steps{grid-template-columns:1fr}}
+.pod .step{background:var(--navy);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;color:var(--podtx)}
+.pod .step b{display:block;font:800 24px Montserrat,system-ui,sans-serif;color:var(--gold)}
+.pod .step h3{font:700 15px Montserrat,system-ui,sans-serif;margin:4px 0;color:#fff}
+.pod .step p{margin:0;color:var(--podmut);font-size:13.5px}
 
 /* ===== Hoje: resultados do dia + favoritos locais ===== */
 .hjogo{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
@@ -255,24 +256,24 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:
 .award p{margin:0;color:var(--mut);font-size:14px}
 .award .src{font-size:12px;margin-top:8px}
 /* ===== Globe Soccer na capa ===== */
-.globe{display:block;width:100%;text-align:left;cursor:pointer;color:#fff;border:0;border-radius:14px;padding:22px;margin-top:14px;position:relative;overflow:hidden;background:linear-gradient(135deg,#0d1a45,#3a2c05 70%,#8a6d1a);font:inherit}
-.globe::after{content:"";position:absolute;right:-40px;bottom:-70px;width:180px;height:180px;border:24px solid rgba(232,192,74,.3);border-radius:50%}
-.globe .kick{color:#e8c04a}
+.globe{display:block;width:100%;text-align:left;cursor:pointer;color:#fff;border:0;border-radius:8px;padding:22px;margin-top:14px;position:relative;overflow:hidden;background:linear-gradient(135deg,#0d1a45,#16307a 70%,#e8530f 140%);font:inherit}
+.globe::after{content:"";position:absolute;right:-40px;bottom:-70px;width:180px;height:180px;border:24px solid rgba(232,83,15,.35);border-radius:50%}
+.globe .kick{color:#ff8a4c}
 .globe h2{font-size:27px;line-height:1.12;margin:8px 0;position:relative;z-index:1}
-.globe p{margin:0;color:#e6ddc4;font-size:15px;max-width:50ch;position:relative;z-index:1}
-.globe .cta{display:inline-block;margin-top:14px;font:700 13px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:3px solid #e8c04a;padding-bottom:2px;position:relative;z-index:1}
+.globe p{margin:0;color:#dbe4fb;font-size:15px;max-width:50ch;position:relative;z-index:1}
+.globe .cta{display:inline-block;margin-top:14px;font:700 13px Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:3px solid var(--ac);padding-bottom:2px;position:relative;z-index:1}
 
 /* Capa jornal desportivo com imagens */
 .ticker{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:18px 0 14px;padding-bottom:2px}
 .ticker::-webkit-scrollbar{display:none}
 .ticker span{flex:0 0 auto;font:700 12px Montserrat,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:6px 12px;background:var(--card)}
 .ticker b{color:var(--ac)}
-.manchete{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;min-height:430px;text-align:left;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;color:#fff;background:linear-gradient(150deg,#16307a,#0d1a45 60%,#3a2c05);margin:0 0 14px;box-shadow:0 14px 34px rgba(13,26,69,.35);font:inherit}
+.manchete{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;min-height:430px;text-align:left;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;color:#fff;background:linear-gradient(150deg,#16307a,#0d1a45 60%,#071224);margin:0 0 14px;box-shadow:0 14px 34px rgba(13,26,69,.35);font:inherit}
 .manchete img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:480px){.manchete{min-height:400px}}
 .manchete .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,40,.05) 25%,rgba(8,15,40,.55) 55%,rgba(8,15,40,.95) 100%)}
 .manchete .txt{position:relative;z-index:1;padding:120px 22px 22px}
-.manchete .kick{color:#ffc247}
+.manchete .kick{color:#ff8a4c}
 .manchete h2{font-size:38px;line-height:1.02;margin:8px 0 10px;font-weight:800;letter-spacing:-.015em;text-transform:uppercase}
 @media(max-width:480px){.manchete h2{font-size:31px}}
 .manchete p{margin:0;color:#e6ebfb;font-size:15px;max-width:56ch}
@@ -305,7 +306,7 @@ img.imgfail{display:none!important}
 .slide .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,40,.04) 22%,rgba(8,15,40,.55) 55%,rgba(8,15,40,.96) 100%)}
 .slide .txt{position:relative;z-index:1;padding:110px 64px 54px}
 @media(max-width:480px){.slide .txt{padding:100px 58px 54px}}
-.slide .kick{color:#ffc247}
+.slide .kick{color:#ff8a4c}
 .slide h2{font-size:36px;line-height:1.03;margin:8px 0 10px;font-weight:800;letter-spacing:-.015em}
 @media(max-width:480px){.slide h2{font-size:30px}}
 .slide p{margin:0;color:#e6ebfb;font-size:15px;max-width:56ch}
@@ -320,8 +321,7 @@ img.imgfail{display:none!important}
 .bloco-h .tag{font:800 12px Montserrat,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;background:var(--tx);color:var(--bg);padding:5px 12px;border-radius:4px}
 .bloco-h h2{margin:0;font-size:23px}
 .bloco-h .vertudo{margin-left:auto;background:none;border:0;color:var(--ac);font:700 13px Montserrat,system-ui,sans-serif;cursor:pointer;white-space:nowrap;padding:6px 0}
-.bloco.nba .tag{background:#c8102e;color:#fff}.bloco.mercado .tag{background:#16915a;color:#fff}
-.bloco.podcast .tag{background:#8a6d1a;color:#fff}.bloco.premios .tag{background:#a87b00;color:#fff}
+/* tags de secção: laranja F·L (podcast mantém dourado, ver .bloco.podcast .tag) */
 .artcard{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--tx);font:inherit;cursor:pointer;padding:0;margin-bottom:10px;text-decoration:none}
 .artcard img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block;background:linear-gradient(135deg,#16307a,#0d1a45)}
 .artcard .in{padding:14px 16px}
@@ -349,64 +349,137 @@ img.imgfail{display:none!important}
 .relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:460px){.relgrid{grid-template-columns:1fr}}
 
-/* ===== FUSÃO A+B: capa jornal × ilha navy/dourado do podcast ===== */
-:root{--navy:#071224;--navy2:#0b1b33;--gold:#F5B93F}
+/* ===== CAPA JORNAL 29/12/2026 — padrões Marca/A Bola/Gazzetta/Corriere, identidade navy/laranja/branco.
+   Dourado só dentro de .pod / .podcall / .bloco.podcast (Noite de Champions). ===== */
+:root{--navy:#071224;--navy2:#0b1b33;--paper:#faf8f3;--bg:#faf8f3;--card:#ffffff;--tx:#0a1a3a;--mut:#5a678f;--line:#ddd9cc;--track:#e9e6da;--fr:#0a1a3a;--tr:#8fa0c4}
+:root[data-theme="dark"]{--bg:#081426;--card:#0e2049;--tx:#ffffff;--mut:#a8b4d6;--line:#22386e;--track:#16295c;--fr:#ffffff;--tr:#7d97e0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081426;--card:#0e2049;--tx:#ffffff;--mut:#a8b4d6;--line:#22386e;--track:#16295c;--fr:#ffffff;--tr:#7d97e0}}
 body{font-family:Inter,system-ui,sans-serif}
-h1,h2,h3,.wm,.slide h2,.bloco-h h2{font-family:Archivo,Montserrat,system-ui,sans-serif}
-.hero{margin:14px -4px 0;padding:24px 22px 26px;border-radius:24px;color:#fff;background:radial-gradient(130% 170% at 88% -30%,#1d2f6e 0%,var(--navy2) 48%,var(--navy) 100%);box-shadow:0 18px 40px rgba(7,18,36,.35);overflow:hidden}
-.hero::before{top:14px;left:14px;border-color:rgba(245,185,63,.85)}
-.hero::after{bottom:14px;right:14px;border-color:var(--ac)}
-.hero .sub{color:#aebadd}
-.hero .th{border-color:rgba(255,255,255,.28);color:#fff;background:rgba(255,255,255,.06)}
-.hero h1 em{color:var(--gold);font-style:normal}
-.hero .m-nv{fill:#fff}.hero .m-tr path{stroke:rgba(255,255,255,.35)}
-/* Ticker em carrossel */
-.ticker{position:relative;display:block;overflow:hidden;margin:16px 0 14px;padding:0;border-radius:16px;background:linear-gradient(90deg,var(--navy),var(--navy2));border:1px solid rgba(245,185,63,.35);box-shadow:0 10px 26px rgba(7,18,36,.28)}
-.ticker .tk-label{position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;padding:0 14px;background:var(--gold);color:var(--navy);font:900 11px Archivo,Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.ticker .tk-view{overflow:hidden;margin-left:86px}
-.ticker .tk-tr{display:flex;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-@media (prefers-reduced-motion:reduce){.ticker .tk-tr{transition:none}}
-.ticker .tk-item{flex:0 0 100%;min-width:0;display:flex;align-items:center;gap:10px;padding:13px 44px 13px 16px;color:#fff;text-decoration:none;font:700 13.5px Archivo,Montserrat,sans-serif;letter-spacing:.02em;white-space:normal;line-height:1.3}
-.ticker .tk-item b{color:var(--gold);font-weight:900;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px;white-space:nowrap}
-.ticker .tk-item span{min-width:0}
-.ticker .tk-dots{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:flex;gap:5px;z-index:2}
+main{max-width:1120px;margin:0 auto;padding:0 20px 56px}
+@media(max-width:640px){main{padding:0 14px 48px}}
+h1,h2,h3,.wm,.slide h2,.bloco-h h2,.dcard h3,.artcard h3{font-family:Archivo,Montserrat,system-ui,sans-serif}
+.kick{font-family:Archivo,Montserrat,sans-serif;font-weight:800;color:var(--ac)}
+/* Masthead de jornal */
+.hero{margin:0;padding:14px 0 16px;border-top:8px solid var(--fr);border-bottom:3px solid var(--fr);background:none;box-shadow:none;border-radius:0;overflow:visible;color:var(--tx)}
+.hero::before,.hero::after{content:none}
+.mast-top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;font:700 11.5px Archivo,Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.mast-top .mast-date{color:var(--tx);text-transform:none;letter-spacing:.02em;font-size:12.5px}
+.hero .th{border:1px solid var(--line);color:var(--tx);background:var(--card);border-radius:20px;padding:5px 14px;font:700 12px Archivo,Montserrat,sans-serif;cursor:pointer;flex:none}
+.mast-main{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px}
+.hero .logo{color:var(--tx)}
+.hero .logo svg{width:46px;height:48px}
+.hero .wm{font:900 38px/0.95 Archivo,Montserrat,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.hero .wm small{font:800 11px Archivo,Montserrat,sans-serif;letter-spacing:.52em;margin-top:6px;color:var(--ac)}
+.hero .hm{width:84px;flex:none;cursor:pointer}
+.hero .m-nv{fill:var(--fr)}
+.mast-sub{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:12px}
+.hero h1{font:900 24px/1.05 Archivo,Montserrat,sans-serif;margin:0;letter-spacing:-.01em}
+.hero h1 em{color:var(--ac);font-style:normal}
+.hero .sub{color:var(--mut);margin:0;font-size:14px}
+@media(max-width:560px){.mast-loc{display:none}.hero .wm{font-size:27px}.hero .logo svg{width:34px;height:36px}.hero .hm{width:58px}.hero h1{font-size:20px}.mast-top{font-size:10.5px}}
+/* Barra de secções sólida navy (grupos existentes) */
+.grp{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;margin:0 -20px;background:var(--navy);padding:0 8px}
+@media(max-width:640px){.grp{margin:0 -14px}}
+.grp::-webkit-scrollbar{display:none}
+.grp button{flex:0 0 auto;background:none;border:0;border-radius:0;color:#fff;padding:13px 15px;font:800 12.5px Archivo,Montserrat,sans-serif;letter-spacing:.09em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.grp button:hover{color:#ffb38a}
+.grp button[aria-selected="true"]{background:var(--ac);color:#fff}
+.tabs{border-bottom:2px solid var(--fr);margin:0 0 6px}
+.tabs button{font:800 13px Archivo,Montserrat,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);padding:13px 13px}
+.tabs button[aria-selected="true"]{color:var(--tx)}
+/* Ticker sem sobreposição: etiqueta fixa + área própria com fade + pontos fora do texto */
+.ticker{display:flex;align-items:stretch;gap:0;overflow:hidden;margin:14px 0 0;padding:0;border-radius:4px;background:var(--navy);border:1px solid var(--line);box-shadow:none}
+.ticker .tk-label{flex:0 0 auto;display:flex;align-items:center;padding:0 16px;background:var(--ac);color:#fff;font:900 11px Archivo,Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.ticker .tk-view{flex:1 1 auto;min-width:0;position:relative;min-height:60px;overflow:hidden}
+.ticker .tk-tr{position:absolute;inset:0}
+.ticker .tk-item{position:absolute;inset:0;display:flex;align-items:center;flex-wrap:wrap;align-content:center;gap:2px 12px;padding:8px 16px;color:#fff;text-decoration:none;font:700 14.5px Archivo,Montserrat,sans-serif;line-height:1.3;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s}
+.ticker .tk-item.on{opacity:1;visibility:visible}
+@media (prefers-reduced-motion:reduce){.ticker .tk-item{transition:none}}
+.ticker .tk-item b{color:var(--ac);font-weight:900;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px;white-space:nowrap}
+.ticker .tk-item span{min-width:0;overflow-wrap:break-word}
+.ticker .tk-dots{flex:0 0 auto;display:flex;align-items:center;gap:6px;padding:0 14px 0 4px}
 .ticker .tk-dots button{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
-.ticker .tk-dots button[aria-current="true"]{background:var(--gold);width:18px;border-radius:4px}
-@media(max-width:480px){.ticker .tk-label{padding:0 10px;font-size:10px}.ticker .tk-view{margin-left:72px}.ticker .tk-item{padding:12px 40px 12px 12px;font-size:13px}}
-/* Carrossel principal refinado */
-.car{border-radius:24px;background:var(--navy);box-shadow:0 20px 44px rgba(7,18,36,.4)}
-.slide .veil{background:linear-gradient(180deg,rgba(7,18,36,.02) 18%,rgba(7,18,36,.5) 52%,rgba(7,18,36,.97) 100%)}
-.slide .kick{color:var(--gold);font-family:Archivo,Montserrat,sans-serif;font-weight:800}
-.slide h2{font-weight:900;letter-spacing:-.02em}
-.slide .cta{background:var(--gold);color:var(--navy);font-family:Archivo,Montserrat,sans-serif;font-weight:800}
-.car-btn{background:rgba(7,18,36,.6);border:1px solid rgba(255,255,255,.25)}
-.car-dots button[aria-current="true"]{background:var(--gold)}
-/* Secções editoriais */
-.bloco{margin-top:40px}
-.bloco-h{border-top:0;padding-top:0;gap:12px}
-.bloco-h .tag{background:var(--navy);color:var(--gold);border-radius:20px;padding:6px 14px;font-family:Archivo,Montserrat,sans-serif}
-.bloco-h h2{font-weight:900;letter-spacing:-.015em}
-.bloco-h .vertudo{color:var(--ac)}
-.dcard,.artcard,.statcard,.award{border-radius:16px;box-shadow:0 8px 22px rgba(7,18,36,.08)}
-.dcard{border-top:0;border-left:5px solid var(--gold);padding:16px 18px}
-.dcard .thumb{width:calc(100% + 36px);margin:-16px -18px 12px;border-radius:12px 12px 0 0}
+.ticker .tk-dots button[aria-current="true"]{background:var(--ac);width:18px;border-radius:4px}
+@media(max-width:560px){.ticker .tk-view{min-height:70px}.ticker .tk-label{padding:0 10px;font-size:10px;letter-spacing:.1em}.ticker .tk-item{padding:8px 10px;font-size:13.5px;gap:1px 8px}.ticker .tk-dots{padding:0 10px 0 2px;gap:5px}}
+/* Faixa de resultados (scores strip do coletor) */
+.scoresbar{margin-top:14px}
+.scores-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.scores-h h2{margin:0;font:900 13px Archivo,Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.scores-h h2::before{content:"";display:inline-block;width:9px;height:9px;background:var(--ac);margin-right:8px}
+.scores-h .vertudo{margin-left:auto;background:none;border:0;color:var(--ac);font:800 12.5px Archivo,Montserrat,sans-serif;cursor:pointer;padding:4px 0;white-space:nowrap}
+.strip{margin:0;padding:2px 2px 8px}
+.scard{border-radius:4px;border-top:3px solid var(--fr);box-shadow:none}
+.scard small{color:var(--ac)}
+/* Manchete principal 2/3 + rail 1/3 */
+.front{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:16px;align-items:start}
+@media(max-width:900px){.front{grid-template-columns:1fr}}
+.car{border-radius:6px;background:var(--navy);box-shadow:0 14px 34px rgba(7,18,36,.28);margin:0}
+.slide{min-height:480px}
+@media(max-width:560px){.slide{min-height:430px}}
+.slide .veil{background:linear-gradient(180deg,rgba(7,18,36,.02) 30%,rgba(7,18,36,.35) 62%,rgba(7,18,36,.72) 100%)}
+.slide .txt{position:relative;z-index:1;margin:0;padding:18px 58px 52px;background:var(--navy);border-top:4px solid var(--ac)}
+@media(max-width:560px){.slide .txt{padding:16px 20px 52px}}
+.slide .kick{color:#ff8a4c;font-family:Archivo,Montserrat,sans-serif;font-weight:800}
+.slide h2{font:900 38px/1.02 Archivo,Montserrat,sans-serif;letter-spacing:-.015em;margin:8px 0 10px}
+@media(max-width:560px){.slide h2{font-size:29px}}
+.slide p{color:#dbe4fb}
+.slide .cta{background:var(--ac);color:#fff;font-family:Archivo,Montserrat,sans-serif;font-weight:800;border-radius:4px}
+.car-btn{top:40%;background:rgba(7,18,36,.62);border:1px solid rgba(255,255,255,.3)}
+.car-dots button[aria-current="true"]{background:var(--ac)}
+/* Mais lidas numerada */
+.maislidas{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--fr);border-radius:4px;padding:16px 18px 8px}
+.maislidas h2{margin:0 0 6px;font:900 17px Archivo,Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.maislidas h2 span{color:var(--ac)}
+.maislidas ol{list-style:none;margin:0;padding:0;counter-reset:ml}
+.maislidas li{counter-increment:ml;border-top:1px solid var(--line)}
+.maislidas a{display:flex;gap:14px;align-items:flex-start;padding:12px 0;text-decoration:none;color:var(--tx)}
+.maislidas a::before{content:counter(ml);font:900 30px/1 Archivo,Montserrat,sans-serif;color:var(--ac);flex:0 0 26px;text-align:center}
+.maislidas .ml-t{display:block;font:800 15.5px/1.25 Archivo,Montserrat,sans-serif}
+.maislidas .ml-s{display:block;color:var(--mut);font:700 10.5px Archivo,Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+/* Secundárias com foto + etiqueta de secção */
+.secundarias{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.secundarias{grid-template-columns:1fr}}
+.secundarias .artcard{margin:0}
+.secundarias .artcard .kick{background:var(--navy);color:#ff8a4c;padding:4px 10px;border-radius:3px}
+.sec{margin:30px 0 12px}
+.sec::before{background:var(--ac);border-radius:0}
+.sec h2{font:900 20px Archivo,Montserrat,sans-serif;letter-spacing:-.01em}
+/* Blocos por secção: régua grossa + tag laranja (podcast: tag dourada) */
+.bloco{margin-top:38px}
+.bloco-h{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;border-top:4px solid var(--fr);padding-top:12px;margin-bottom:14px}
+.bloco-h .tag{background:var(--ac);color:#fff;border-radius:3px;padding:6px 13px;font:900 11.5px Archivo,Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.bloco.podcast .tag{background:#F5B93F;color:#071224}
+.bloco-h h2{margin:0;font:900 25px/1.05 Archivo,Montserrat,sans-serif;letter-spacing:-.015em}
+.bloco-h .vertudo{margin-left:auto;background:none;border:0;color:var(--ac);font:800 13px Archivo,Montserrat,sans-serif;cursor:pointer;white-space:nowrap;padding:6px 0}
+.dcard,.artcard,.statcard,.award{border-radius:6px;box-shadow:0 4px 14px rgba(7,18,36,.06)}
+.dcard{border-top:1px solid var(--line);border-left:5px solid var(--ac);padding:16px 18px}
+.dcard .thumb{width:calc(100% + 36px);margin:-16px -18px 12px;border-radius:4px 4px 0 0}
+.dcard h3{font:800 19px/1.2 Archivo,Montserrat,sans-serif}
 .artcard img{aspect-ratio:16/8}
-.kick{font-family:Archivo,Montserrat,sans-serif;font-weight:800}
-.podcall{border-radius:24px;padding:24px}
-.grp button{border-radius:20px;font-family:Archivo,Montserrat,sans-serif;font-weight:700}
-.grp button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:var(--gold)}
-/* Artigo refinado */
-#artigo>.kick{color:#b57900}
-.art-fig{border-radius:20px;box-shadow:0 16px 36px rgba(7,18,36,.25)}
-#artigo h2.art-t{font-family:Archivo,Montserrat,sans-serif;font-weight:900}
-.art-back{border-radius:20px}
-.relgrid .artcard{border-radius:16px}
+.artcard h3{font:800 20px/1.18 Archivo,Montserrat,sans-serif}
+.bloco.podcast .podcall{border-radius:10px;padding:24px}
+/* Artigo e painéis em largura de leitura */
+#artigo{max-width:780px;margin:22px auto 0}
+#artigo>.kick{color:var(--ac)}
+.art-fig{border-radius:6px;box-shadow:0 10px 26px rgba(7,18,36,.18)}
+#artigo h2.art-t{font:900 36px/1.05 Archivo,Montserrat,sans-serif;letter-spacing:-.015em}
+@media(max-width:560px){#artigo h2.art-t{font-size:29px}}
+.art-back{border-radius:4px}
+.relgrid .artcard{border-radius:6px}
+.panel .artcard{max-width:880px;margin-left:auto;margin-right:auto}
+.pod{max-width:980px;margin:0 auto}
+.note{border-top:1px solid var(--line);padding-top:12px}
 </style>
 <script>document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.style.display='none'},true);</script>
 </head>
 <body>
 <main>
-<header class="hero"><div class="top"><a class="logo" href="#topo" aria-label="F·L LAB Football"><span id="hm0"></span><span class="wm">F·L <i>LAB</i><small>FOOTBALL</small></span></a><button class="th" id="th" type="button">Claro</button></div><div class="hb"><div><h1>Todo o futebol, em <em>dados</em>.</h1><p class="sub">Futebol e NBA até 28/12 · horários de Lisboa</p></div><div class="hm" id="hm" title="Toque para ver de novo"></div></div></header>
+<header class="hero">
+<div class="mast-top"><span class="mast-date" id="mastDate">Edição do dia</span><span class="mast-loc">Lisboa · horários locais</span><button class="th" id="th" type="button">Escuro</button></div>
+<div class="mast-main"><a class="logo" href="#topo" aria-label="F·L LAB Football"><span id="hm0"></span><span class="wm">F·L <i>LAB</i><small>FOOTBALL</small></span></a><div class="hm" id="hm" title="Toque para ver de novo"></div></div>
+<div class="mast-sub"><h1>Todo o futebol, em <em>dados</em>.</h1><p class="sub">Futebol e NBA até 28/12 · resultados de hora a hora</p></div>
+</header>
+<nav class="grp" id="grp" aria-label="Secções"></nav>
 
 <section id="capa" aria-label="Capa">
 <div class="ticker" id="ticker" role="region" aria-roledescription="carrossel" aria-label="Destaques em linha"><span class="tk-label">Destaques</span><div class="tk-view"><div class="tk-tr" id="tkTr">
@@ -416,16 +489,30 @@ h1,h2,h3,.wm,.slide h2,.bloco-h h2{font-family:Archivo,Montserrat,system-ui,sans
 <a class="tk-item" href="#artigo/nba-natal-wembanyama"><b>NBA</b><span>Wembanyama faz 41 no Natal</span></a>
 <a class="tk-item" href="#artigo/richarlison-oficial"><b>Mercado</b><span>Richarlison oficial no Trabzonspor</span></a>
 </div></div><div class="tk-dots" id="tkDots" aria-label="Escolher destaque"></div></div>
-<div class="car" id="car" role="region" aria-roledescription="carrossel" aria-label="Destaques do dia">
+<div class="scoresbar"><div class="scores-h"><h2>Resultados</h2><button class="vertudo" type="button" data-go="Hoje">Todos os jogos →</button></div>
+<div class="strip" id="strip" aria-label="Últimos resultados"></div></div>
+
+<div class="front">
+<div class="car" id="car" role="region" aria-roledescription="carrossel" aria-label="Manchete principal">
 <div class="car-tr" id="carTr"></div>
 <button class="car-btn prev" id="carPrev" type="button" aria-label="Destaque anterior">‹</button>
 <button class="car-btn next" id="carNext" type="button" aria-label="Destaque seguinte">›</button>
 <div class="car-dots" id="carDots" role="tablist" aria-label="Escolher destaque"></div>
 </div>
+<aside class="maislidas" aria-label="Mais lidas"><h2>Mais <span>lidas</span></h2><ol>
+<li><a href="#artigo/mbappe-globe-soccer"><span><span class="ml-t">Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu</span><span class="ml-s">Globe Soccer Awards 2026</span></span></a></li>
+<li><a href="#artigo/lazio-lider-supercoppa"><span><span class="ml-t">Lazio campeã e líder invicta: a semana é biancoceleste</span><span class="ml-s">Serie A · Supercoppa</span></span></a></li>
+<li><a href="#artigo/arsenal-premier"><span><span class="ml-t">Arsenal segura a liderança, City não descola</span><span class="ml-s">Premier League</span></span></a></li>
+<li><a href="#artigo/nba-natal-wembanyama"><span><span class="ml-t">Wembanyama faz 41 e cala o Garden no Natal da NBA</span><span class="ml-s">NBA</span></span></a></li>
+<li><a href="#artigo/richarlison-oficial"><span><span class="ml-t">Richarlison troca o Tottenham pelo Trabzonspor</span><span class="ml-s">Mercado da bola</span></span></a></li>
+</ol></aside>
+</div>
+
+<div class="sec"><h2>Em destaque</h2><small>para ler a seguir</small></div>
+<div class="secundarias" id="secundarias"></div>
 
 <div class="bloco futebol">
 <div class="bloco-h"><span class="tag">Futebol</span><h2>Resultados e líderes</h2><button class="vertudo" type="button" data-go="Hoje">Ver tudo →</button></div>
-<div class="strip" id="strip" aria-label="Últimos resultados"></div>
 <div class="sec"><h2>Líderes das ligas</h2><small>toque para abrir a tabela</small></div>
 <div class="leaders" id="leaders"></div>
 <div class="minirow" style="margin-top:12px">
@@ -463,7 +550,6 @@ h1,h2,h3,.wm,.slide h2,.bloco-h h2{font-family:Archivo,Montserrat,system-ui,sans
 </div>
 </section>
 <section id="artigo" aria-label="Artigo" hidden></section>
-<nav class="grp" id="grp" aria-label="Secções"></nav>
 <nav class="tabs" role="tablist" id="tabs"><span class="ul" id="ul"></span></nav>
 <div id="panels"></div>
 <p class="note">Fotografias reais com licença livre (Wikimedia Commons), sem imagens geradas por IA: Mbappé pela França no Mundial 2026 — <a href="https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-212.jpg" target="_blank" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Estádio Olímpico de Roma, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg" target="_blank" rel="noopener">Messapi</a>, CC BY-SA 4.0; adepto da Lazio na Curva Nord, 2007 — <a href="https://commons.wikimedia.org/wiki/File:Tifosi_curva_nord_lazio.jpg" target="_blank" rel="noopener">Andrew</a>, CC BY-SA 3.0; Cristiano Ronaldo no Al-Nassr, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_23.jpg" target="_blank" rel="noopener">Mehdi Marizad</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Victor Wembanyama nos Spurs, NBA Cup 2025 — <a href="https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg" target="_blank" rel="noopener">Daiei Onoguchi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; Emirates Stadium, casa do Arsenal, 2022 — <a href="https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg" target="_blank" rel="noopener">Arne Müseler</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>; Tottenham Hotspur Stadium, 2020 — <a href="https://commons.wikimedia.org/wiki/File:South_stand_of_Tottenham_Hotspur_Stadium,_December_2020.jpg" target="_blank" rel="noopener">Hzh</a>, CC BY-SA 4.0. Curva Nord da Lazio no Olímpico, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Curva_Nord_Lazio-Milan.jpg" target="_blank" rel="noopener">Tremebondo89</a>, CC BY-SA 4.0; Arsenal em ação no Emirates, 2015 — <a href="https://commons.wikimedia.org/wiki/File:Emirates_Cup_-_Arsenal_v_Wolfsburg_(20012494129).jpg" target="_blank" rel="noopener">DSanchez17</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>; troféus do Globe Soccer, gala de 2012 — <a href="https://commons.wikimedia.org/wiki/File:Globe_Soccer_Awards.jpg" target="_blank" rel="noopener">Andreab 69</a>, CC BY-SA 3.0; Parc des Princes, 2021 — <a href="https://commons.wikimedia.org/wiki/File:Parc_des_Princes_Paris_Saint_Germain_z_02.jpg" target="_blank" rel="noopener">Zakarie Faibis</a>, CC BY-SA 4.0; Estádio da Luz, 2023 — <a href="https://commons.wikimedia.org/wiki/File:Estadio_da_Luz,_del_equipo_de_Benfica_en_Lisboa_Portugal.jpg" target="_blank" rel="noopener">Cismaciew</a>, CC BY-SA 4.0; Allianz Parque, 2024 — <a href="https://commons.wikimedia.org/wiki/File:Allianz_Parque_-_Palmeiras_X_San_Lorenzo.jpg" target="_blank" rel="noopener">Leonef</a>, CC BY-SA 4.0. Fotos recortadas/redimensionadas para a página.</p>
@@ -604,11 +690,11 @@ return '<button class="ep" type="button" data-ep="'+i+'" aria-pressed="'+!!sel+'
 +'<div class="epmeta">'+e.data+' · '+e.dur+'</div></button>'}
 function centralPanel(i){
 var c=CENTRAL[i];
-var h='<span class="eyebrow" style="color:var(--gold);font:800 11px Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase">Central das ligas · podcast atualizado a '+c[1]+'</span>';
+var h='<span class="eyebrow">Central das ligas · podcast atualizado a '+c[1]+'</span>';
 h+='<h3>'+c[0]+' — '+c[3]+'</h3><p>'+c[4]+'</p>';
 h+='<div class="curio">'+c[5]+'</div>';
 h+='<div class="podbtns">';
-if(c[6]>=0)h+='<button class="podbtn gold" type="button" data-ep-liga="'+c[6]+'">Ouvir o episódio da liga</button>';
+if(c[6]>=0)h+='<button class="podbtn solid" type="button" data-ep-liga="'+c[6]+'">Ouvir o episódio da liga</button>';
 h+='<button class="podbtn dark" type="button" data-goto2="'+c[2]+'">Abrir a aba '+c[0]+' →</button></div>';
 return h}
 function podcastH(){
@@ -616,7 +702,7 @@ var ball='<svg viewBox="0 0 100 100" role="img" aria-label="Bola dourada do Noit
 var h='<div class="pod">';
 h+='<div class="podhero"><div><span class="podpill">Um podcast por liga · Muse e Alex</span><h2>Noite de <em>Champions</em></h2><p class="abertura">“E aí, galera, mais um podcast!”</p><p>Um episódio pós-jornada por competição — Champions, Liga Europa, Conference, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie e Liga Portugal — com tabela, placares, estatísticas, análise e a curiosidade da rodada.</p>';
 h+='<div class="podinfo"><div><small>Apresentador</small><b>Muse</b><span>conduz cada episódio</span></div><div><small>Comentarista</small><b>Alex</b><span>análise e opinião</span></div><div><small>Formato</small><b>Um por liga</b><span>±7 minutos por episódio</span></div><div><small>Transferências</small><b>Segundas e quintas · 21h</b><span>Lisboa · 10–12 minutos</span></div></div>';
-h+='<div class="podbtns"><button class="podbtn gold" type="button" data-podscroll="podEps">Ver episódios</button><button class="podbtn dark" type="button" data-podscroll="podCentral">Central das ligas</button></div></div>';
+h+='<div class="podbtns"><button class="podbtn solid" type="button" data-podscroll="podEps">Ver episódios</button><button class="podbtn dark" type="button" data-podscroll="podCentral">Central das ligas</button></div></div>';
 h+='<figure class="podcover" style="margin:0">'+ball+'<div class="ct">Noite de<br><em>Champions</em></div><div class="cs">Muse + Alex · pós-jornada</div><figcaption>Capa do podcast</figcaption></figure></div>';
 h+='<div class="sec" id="podFeatSec"><h2>Episódio em destaque</h2><small>toque num capítulo</small></div>';
 h+='<article class="podfeat" id="podFeat" data-ep-atual="0">'+podFeat(0,0)+'</article>';
@@ -659,7 +745,7 @@ var pm=[
 ["Liga Portugal","Gabri Veiga · FC Porto","39,81% dos votos dos treinadores; Diogo Costa guarda-redes do mês e Farioli treinador do mês. Anunciado a 10/12.","https://foradejogo.pt/gabri-veiga-melhor-do-mes-liga-portugal/118973/","Fora de Jogo"]];
 h+=pm.map(function(x){return '<div class="award"><span class="kick">'+x[0]+'</span><h3>'+x[1]+'</h3><p>'+x[2]+'</p><p class="src">Fonte: <a href="'+x[3]+'" target="_blank" rel="noopener">'+x[4]+'</a>.</p></div>'}).join("");
 h+='<div class="sec"><h2>Globe Soccer Awards 2026</h2><small>Dubai · 28/12</small></div>';
-h+='<div class="award" style="border-left-color:#c9a227"><span class="kick">Gala de hoje</span><h3>Mbappé melhor do mundo, Yamal MVP da temporada</h3><p>Mbappé (Melhor do Ano, Melhor Avançado, artilheiro da La Liga), Yamal (MVP 2025/26 e Melhor da La Liga), Cristiano Ronaldo (The Greatest), Vitinha (Melhor Médio), Hakimi (Defensor), Raya (Guarda-redes), Cubarsí (Revelação), Arda Güler (Prémio Maradona), João Félix (Médio Oriente), Alexia Putellas (Melhor Jogadora), PSG e Luis Enrique (clube e treinador), Barcelona feminino e Drogba (Carreira).</p><p class="src">Matéria completa no <button type="button" data-go="Blog" style="background:none;border:0;color:var(--ac);font:inherit;font-weight:700;cursor:pointer;padding:0">Blog →</button></p></div>';
+h+='<div class="award" style="border-left-color:var(--ac)"><span class="kick">Gala de hoje</span><h3>Mbappé melhor do mundo, Yamal MVP da temporada</h3><p>Mbappé (Melhor do Ano, Melhor Avançado, artilheiro da La Liga), Yamal (MVP 2025/26 e Melhor da La Liga), Cristiano Ronaldo (The Greatest), Vitinha (Melhor Médio), Hakimi (Defensor), Raya (Guarda-redes), Cubarsí (Revelação), Arda Güler (Prémio Maradona), João Félix (Médio Oriente), Alexia Putellas (Melhor Jogadora), PSG e Luis Enrique (clube e treinador), Barcelona feminino e Drogba (Carreira).</p><p class="src">Matéria completa no <button type="button" data-go="Blog" style="background:none;border:0;color:var(--ac);font:inherit;font-weight:700;cursor:pointer;padding:0">Blog →</button></p></div>';
 return h}
 
 function hojeH(){
@@ -792,7 +878,7 @@ function show(i){var bs=$$("#tabs button");bs.forEach(function(b,k){b.setAttribu
 $$(".panel").forEach(function(p,k){p.classList.toggle("on",k==i);p.classList.remove("go")});
 var p=$("#p"+i);p.getBoundingClientRect();requestAnimationFrame(function(){requestAnimationFrame(function(){p.classList.add("go");$$("#p"+i+" .cu").forEach(countUp)})})}
 $$("#tabs button").forEach(function(b){b.addEventListener("click",function(){show(+b.dataset.t)})});
-var root=document.documentElement;root.setAttribute("data-theme","dark");
+var root=document.documentElement;root.setAttribute("data-theme","light");var md=$("#mastDate");if(md)md.textContent=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 $("#th").addEventListener("click",function(){var d=root.getAttribute("data-theme")=="dark";root.setAttribute("data-theme",d?"light":"dark");$("#th").textContent=d?"Escuro":"Claro"});
 var GN=[["hoje","Hoje"],["continentais","Continentais"],["ligas","Ligas"],["copas","Copas"],["selecoes","Seleções"],["nba-f1","NBA e F1"],["mercado","Mercado"],["blog","Blog"],["podcast","Podcast"]];
 function grp(g){if(g=="capa"){capa();return}$("#artigo").hidden=true;$("#capa").hidden=true;$("#tabs").style.display="";$("#panels").style.display="";$$("#grp button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.g===g)});var f=-1;$$("#tabs button").forEach(function(b,i){var on=C[i].g===g;b.hidden=!on;if(on&&f<0)f=i});if(f>=0)show(f)}
@@ -1033,6 +1119,8 @@ window.addEventListener("hashchange",rota);
  var nba=artBySlug("nba-natal-wembanyama"),mer=artBySlug("richarlison-oficial");
  if($("#nbaCard"))$("#nbaCard").innerHTML=artCard(nba,true);
  if($("#mercadoCard"))$("#mercadoCard").innerHTML=artCard(mer,true);
+ var sec=$("#secundarias");
+ if(sec)sec.innerHTML=["palmeiras-copa-do-brasil","cr7-selecao","slavia-bayern"].map(function(slug){return artCard(artBySlug(slug),true)}).join("");
 })();
 
 /* Ticker de destaques em carrossel */
@@ -1041,9 +1129,8 @@ window.addEventListener("hashchange",rota);
  var items=$$("#tkTr .tk-item"),idx=0,timer=null,visivel=true;
  dots.innerHTML=items.map(function(a,i){return '<button type="button" aria-label="Destaque '+(i+1)+'" aria-current="'+(i===0)+'"></button>'}).join("");
  function go(i){idx=(i+items.length)%items.length;
-  tr.style.transform="translateX(-"+(idx*100)+"%)";
   $$("#tkDots button").forEach(function(b,k){b.setAttribute("aria-current",k===idx)});
-  items.forEach(function(a,k){a.tabIndex=k===idx?0:-1})}
+  items.forEach(function(a,k){a.classList.toggle("on",k===idx);a.setAttribute("aria-hidden",k!==idx);a.tabIndex=k===idx?0:-1})}
  function play(){stop();if(calm)return;timer=setInterval(function(){if(visivel&&!document.hidden&&!$("#capa").hidden)go(idx+1)},3800)}
  function stop(){if(timer)clearInterval(timer);timer=null}
  $$("#tkDots button").forEach(function(b,k){b.addEventListener("click",function(){go(k);play()})});
