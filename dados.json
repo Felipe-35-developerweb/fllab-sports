@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T20:14:28+00:00",
+ "atualizado_em": "2026-12-30T22:00:12+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -37,78 +37,78 @@
      "casa": "Coventry City",
      "fora": "Brentford",
      "golos_casa": 1,
-     "golos_fora": 1,
-     "estado": "in",
+     "golos_fora": 3,
+     "estado": "post",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "44'"
+     "detalhe": "FT"
     },
     {
      "casa": "Crystal Palace",
      "fora": "AFC Bournemouth",
      "golos_casa": 0,
-     "golos_fora": 0,
-     "estado": "in",
+     "golos_fora": 2,
+     "estado": "post",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "44'"
+     "detalhe": "FT"
     },
     {
      "casa": "Fulham",
      "fora": "Arsenal",
      "golos_casa": 1,
      "golos_fora": 2,
-     "estado": "in",
+     "estado": "post",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "44'"
+     "detalhe": "FT"
     },
     {
      "casa": "Manchester United",
      "fora": "Sunderland",
-     "golos_casa": 1,
+     "golos_casa": 2,
      "golos_fora": 0,
-     "estado": "in",
+     "estado": "post",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "44'"
+     "detalhe": "FT"
     },
     {
      "casa": "Newcastle United",
      "fora": "Nottingham Forest",
      "golos_casa": 2,
-     "golos_fora": 0,
-     "estado": "in",
+     "golos_fora": 2,
+     "estado": "post",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "44'"
+     "detalhe": "FT"
     },
     {
      "casa": "Aston Villa",
      "fora": "Liverpool",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 2,
+     "golos_fora": 3,
+     "estado": "in",
      "inicio_iso": "2026-12-30T20:15Z",
-     "detalhe": "Scheduled"
+     "detalhe": "80'"
     },
     {
      "casa": "Ipswich Town",
      "fora": "Chelsea",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 4,
+     "estado": "in",
      "inicio_iso": "2026-12-30T20:15Z",
-     "detalhe": "Scheduled"
+     "detalhe": "88'"
     }
    ],
    "tabela": [
     {
      "pos": 1,
      "equipa": "Arsenal",
-     "j": 17,
-     "v": 11,
+     "j": 18,
+     "v": 12,
      "e": 5,
      "d": 1,
-     "gf": 29,
-     "ga": 15,
-     "sg": 14,
-     "pts": 38
+     "gf": 31,
+     "ga": 16,
+     "sg": 15,
+     "pts": 41
     },
     {
      "pos": 2,
@@ -160,6 +160,18 @@
     },
     {
      "pos": 6,
+     "equipa": "Brentford",
+     "j": 18,
+     "v": 7,
+     "e": 8,
+     "d": 3,
+     "gf": 32,
+     "ga": 18,
+     "sg": 14,
+     "pts": 29
+    },
+    {
+     "pos": 7,
      "equipa": "Aston Villa",
      "j": 17,
      "v": 7,
@@ -169,18 +181,6 @@
      "ga": 23,
      "sg": 8,
      "pts": 28
-    },
-    {
-     "pos": 7,
-     "equipa": "Brentford",
-     "j": 17,
-     "v": 6,
-     "e": 8,
-     "d": 3,
-     "gf": 29,
-     "ga": 17,
-     "sg": 12,
-     "pts": 26
     },
     {
      "pos": 8,
@@ -197,17 +197,29 @@
     {
      "pos": 9,
      "equipa": "Newcastle United",
-     "j": 17,
+     "j": 18,
      "v": 7,
-     "e": 4,
+     "e": 5,
      "d": 6,
-     "gf": 26,
-     "ga": 23,
+     "gf": 28,
+     "ga": 25,
      "sg": 3,
-     "pts": 25
+     "pts": 26
     },
     {
      "pos": 10,
+     "equipa": "AFC Bournemouth",
+     "j": 18,
+     "v": 7,
+     "e": 5,
+     "d": 6,
+     "gf": 24,
+     "ga": 23,
+     "sg": 1,
+     "pts": 26
+    },
+    {
+     "pos": 11,
      "equipa": "Hull City",
      "j": 18,
      "v": 6,
@@ -219,7 +231,7 @@
      "pts": 25
     },
     {
-     "pos": 11,
+     "pos": 12,
      "equipa": "Tottenham Hotspur",
      "j": 18,
      "v": 6,
@@ -231,19 +243,19 @@
      "pts": 24
     },
     {
-     "pos": 12,
-     "equipa": "AFC Bournemouth",
-     "j": 17,
-     "v": 6,
-     "e": 5,
-     "d": 6,
-     "gf": 22,
-     "ga": 23,
-     "sg": -1,
-     "pts": 23
+     "pos": 13,
+     "equipa": "Nottingham Forest",
+     "j": 18,
+     "v": 4,
+     "e": 7,
+     "d": 7,
+     "gf": 19,
+     "ga": 25,
+     "sg": -6,
+     "pts": 19
     },
     {
-     "pos": 13,
+     "pos": 14,
      "equipa": "Everton",
      "j": 18,
      "v": 4,
@@ -255,79 +267,55 @@
      "pts": 19
     },
     {
-     "pos": 14,
-     "equipa": "Nottingham Forest",
-     "j": 17,
-     "v": 4,
-     "e": 6,
-     "d": 7,
-     "gf": 17,
-     "ga": 23,
-     "sg": -6,
-     "pts": 18
-    },
-    {
      "pos": 15,
-     "equipa": "Sunderland",
-     "j": 17,
+     "equipa": "Manchester United",
+     "j": 18,
      "v": 4,
      "e": 5,
-     "d": 8,
-     "gf": 16,
-     "ga": 25,
-     "sg": -9,
+     "d": 9,
+     "gf": 25,
+     "ga": 35,
+     "sg": -10,
      "pts": 17
     },
     {
      "pos": 16,
-     "equipa": "Coventry City",
-     "j": 17,
-     "v": 5,
-     "e": 1,
-     "d": 11,
-     "gf": 18,
-     "ga": 37,
-     "sg": -19,
-     "pts": 16
+     "equipa": "Sunderland",
+     "j": 18,
+     "v": 4,
+     "e": 5,
+     "d": 9,
+     "gf": 16,
+     "ga": 27,
+     "sg": -11,
+     "pts": 17
     },
     {
      "pos": 17,
-     "equipa": "Manchester United",
-     "j": 17,
-     "v": 3,
-     "e": 5,
-     "d": 9,
-     "gf": 23,
-     "ga": 35,
-     "sg": -12,
-     "pts": 14
+     "equipa": "Coventry City",
+     "j": 18,
+     "v": 5,
+     "e": 1,
+     "d": 12,
+     "gf": 19,
+     "ga": 40,
+     "sg": -21,
+     "pts": 16
     },
     {
      "pos": 18,
      "equipa": "Fulham",
-     "j": 17,
+     "j": 18,
      "v": 2,
      "e": 7,
-     "d": 8,
-     "gf": 15,
-     "ga": 27,
-     "sg": -12,
+     "d": 9,
+     "gf": 16,
+     "ga": 29,
+     "sg": -13,
      "pts": 13
     },
     {
      "pos": 19,
-     "equipa": "Crystal Palace",
-     "j": 17,
-     "v": 3,
-     "e": 4,
-     "d": 10,
-     "gf": 23,
-     "ga": 39,
-     "sg": -16,
-     "pts": 13
-    },
-    {
-     "pos": 20,
      "equipa": "Ipswich Town",
      "j": 17,
      "v": 3,
@@ -336,6 +324,18 @@
      "gf": 18,
      "ga": 35,
      "sg": -17,
+     "pts": 13
+    },
+    {
+     "pos": 20,
+     "equipa": "Crystal Palace",
+     "j": 18,
+     "v": 3,
+     "e": 4,
+     "d": 11,
+     "gf": 23,
+     "ga": 41,
+     "sg": -18,
      "pts": 13
     }
    ],
@@ -2278,11 +2278,11 @@
     {
      "casa": "Estoril",
      "fora": "Alverca",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 1,
+     "golos_fora": 1,
+     "estado": "in",
      "inicio_iso": "2026-12-30T20:15Z",
-     "detalhe": "Scheduled"
+     "detalhe": "86'"
     }
    ],
    "tabela": [
