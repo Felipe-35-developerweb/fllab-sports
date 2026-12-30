@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T07:50:35+00:00",
+ "atualizado_em": "2026-12-30T16:28:08+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -344,19 +344,19 @@
      "jogador": "Erling Haaland",
      "equipa": "Manchester City",
      "valor": 16,
-     "jogos": 17
+     "jogos": 18
+    },
+    {
+     "jogador": "Dominic Calvert-Lewin",
+     "equipa": "Leeds United",
+     "valor": 10,
+     "jogos": 18
     },
     {
      "jogador": "Nicolas Jackson",
      "equipa": "Aston Villa",
      "valor": 10,
      "jogos": 16
-    },
-    {
-     "jogador": "Dominic Calvert-Lewin",
-     "equipa": "Leeds United",
-     "valor": 9,
-     "jogos": 17
     },
     {
      "jogador": "Harvey Barnes",
@@ -380,7 +380,7 @@
      "jogador": "Thierno Barry",
      "equipa": "Everton",
      "valor": 7,
-     "jogos": 17
+     "jogos": 18
     },
     {
      "jogador": "Kai Havertz",
@@ -412,7 +412,7 @@
      "jogador": "Maxim De Cuyper",
      "equipa": "Brighton & Hove Albion",
      "valor": 6,
-     "jogos": 17
+     "jogos": 18
     },
     {
      "jogador": "Florian Wirtz",
@@ -431,6 +431,12 @@
      "equipa": "Arsenal",
      "valor": 6,
      "jogos": 16
+    },
+    {
+     "jogador": "Pascal Gross",
+     "equipa": "Brighton & Hove Albion",
+     "valor": 5,
+     "jogos": 18
     },
     {
      "jogador": "Evanilson",
@@ -455,12 +461,6 @@
      "equipa": "Manchester United",
      "valor": 5,
      "jogos": 16
-    },
-    {
-     "jogador": "Bradley Barcola",
-     "equipa": "Liverpool",
-     "valor": 5,
-     "jogos": 13
     }
    ]
   },
@@ -2501,8 +2501,26 @@
     {
      "jogador": "Vangelis Pavlidis",
      "equipa": "Benfica",
-     "valor": 18,
-     "jogos": 15
+     "valor": 19,
+     "jogos": 16
+    },
+    {
+     "jogador": "Gianluca Prestianni",
+     "equipa": "Benfica",
+     "valor": 9,
+     "jogos": 16
+    },
+    {
+     "jogador": "Georgios Koutsias",
+     "equipa": "FC Famalicao",
+     "valor": 9,
+     "jogos": 16
+    },
+    {
+     "jogador": "Luis Suárez",
+     "equipa": "Sporting CP",
+     "valor": 9,
+     "jogos": 16
     },
     {
      "jogador": "Borja Sainz",
@@ -2511,28 +2529,10 @@
      "jogos": 16
     },
     {
-     "jogador": "Luis Suárez",
-     "equipa": "Sporting CP",
-     "valor": 9,
-     "jogos": 15
-    },
-    {
      "jogador": "Barbero",
      "equipa": "Arouca",
      "valor": 8,
      "jogos": 16
-    },
-    {
-     "jogador": "Gianluca Prestianni",
-     "equipa": "Benfica",
-     "valor": 8,
-     "jogos": 15
-    },
-    {
-     "jogador": "Georgios Koutsias",
-     "equipa": "FC Famalicao",
-     "valor": 8,
-     "jogos": 15
     },
     {
      "jogador": "Pau Víctor",
@@ -2547,16 +2547,16 @@
      "jogos": 16
     },
     {
+     "jogador": "Rodrigo Zalazar",
+     "equipa": "Sporting CP",
+     "valor": 7,
+     "jogos": 13
+    },
+    {
      "jogador": "Leandro Antonetti",
      "equipa": "Estrela",
      "valor": 6,
      "jogos": 16
-    },
-    {
-     "jogador": "André Clóvis",
-     "equipa": "Académico de Viseu",
-     "valor": 6,
-     "jogos": 15
     }
    ],
    "assistencias": [
@@ -2588,7 +2588,13 @@
      "jogador": "Vangelis Pavlidis",
      "equipa": "Benfica",
      "valor": 5,
-     "jogos": 15
+     "jogos": 16
+    },
+    {
+     "jogador": "Andreas Schjelderup",
+     "equipa": "Benfica",
+     "valor": 5,
+     "jogos": 16
     },
     {
      "jogador": "Cihan Kahraman",
@@ -2597,28 +2603,22 @@
      "jogos": 15
     },
     {
-     "jogador": "Andreas Schjelderup",
-     "equipa": "Benfica",
-     "valor": 5,
-     "jogos": 15
-    },
-    {
      "jogador": "Gianluca Prestianni",
      "equipa": "Benfica",
      "valor": 4,
-     "jogos": 15
+     "jogos": 16
     },
     {
      "jogador": "Iván Fresneda",
      "equipa": "Sporting CP",
      "valor": 4,
-     "jogos": 15
+     "jogos": 16
     },
     {
-     "jogador": "Murilo",
-     "equipa": "Gil Vicente",
+     "jogador": "Geny Catamo",
+     "equipa": "Sporting CP",
      "valor": 4,
-     "jogos": 15
+     "jogos": 16
     }
    ]
   },
