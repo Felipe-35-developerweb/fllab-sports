@@ -30,9 +30,12 @@ except Exception:  # pragma: no cover
 BASE_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
 BASE_STANDINGS = "https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings"
 BASE_STATS = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/statistics"
-# Ligas com artilharia/assistências (endpoint statistics testado 28/12/2026)
-COM_STATS = {"eng.1","esp.1","ita.1","ger.1","fra.1","ned.1","por.1","bra.1",
-             "uefa.champions","uefa.europa","uefa.europa.conf"}
+# Artilharia/assistências: endpoint statistics testado a 29/12/2026 nas 23
+# competições abaixo — todas respondem 200 com líderes reais, EXCETO a Taça
+# de Portugal, cuja cobertura ESPN é parcial (só o Benfica–Tondela dos
+# oitavos; o topo "Pavlidis 2" esconde marcadores de rondas anteriores).
+# Para a Taça, a artilharia entra manual e datada no index.html (FotMob).
+SEM_STATS = {"por.taca.portugal"}
 
 # slug ESPN -> nome para mostrar no site (pt-BR, como o resto da página)
 COMPETICOES = [
@@ -57,8 +60,12 @@ COMPETICOES = [
     ("ita.coppa_italia", "Coppa Italia"),
     ("ger.dfb_pokal", "Copa da Alemanha"),
     ("fra.coupe_de_france", "Copa da França"),
-    # bra.copa_do_brasil devolveu HTTP 400 no teste de 27/12/2026; fora até
-    # se confirmar o slug certo. Não inventar slugs.
+    ("uefa.nations", "Liga das Nações"),
+    ("fifa.friendly", "Data FIFA"),
+    # bra.copa_do_brasil e por.league_cup/por.taca_da_liga devolveram HTTP
+    # 400 nos testes de 27/12 e 29/12/2026; fora até haver slug confirmado.
+    # Copa do Brasil e Taça da Liga entram manuais e datadas no index.html.
+    # Não inventar slugs.
 ]
 
 TIMEOUT = 20
@@ -129,19 +136,9 @@ def _stats_por_nome(entry):
     return stats
 
 
-def normalizar_tabela(standings):
-    """Tabela simples ou None (copas e formatos por grupos devolvem None
-    quando não há uma tabela única clara)."""
-    grupos = standings.get("children") or []
-    entries = None
-    if len(grupos) == 1:
-        entries = (grupos[0].get("standings") or {}).get("entries")
-    elif not grupos and standings.get("standings"):
-        entries = standings["standings"].get("entries")
-    if not entries:
-        return None
+def _tabela_de_entries(entries):
     tabela = []
-    for i, entry in enumerate(entries, start=1):
+    for i, entry in enumerate(entries or [], start=1):
         stats = _stats_por_nome(entry)
         equipa = (entry.get("team") or {}).get("displayName")
         if not equipa:
@@ -162,18 +159,40 @@ def normalizar_tabela(standings):
     return tabela or None
 
 
+def normalizar_tabelas(standings):
+    """(tabela única, tabelas por grupo). Formatos por grupos (Libertadores,
+    Sul-Americana, Liga das Nações) devolvem a lista de grupos; copas sem
+    tabela devolvem (None, None)."""
+    grupos = standings.get("children") or []
+    if len(grupos) > 1:
+        lista = []
+        for g in grupos:
+            t = _tabela_de_entries((g.get("standings") or {}).get("entries"))
+            if t:
+                lista.append({"grupo": g.get("name") or "Grupo", "tabela": t})
+        return None, lista or None
+    entries = None
+    if len(grupos) == 1:
+        entries = (grupos[0].get("standings") or {}).get("entries")
+    elif not grupos and standings.get("standings"):
+        entries = standings["standings"].get("entries")
+    return _tabela_de_entries(entries), None
+
+
 def normalizar_lideres(stats_json, chave, top=10):
     for bloco in stats_json.get("stats") or []:
         if bloco.get("name") != chave:
             continue
         lista = []
-        for item in (bloco.get("leaders") or [])[:top]:
+        for item in bloco.get("leaders") or []:
+            if len(lista) >= top:
+                break
             atleta = item.get("athlete") or {}
             equipa = (atleta.get("team") or {}).get("displayName")
             nome = atleta.get("displayName")
             valor = inteiro(item.get("value"))
-            if not nome or valor is None:
-                continue
+            if not nome or not valor:
+                continue  # fora zeros: copas curtas têm cauda de 0 golos
             # displayValue: "Matches: 17, Goals: 16"
             jogos = None
             m = re.search(r"Matches:\s*(\d+)", item.get("displayValue") or "")
@@ -196,13 +215,14 @@ def recolher_competicao(slug, nome, dias):
                 vistos.add(chave)
                 jogos.append(jogo)
     jogos.sort(key=lambda j: j["inicio_iso"] or "")
-    tabela = None
+    tabela = tabela_grupos = None
     try:
-        tabela = normalizar_tabela(buscar_json(BASE_STANDINGS.format(slug=slug)))
+        tabela, tabela_grupos = normalizar_tabelas(
+            buscar_json(BASE_STANDINGS.format(slug=slug)))
     except Exception:
-        tabela = None  # tabela é bónus; jogos já vieram
+        pass  # tabela é bónus; jogos já vieram
     artilharia = assistencias = None
-    if slug in COM_STATS:
+    if slug not in SEM_STATS:
         try:
             stats = buscar_json(BASE_STATS.format(slug=slug))
             artilharia = normalizar_lideres(stats, "goalsLeaders")
@@ -210,7 +230,64 @@ def recolher_competicao(slug, nome, dias):
         except Exception:
             pass  # líderes são bónus; falha parcial não deita o resto
     return {"slug": slug, "nome": nome, "jogos": jogos, "tabela": tabela,
+            "tabela_grupos": tabela_grupos,
             "artilharia": artilharia, "assistencias": assistencias}
+
+
+# --- NBA e Fórmula 1 (endpoints ESPN próprios, testados a 29/12/2026) ---
+BASE_NBA_SB = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
+BASE_NBA_ST = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+BASE_F1_ST = "https://site.api.espn.com/apis/v2/sports/racing/f1/standings"
+
+
+def recolher_nba(dias):
+    """Classificação por conferência (ordenada pelo playoffSeed) + jogos
+    ontem/hoje/amanhã. Líderes individuais não vêm do statistics da ESPN
+    (devolve vazio); entram manuais e datados no index.html."""
+    confs = []
+    for conf in buscar_json(BASE_NBA_ST).get("children") or []:
+        equipas = []
+        for entry in (conf.get("standings") or {}).get("entries") or []:
+            stats = _stats_por_nome(entry)
+            nome = (entry.get("team") or {}).get("displayName")
+            if not nome:
+                continue
+            equipas.append({"pos": stats.get("playoffSeed"), "equipa": nome,
+                            "v": stats.get("wins"), "d": stats.get("losses")})
+        equipas.sort(key=lambda r: (r["pos"] is None, r["pos"]))
+        if equipas:
+            confs.append({"conferencia": conf.get("name"), "equipas": equipas})
+    jogos, vistos = [], set()
+    for dia in dias:
+        url = BASE_NBA_SB + "?dates=" + dia.strftime("%Y%m%d")
+        for jogo in normalizar_jogos(buscar_json(url)):
+            chave = (jogo["inicio_iso"], jogo["casa"], jogo["fora"])
+            if chave not in vistos:
+                vistos.add(chave)
+                jogos.append(jogo)
+    jogos.sort(key=lambda j: j["inicio_iso"] or "")
+    return {"conferencias": confs, "jogos": jogos}
+
+
+def recolher_f1():
+    """Classificação final de pilotos e construtores (rank + pontos)."""
+    saida = {"pilotos": [], "construtores": []}
+    for bloco in buscar_json(BASE_F1_ST).get("children") or []:
+        chave = ("pilotos" if "Driver" in (bloco.get("name") or "")
+                 else "construtores")
+        for entry in (bloco.get("standings") or {}).get("entries") or []:
+            stats = {}
+            for st in entry.get("stats") or []:
+                if st.get("name"):
+                    stats[st["name"]] = inteiro(st.get("value"))
+            nome = ((entry.get("athlete") or {}).get("displayName")
+                    or (entry.get("team") or {}).get("displayName"))
+            pts = stats.get("championshipPts", stats.get("points"))
+            if nome and pts is not None:
+                saida[chave].append({"pos": stats.get("rank"), "nome": nome,
+                                     "pts": pts})
+        saida[chave].sort(key=lambda r: (r["pos"] is None, r["pos"]))
+    return saida
 
 
 def main():
@@ -233,6 +310,13 @@ def main():
         "competicoes": competicoes,
         "erros": erros,
     }
+    # NBA/F1 são bónus: falha aqui não deita o futebol abaixo.
+    for chave, fn in (("nba", lambda: recolher_nba(dias)),
+                      ("f1", recolher_f1)):
+        try:
+            dados[chave] = fn()
+        except Exception as exc:
+            erros.append({"slug": chave, "erro": str(exc)[:200]})
     destino = os.environ.get(
         "DADOS_JSON",
         os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados.json"))

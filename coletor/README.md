@@ -8,8 +8,9 @@ Atualiza os resultados do site sozinho, de hora a hora, sem chaves de API.
    (e pode ser lançado à mão em **Actions > Coletor F·L LAB Football >
    Run workflow**).
 2. `coletor/coletar.py` (Python 3, só biblioteca padrão) pede aos endpoints
-   públicos da ESPN os jogos de ontem/hoje/amanhã e as tabelas de 21
-   competições, normaliza tudo e escreve `dados.json` na raiz do repo.
+   públicos da ESPN os jogos de ontem/hoje/amanhã e as tabelas de 23
+   competições de futebol, mais classificação/jogos da NBA e
+   classificação final da Fórmula 1, normaliza tudo e escreve `dados.json` na raiz do repo.
 3. O workflow faz commit de `dados.json` só se mudou. O GitHub Pages
    republica e a secção **Hoje** do site passa a mostrar os jogos do dia
    vindos do coletor, com carimbo "atualizado às HH:MM (Lisboa)".
@@ -34,13 +35,14 @@ A partir daí corre sozinho de hora a hora.
 
 ## O que o site lê do coletor (e o que continua manual)
 
-- **Lê do coletor:** secção Hoje — jogos do dia agrupados por competição,
-  com estado (hora / ao vivo / intervalo / Fim).
-- **Continua manual:** tabelas das ligas, capa, Blog, Mercado, Podcast,
-  NBA e F1. As tabelas vêm no `dados.json`, mas os nomes das equipas da
-  ESPN divergem dos nomes curtos do site ("Manchester United" vs
-  "Man. United"), por isso ligar as tabelas ao coletor fica para uma
-  fase com mapa de nomes testado — sem risco de trocar equipas.
+- **Lê do coletor:** Hoje (jogos do dia), tabelas e tabelas por grupos
+  (Libertadores, Sul-Americana, Liga das Nações), artilharia e
+  assistências top 10 em 22 competições, jogos ontem–amanhã em cada aba
+  com slug, classificação/jogos da NBA e classificação completa da F1.
+- **Continua manual e datado:** capa, Blog, Mercado, Podcast, líderes
+  individuais da NBA (o statistics da ESPN não os devolve), artilharia
+  da Copa do Brasil, da Taça de Portugal e da Taça da Liga (sem slug
+  ESPN confirmado ou com cobertura parcial — ver abaixo).
 
 ## Limites e termos (honesto)
 
@@ -54,8 +56,19 @@ A partir daí corre sozinho de hora a hora.
 
 ## Próximos passos possíveis
 
-- Mapa de nomes ESPN → nomes do site para as tabelas atualizarem sozinhas.
-- NBA/F1 automáticos (ficam manuais por agora).
 - Fonte alternativa football-data.org: precisaria de chave gratuita em
   **Settings > Secrets and variables > Actions** (nunca no código).
-- Slug da Copa do Brasil na ESPN por confirmar (o testado devolveu 400).
+- Slugs ESPN da Copa do Brasil e da Taça da Liga por confirmar (testados
+  a 27/12 e 29/12/2026: HTTP 400 em scoreboard/standings/statistics).
+
+## Atualização 28/12/2026
+- Tabelas ganham `gf`, `ga`, `sg`.
+- Novo endpoint `statistics`: `artilharia` e `assistencias` (top 10: jogador, equipa, valor, jogos) nas 11 ligas/competições europeias + Brasileirão. Falha parcial devolve null sem deitar o resto.
+
+## Atualização 29/12/2026 (noite) — auditoria e preenchimento
+- `statistics` testado nas 23 competições: todas respondem 200 com líderes reais. Artilharia/assistências automáticas sobem de 11 para 22 competições (entram Libertadores, Sul-Americana, Intercontinental, FA Cup, Carabao, Copa del Rey, Coppa Italia, DFB-Pokal, Coupe de France, Liga das Nações e Data FIFA/amistosos). Exceção: Taça de Portugal — cobertura ESPN parcial (só Benfica–Tondela dos oitavos), por isso fica em `SEM_STATS` e a artilharia entra manual/datada (FotMob) no index.
+- Líderes com valor 0 são filtrados (copas curtas tinham cauda de zeros no top 10).
+- Novas competições no coletor: `uefa.nations` (Liga das Nações) e `fifa.friendly` (Data FIFA), ambas com statistics e jogos.
+- Tabelas por grupos: novo campo `tabela_grupos` (Libertadores 8 grupos, Sul-Americana 8, Liga das Nações 14).
+- NBA: novo bloco `nba` (classificação por conferência ordenada por playoffSeed + jogos ontem–amanhã). F1: novo bloco `f1` (pilotos 25 + construtores 11, rank/pontos). Falha de NBA/F1 vai para `erros` sem deitar o futebol abaixo.
+- Teste local 29/12 20:10 Lisboa: 23 competições, 16 jogos, 0 erros; NBA Celtics 24-8 / Spurs 28-6 no topo; F1 Antonelli 442, Mercedes 736.
