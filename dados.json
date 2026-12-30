@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T16:28:08+00:00",
+ "atualizado_em": "2026-12-30T20:14:28+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -36,47 +36,47 @@
     {
      "casa": "Coventry City",
      "fora": "Brentford",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 1,
+     "golos_fora": 1,
+     "estado": "in",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "44'"
     },
     {
      "casa": "Crystal Palace",
      "fora": "AFC Bournemouth",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 0,
+     "estado": "in",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "44'"
     },
     {
      "casa": "Fulham",
      "fora": "Arsenal",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 1,
+     "golos_fora": 2,
+     "estado": "in",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "44'"
     },
     {
      "casa": "Manchester United",
      "fora": "Sunderland",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 1,
+     "golos_fora": 0,
+     "estado": "in",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "44'"
     },
     {
      "casa": "Newcastle United",
      "fora": "Nottingham Forest",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 2,
+     "golos_fora": 0,
+     "estado": "in",
      "inicio_iso": "2026-12-30T19:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "44'"
     },
     {
      "casa": "Aston Villa",
@@ -339,6 +339,7 @@
      "pts": 13
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Erling Haaland",
@@ -710,6 +711,7 @@
      "pts": 5
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Raphinha",
@@ -1081,6 +1083,7 @@
      "pts": 11
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Donyell Malen",
@@ -1428,6 +1431,7 @@
      "pts": 6
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Patrik Schick",
@@ -1775,6 +1779,7 @@
      "pts": 8
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Esteban Lepaul",
@@ -2122,6 +2127,7 @@
      "pts": 8
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Thom Van Bergen",
@@ -2497,6 +2503,7 @@
      "pts": 6
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Vangelis Pavlidis",
@@ -2868,6 +2875,7 @@
      "pts": 25
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Pedro",
@@ -3431,6 +3439,7 @@
      "pts": 0
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Kylian Mbappé",
@@ -3994,6 +4003,7 @@
      "pts": 0
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Bryan Linssen",
@@ -4557,6 +4567,7 @@
      "pts": 1
     }
    ],
+   "tabela_grupos": null,
    "artilharia": [
     {
      "jogador": "Ibrahim Adel",
@@ -4687,40 +4698,1475 @@
    "nome": "Libertadores",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": [
+    {
+     "grupo": "Group A",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Flamengo",
+       "j": 6,
+       "v": 5,
+       "e": 1,
+       "d": 0,
+       "gf": 14,
+       "ga": 2,
+       "sg": 12,
+       "pts": 16
+      },
+      {
+       "pos": 2,
+       "equipa": "Estudiantes de La Plata",
+       "j": 6,
+       "v": 2,
+       "e": 3,
+       "d": 1,
+       "gf": 6,
+       "ga": 5,
+       "sg": 1,
+       "pts": 9
+      },
+      {
+       "pos": 3,
+       "equipa": "Independiente Medellín",
+       "j": 6,
+       "v": 2,
+       "e": 1,
+       "d": 3,
+       "gf": 6,
+       "ga": 11,
+       "sg": -5,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Cusco FC",
+       "j": 6,
+       "v": 0,
+       "e": 1,
+       "d": 5,
+       "gf": 4,
+       "ga": 12,
+       "sg": -8,
+       "pts": 1
+      }
+     ]
+    },
+    {
+     "grupo": "Group B",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Coquimbo Unido",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 8,
+       "ga": 6,
+       "sg": 2,
+       "pts": 10
+      },
+      {
+       "pos": 2,
+       "equipa": "Deportes Tolima",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 7,
+       "ga": 6,
+       "sg": 1,
+       "pts": 8
+      },
+      {
+       "pos": 3,
+       "equipa": "Nacional",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 7,
+       "ga": 9,
+       "sg": -2,
+       "pts": 8
+      },
+      {
+       "pos": 4,
+       "equipa": "Universitario",
+       "j": 6,
+       "v": 1,
+       "e": 3,
+       "d": 2,
+       "gf": 5,
+       "ga": 6,
+       "sg": -1,
+       "pts": 6
+      }
+     ]
+    },
+    {
+     "grupo": "Group C",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Independiente Rivadavia",
+       "j": 6,
+       "v": 5,
+       "e": 1,
+       "d": 0,
+       "gf": 15,
+       "ga": 6,
+       "sg": 9,
+       "pts": 16
+      },
+      {
+       "pos": 2,
+       "equipa": "Fluminense",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 7,
+       "ga": 7,
+       "sg": 0,
+       "pts": 8
+      },
+      {
+       "pos": 3,
+       "equipa": "Bolívar",
+       "j": 6,
+       "v": 1,
+       "e": 2,
+       "d": 3,
+       "gf": 6,
+       "ga": 8,
+       "sg": -2,
+       "pts": 5
+      },
+      {
+       "pos": 4,
+       "equipa": "Deportivo La Guaira",
+       "j": 6,
+       "v": 0,
+       "e": 3,
+       "d": 3,
+       "gf": 6,
+       "ga": 13,
+       "sg": -7,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group D",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Universidad Católica",
+       "j": 6,
+       "v": 4,
+       "e": 1,
+       "d": 1,
+       "gf": 8,
+       "ga": 4,
+       "sg": 4,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "Cruzeiro",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 8,
+       "ga": 3,
+       "sg": 5,
+       "pts": 11
+      },
+      {
+       "pos": 3,
+       "equipa": "Boca Juniors",
+       "j": 6,
+       "v": 2,
+       "e": 1,
+       "d": 3,
+       "gf": 6,
+       "ga": 5,
+       "sg": 1,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Barcelona SC",
+       "j": 6,
+       "v": 1,
+       "e": 0,
+       "d": 5,
+       "gf": 2,
+       "ga": 12,
+       "sg": -10,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group E",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Corinthians",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 8,
+       "ga": 4,
+       "sg": 4,
+       "pts": 11
+      },
+      {
+       "pos": 2,
+       "equipa": "Platense",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 8,
+       "ga": 7,
+       "sg": 1,
+       "pts": 10
+      },
+      {
+       "pos": 3,
+       "equipa": "Independiente Santa Fe",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 6,
+       "ga": 7,
+       "sg": -1,
+       "pts": 8
+      },
+      {
+       "pos": 4,
+       "equipa": "Peñarol",
+       "j": 6,
+       "v": 0,
+       "e": 3,
+       "d": 3,
+       "gf": 4,
+       "ga": 8,
+       "sg": -4,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group F",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Cerro Porteño",
+       "j": 6,
+       "v": 4,
+       "e": 1,
+       "d": 1,
+       "gf": 6,
+       "ga": 2,
+       "sg": 4,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "Palmeiras",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 10,
+       "ga": 5,
+       "sg": 5,
+       "pts": 11
+      },
+      {
+       "pos": 3,
+       "equipa": "Sporting Cristal",
+       "j": 6,
+       "v": 2,
+       "e": 0,
+       "d": 4,
+       "gf": 6,
+       "ga": 9,
+       "sg": -3,
+       "pts": 6
+      },
+      {
+       "pos": 4,
+       "equipa": "Atlético Junior",
+       "j": 6,
+       "v": 1,
+       "e": 1,
+       "d": 4,
+       "gf": 5,
+       "ga": 11,
+       "sg": -6,
+       "pts": 4
+      }
+     ]
+    },
+    {
+     "grupo": "Group G",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Liga de Quito",
+       "j": 6,
+       "v": 4,
+       "e": 0,
+       "d": 2,
+       "gf": 8,
+       "ga": 5,
+       "sg": 3,
+       "pts": 12
+      },
+      {
+       "pos": 2,
+       "equipa": "Mirassol",
+       "j": 6,
+       "v": 4,
+       "e": 0,
+       "d": 2,
+       "gf": 7,
+       "ga": 4,
+       "sg": 3,
+       "pts": 12
+      },
+      {
+       "pos": 3,
+       "equipa": "Lanús",
+       "j": 6,
+       "v": 3,
+       "e": 0,
+       "d": 3,
+       "gf": 3,
+       "ga": 7,
+       "sg": -4,
+       "pts": 9
+      },
+      {
+       "pos": 4,
+       "equipa": "Always Ready",
+       "j": 6,
+       "v": 1,
+       "e": 0,
+       "d": 5,
+       "gf": 7,
+       "ga": 9,
+       "sg": -2,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group H",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Independiente del Valle",
+       "j": 6,
+       "v": 4,
+       "e": 1,
+       "d": 1,
+       "gf": 11,
+       "ga": 6,
+       "sg": 5,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "Rosario Central",
+       "j": 6,
+       "v": 4,
+       "e": 1,
+       "d": 1,
+       "gf": 9,
+       "ga": 1,
+       "sg": 8,
+       "pts": 13
+      },
+      {
+       "pos": 3,
+       "equipa": "UCV FC",
+       "j": 6,
+       "v": 3,
+       "e": 0,
+       "d": 3,
+       "gf": 7,
+       "ga": 11,
+       "sg": -4,
+       "pts": 9
+      },
+      {
+       "pos": 4,
+       "equipa": "Libertad",
+       "j": 6,
+       "v": 0,
+       "e": 0,
+       "d": 6,
+       "gf": 4,
+       "ga": 13,
+       "sg": -9,
+       "pts": 0
+      }
+     ]
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Alex Arce",
+     "equipa": "Independiente Rivadavia",
+     "valor": 8,
+     "jogos": 5
+    },
+    {
+     "jogador": "Carlos González",
+     "equipa": "Independiente del Valle",
+     "valor": 6,
+     "jogos": 7
+    },
+    {
+     "jogador": "Bruno Henrique",
+     "equipa": "Flamengo",
+     "valor": 5,
+     "jogos": 10
+    },
+    {
+     "jogador": "Matheus Pereira",
+     "equipa": "Cruzeiro",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Lorenzo Melgarejo",
+     "equipa": "Libertad",
+     "valor": 4,
+     "jogos": 5
+    },
+    {
+     "jogador": "Jhon Arias",
+     "equipa": "Palmeiras",
+     "valor": 3,
+     "jogos": 11
+    },
+    {
+     "jogador": "José Manuel López",
+     "equipa": "Palmeiras",
+     "valor": 3,
+     "jogos": 11
+    },
+    {
+     "jogador": "Gustavo Henrique",
+     "equipa": "Corinthians",
+     "valor": 3,
+     "jogos": 8
+    },
+    {
+     "jogador": "Tiago Palacios",
+     "equipa": "Estudiantes de La Plata",
+     "valor": 3,
+     "jogos": 8
+    },
+    {
+     "jogador": "Franco Zapiola",
+     "equipa": "Platense",
+     "valor": 3,
+     "jogos": 8
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Rodrigo Garro",
+     "equipa": "Corinthians",
+     "valor": 5,
+     "jogos": 8
+    },
+    {
+     "jogador": "José Manuel López",
+     "equipa": "Palmeiras",
+     "valor": 4,
+     "jogos": 11
+    },
+    {
+     "jogador": "Matías Fernández",
+     "equipa": "Colo Colo",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Guido Mainero",
+     "equipa": "Platense",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Lautaro Blanco",
+     "equipa": "Boca Juniors",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Sebastián Villa",
+     "equipa": "Boca Juniors",
+     "valor": 3,
+     "jogos": 6
+    },
+    {
+     "jogador": "Alesson",
+     "equipa": "Mirassol",
+     "valor": 3,
+     "jogos": 5
+    },
+    {
+     "jogador": "Jhon Arias",
+     "equipa": "Palmeiras",
+     "valor": 2,
+     "jogos": 11
+    },
+    {
+     "jogador": "Bruno Henrique",
+     "equipa": "Flamengo",
+     "valor": 2,
+     "jogos": 10
+    },
+    {
+     "jogador": "Layan Loor",
+     "equipa": "Independiente del Valle",
+     "valor": 2,
+     "jogos": 8
+    }
+   ]
   },
   {
    "slug": "conmebol.sudamericana",
    "nome": "Sul-Americana",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": [
+    {
+     "grupo": "Group A",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Macará",
+       "j": 6,
+       "v": 2,
+       "e": 4,
+       "d": 0,
+       "gf": 6,
+       "ga": 3,
+       "sg": 3,
+       "pts": 10
+      },
+      {
+       "pos": 2,
+       "equipa": "Tigre",
+       "j": 6,
+       "v": 2,
+       "e": 3,
+       "d": 1,
+       "gf": 8,
+       "ga": 5,
+       "sg": 3,
+       "pts": 9
+      },
+      {
+       "pos": 3,
+       "equipa": "América de Cali",
+       "j": 6,
+       "v": 2,
+       "e": 3,
+       "d": 1,
+       "gf": 6,
+       "ga": 5,
+       "sg": 1,
+       "pts": 9
+      },
+      {
+       "pos": 4,
+       "equipa": "Alianza Atlético",
+       "j": 6,
+       "v": 0,
+       "e": 2,
+       "d": 4,
+       "gf": 2,
+       "ga": 9,
+       "sg": -7,
+       "pts": 2
+      }
+     ]
+    },
+    {
+     "grupo": "Group B",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Atlético-MG",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 8,
+       "ga": 6,
+       "sg": 2,
+       "pts": 10
+      },
+      {
+       "pos": 2,
+       "equipa": "Cienciano del Cusco",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 5,
+       "ga": 7,
+       "sg": -2,
+       "pts": 8
+      },
+      {
+       "pos": 3,
+       "equipa": "Juventud",
+       "j": 6,
+       "v": 1,
+       "e": 4,
+       "d": 1,
+       "gf": 10,
+       "ga": 7,
+       "sg": 3,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Academia Puerto Cabello",
+       "j": 6,
+       "v": 2,
+       "e": 1,
+       "d": 3,
+       "gf": 6,
+       "ga": 9,
+       "sg": -3,
+       "pts": 7
+      }
+     ]
+    },
+    {
+     "grupo": "Group C",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "São Paulo",
+       "j": 6,
+       "v": 3,
+       "e": 3,
+       "d": 0,
+       "gf": 6,
+       "ga": 1,
+       "sg": 5,
+       "pts": 12
+      },
+      {
+       "pos": 2,
+       "equipa": "O'Higgins",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 8,
+       "ga": 6,
+       "sg": 2,
+       "pts": 10
+      },
+      {
+       "pos": 3,
+       "equipa": "Millonarios",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 7,
+       "ga": 7,
+       "sg": 0,
+       "pts": 8
+      },
+      {
+       "pos": 4,
+       "equipa": "Boston River",
+       "j": 6,
+       "v": 1,
+       "e": 0,
+       "d": 5,
+       "gf": 5,
+       "ga": 12,
+       "sg": -7,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group D",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Deportivo Recoleta",
+       "j": 6,
+       "v": 1,
+       "e": 5,
+       "d": 0,
+       "gf": 6,
+       "ga": 5,
+       "sg": 1,
+       "pts": 8
+      },
+      {
+       "pos": 2,
+       "equipa": "Santos",
+       "j": 6,
+       "v": 1,
+       "e": 4,
+       "d": 1,
+       "gf": 8,
+       "ga": 6,
+       "sg": 2,
+       "pts": 7
+      },
+      {
+       "pos": 3,
+       "equipa": "San Lorenzo",
+       "j": 6,
+       "v": 1,
+       "e": 4,
+       "d": 1,
+       "gf": 6,
+       "ga": 5,
+       "sg": 1,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Deportivo Cuenca",
+       "j": 6,
+       "v": 1,
+       "e": 3,
+       "d": 2,
+       "gf": 3,
+       "ga": 7,
+       "sg": -4,
+       "pts": 6
+      }
+     ]
+    },
+    {
+     "grupo": "Group E",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Botafogo",
+       "j": 6,
+       "v": 5,
+       "e": 1,
+       "d": 0,
+       "gf": 15,
+       "ga": 5,
+       "sg": 10,
+       "pts": 16
+      },
+      {
+       "pos": 2,
+       "equipa": "Caracas FC",
+       "j": 6,
+       "v": 2,
+       "e": 3,
+       "d": 1,
+       "gf": 9,
+       "ga": 9,
+       "sg": 0,
+       "pts": 9
+      },
+      {
+       "pos": 3,
+       "equipa": "Racing Club",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 11,
+       "ga": 9,
+       "sg": 2,
+       "pts": 8
+      },
+      {
+       "pos": 4,
+       "equipa": "Independiente Petrolero",
+       "j": 6,
+       "v": 0,
+       "e": 0,
+       "d": 6,
+       "gf": 3,
+       "ga": 15,
+       "sg": -12,
+       "pts": 0
+      }
+     ]
+    },
+    {
+     "grupo": "Group F",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Montevideo City Torque",
+       "j": 6,
+       "v": 4,
+       "e": 1,
+       "d": 1,
+       "gf": 11,
+       "ga": 5,
+       "sg": 6,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "Grêmio",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 8,
+       "ga": 3,
+       "sg": 5,
+       "pts": 11
+      },
+      {
+       "pos": 3,
+       "equipa": "Deportivo Riestra",
+       "j": 6,
+       "v": 1,
+       "e": 2,
+       "d": 3,
+       "gf": 4,
+       "ga": 10,
+       "sg": -6,
+       "pts": 5
+      },
+      {
+       "pos": 4,
+       "equipa": "Palestino",
+       "j": 6,
+       "v": 0,
+       "e": 3,
+       "d": 3,
+       "gf": 1,
+       "ga": 6,
+       "sg": -5,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group G",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Club Olimpia",
+       "j": 6,
+       "v": 4,
+       "e": 1,
+       "d": 1,
+       "gf": 10,
+       "ga": 6,
+       "sg": 4,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "Vasco da Gama",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 10,
+       "ga": 6,
+       "sg": 4,
+       "pts": 10
+      },
+      {
+       "pos": 3,
+       "equipa": "Audax Italiano",
+       "j": 6,
+       "v": 2,
+       "e": 1,
+       "d": 3,
+       "gf": 7,
+       "ga": 9,
+       "sg": -2,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Barracas Central",
+       "j": 6,
+       "v": 0,
+       "e": 3,
+       "d": 3,
+       "gf": 2,
+       "ga": 8,
+       "sg": -6,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group H",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "River Plate",
+       "j": 6,
+       "v": 4,
+       "e": 2,
+       "d": 0,
+       "gf": 9,
+       "ga": 3,
+       "sg": 6,
+       "pts": 14
+      },
+      {
+       "pos": 2,
+       "equipa": "Red Bull Bragantino",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 12,
+       "ga": 5,
+       "sg": 7,
+       "pts": 10
+      },
+      {
+       "pos": 3,
+       "equipa": "Carabobo",
+       "j": 6,
+       "v": 3,
+       "e": 0,
+       "d": 3,
+       "gf": 6,
+       "ga": 5,
+       "sg": 1,
+       "pts": 9
+      },
+      {
+       "pos": 4,
+       "equipa": "Blooming",
+       "j": 6,
+       "v": 0,
+       "e": 1,
+       "d": 5,
+       "gf": 3,
+       "ga": 17,
+       "sg": -14,
+       "pts": 1
+      }
+     ]
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Salomón Rodríguez",
+     "equipa": "Montevideo City Torque",
+     "valor": 7,
+     "jogos": 12
+    },
+    {
+     "jogador": "Gabriel Barbosa",
+     "equipa": "Santos",
+     "valor": 6,
+     "jogos": 9
+    },
+    {
+     "jogador": "Bernard",
+     "equipa": "Atlético-MG",
+     "valor": 5,
+     "jogos": 13
+    },
+    {
+     "jogador": "Adson",
+     "equipa": "Vasco da Gama",
+     "valor": 5,
+     "jogos": 11
+    },
+    {
+     "jogador": "Miguel Merentiel",
+     "equipa": "Boca Juniors",
+     "valor": 5,
+     "jogos": 9
+    },
+    {
+     "jogador": "Carlos Garcés",
+     "equipa": "Cienciano del Cusco",
+     "valor": 4,
+     "jogos": 11
+    },
+    {
+     "jogador": "Alejandro Hohberg",
+     "equipa": "Cienciano del Cusco",
+     "valor": 3,
+     "jogos": 11
+    },
+    {
+     "jogador": "Franco Pizzichillo",
+     "equipa": "Montevideo City Torque",
+     "valor": 3,
+     "jogos": 11
+    },
+    {
+     "jogador": "Gabriel Bontempo",
+     "equipa": "Santos",
+     "valor": 3,
+     "jogos": 11
+    },
+    {
+     "jogador": "Claudio Spinelli",
+     "equipa": "Vasco da Gama",
+     "valor": 3,
+     "jogos": 11
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Cristian Souza",
+     "equipa": "Cienciano del Cusco",
+     "valor": 5,
+     "jogos": 11
+    },
+    {
+     "jogador": "Tomás Cuello",
+     "equipa": "Atlético-MG",
+     "valor": 4,
+     "jogos": 9
+    },
+    {
+     "jogador": "Gabriel Barbosa",
+     "equipa": "Santos",
+     "valor": 4,
+     "jogos": 9
+    },
+    {
+     "jogador": "Sebastián Villa",
+     "equipa": "Boca Juniors",
+     "valor": 4,
+     "jogos": 9
+    },
+    {
+     "jogador": "Francisco González",
+     "equipa": "O'Higgins",
+     "valor": 4,
+     "jogos": 8
+    },
+    {
+     "jogador": "Alejo Cruz Techera",
+     "equipa": "Juventud",
+     "valor": 4,
+     "jogos": 4
+    },
+    {
+     "jogador": "Esteban Obregon",
+     "equipa": "Montevideo City Torque",
+     "valor": 3,
+     "jogos": 12
+    },
+    {
+     "jogador": "Alejandro Hohberg",
+     "equipa": "Cienciano del Cusco",
+     "valor": 3,
+     "jogos": 11
+    },
+    {
+     "jogador": "Adson",
+     "equipa": "Vasco da Gama",
+     "valor": 3,
+     "jogos": 11
+    },
+    {
+     "jogador": "José Luis Rodríguez",
+     "equipa": "Vasco da Gama",
+     "valor": 3,
+     "jogos": 10
+    }
+   ]
   },
   {
    "slug": "fifa.intercontinental_cup",
    "nome": "Copa Intercontinental",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Nuno Santos",
+     "equipa": "Mamelodi Sundowns",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Ramón Sosa",
+     "equipa": "Palmeiras",
+     "valor": 1,
+     "jogos": 2
+    },
+    {
+     "jogador": "José Manuel López",
+     "equipa": "Palmeiras",
+     "valor": 1,
+     "jogos": 2
+    },
+    {
+     "jogador": "Waheb Saleh",
+     "equipa": "Al Ahli",
+     "valor": 1,
+     "jogos": 2
+    },
+    {
+     "jogador": "Nicolás Castro",
+     "equipa": "Toluca",
+     "valor": 1,
+     "jogos": 1
+    },
+    {
+     "jogador": "Ferran Torres",
+     "equipa": "Paris Saint-Germain",
+     "valor": 1,
+     "jogos": 1
+    },
+    {
+     "jogador": "Quentin Ndjantou",
+     "equipa": "Paris Saint-Germain",
+     "valor": 1,
+     "jogos": 1
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Teboho Mokoena",
+     "equipa": "Mamelodi Sundowns",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Thabang Matuludi",
+     "equipa": "Mamelodi Sundowns",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Gustavo Gómez",
+     "equipa": "Palmeiras",
+     "valor": 1,
+     "jogos": 2
+    },
+    {
+     "jogador": "Eduard Spertsyan",
+     "equipa": "Al Ahli",
+     "valor": 1,
+     "jogos": 2
+    },
+    {
+     "jogador": "Andreas Pereira",
+     "equipa": "Palmeiras",
+     "valor": 1,
+     "jogos": 2
+    },
+    {
+     "jogador": "Nuno Mendes",
+     "equipa": "Paris Saint-Germain",
+     "valor": 1,
+     "jogos": 1
+    },
+    {
+     "jogador": "Franco Romero",
+     "equipa": "Toluca",
+     "valor": 1,
+     "jogos": 1
+    },
+    {
+     "jogador": "Mika Godts",
+     "equipa": "Paris Saint-Germain",
+     "valor": 1,
+     "jogos": 1
+    }
+   ]
   },
   {
    "slug": "eng.fa",
    "nome": "Copa da Inglaterra",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Josh Koroma",
+     "equipa": "Chesterfield",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Emil Riis Jakobsen",
+     "equipa": "Leicester City",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Ollie Pearce",
+     "equipa": "York City",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Cameron McGeehan",
+     "equipa": "Barnsley",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Nick Powell",
+     "equipa": "Bradford City",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Andrew Neal",
+     "equipa": "Plymouth Parkway",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "George Byers",
+     "equipa": "Port Vale",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Luke Hannant",
+     "equipa": "Rochdale",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Callum Stewart",
+     "equipa": "Kidderminster Harriers",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Will Evans",
+     "equipa": "Scunthorpe United",
+     "valor": 2,
+     "jogos": 2
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Ronan Curtis",
+     "equipa": "Plymouth Argyle",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Kayden Jackson",
+     "equipa": "Bradford City",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Jaheim Headley",
+     "equipa": "Port Vale",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Sam Austin",
+     "equipa": "Kidderminster Harriers",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Joshua Dacres-Cogley",
+     "equipa": "Stockport County",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Kiano Dyer",
+     "equipa": "Chesterfield",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Tom Bradshaw",
+     "equipa": "Rotherham United",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Reyes Cleary",
+     "equipa": "Barnsley",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Iwan Morgan",
+     "equipa": "Grimsby Town",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Luca Connell",
+     "equipa": "Barnsley",
+     "valor": 2,
+     "jogos": 2
+    }
+   ]
   },
   {
    "slug": "eng.league_cup",
    "nome": "Carabao Cup",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Thierno Barry",
+     "equipa": "Everton",
+     "valor": 6,
+     "jogos": 4
+    },
+    {
+     "jogador": "Harry Leonard",
+     "equipa": "Peterborough United",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Ched Evans",
+     "equipa": "Fleetwood Town",
+     "valor": 3,
+     "jogos": 5
+    },
+    {
+     "jogador": "Reyes Cleary",
+     "equipa": "Barnsley",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Danny Welbeck",
+     "equipa": "Chelsea",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Ryan Christie",
+     "equipa": "AFC Bournemouth",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Callum Wilson",
+     "equipa": "Brentford",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Valentín Castellanos",
+     "equipa": "West Ham United",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Yousef Salech",
+     "equipa": "Cardiff City",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Will Swan",
+     "equipa": "Bradford City",
+     "valor": 2,
+     "jogos": 5
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Rayan Cherki",
+     "equipa": "Manchester City",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Morgan Rogers",
+     "equipa": "Chelsea",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Jaidon Anthony",
+     "equipa": "Brentford",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Mark Helm",
+     "equipa": "Fleetwood Town",
+     "valor": 2,
+     "jogos": 5
+    },
+    {
+     "jogador": "Callum Connolly",
+     "equipa": "Bradford City",
+     "valor": 2,
+     "jogos": 5
+    },
+    {
+     "jogador": "Harley Mills",
+     "equipa": "Peterborough United",
+     "valor": 2,
+     "jogos": 4
+    },
+    {
+     "jogador": "Kiernan Dewsbury-Hall",
+     "equipa": "Everton",
+     "valor": 2,
+     "jogos": 4
+    },
+    {
+     "jogador": "Thierno Barry",
+     "equipa": "Everton",
+     "valor": 2,
+     "jogos": 4
+    },
+    {
+     "jogador": "Jocelin Ta Bi",
+     "equipa": "Sunderland",
+     "valor": 2,
+     "jogos": 3
+    },
+    {
+     "jogador": "Lewis Orford",
+     "equipa": "West Ham United",
+     "valor": 2,
+     "jogos": 3
+    }
+   ]
   },
   {
    "slug": "por.taca.portugal",
@@ -4737,6 +6183,7 @@
     }
    ],
    "tabela": null,
+   "tabela_grupos": null,
    "artilharia": null,
    "assistencias": null
   },
@@ -4745,33 +6192,2104 @@
    "nome": "Copa del Rey",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Raúl García",
+     "equipa": "Osasuna",
+     "valor": 5,
+     "jogos": 3
+    },
+    {
+     "jogador": "Varo",
+     "equipa": "Castellón",
+     "valor": 5,
+     "jogos": 3
+    },
+    {
+     "jogador": "Robbie Ure",
+     "equipa": "Sevilla",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Pau Sans",
+     "equipa": "Real Zaragoza",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Khalid Noureddine",
+     "equipa": "CE Europa",
+     "valor": 4,
+     "jogos": 2
+    },
+    {
+     "jogador": "Arnau Ortiz",
+     "equipa": "Atlético Madrid",
+     "valor": 4,
+     "jogos": 1
+    },
+    {
+     "jogador": "Robert Navarro",
+     "equipa": "Athletic Club",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Carles Aleñá",
+     "equipa": "Alavés",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Hugo Duro",
+     "equipa": "Valencia",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Rodrigo Riquelme",
+     "equipa": "Real Betis",
+     "valor": 3,
+     "jogos": 3
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Mikel Jauregizar",
+     "equipa": "Athletic Club",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Enrique Barja",
+     "equipa": "Osasuna",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Marcos Cuenca",
+     "equipa": "Real Zaragoza",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Luis Rioja",
+     "equipa": "Valencia",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Chidera Ejuke",
+     "equipa": "Sevilla",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "João Cancelo",
+     "equipa": "Barcelona",
+     "valor": 3,
+     "jogos": 1
+    },
+    {
+     "jogador": "Rodrigo Val",
+     "equipa": "Mirandés",
+     "valor": 2,
+     "jogos": 3
+    },
+    {
+     "jogador": "Peque",
+     "equipa": "Sevilla",
+     "valor": 2,
+     "jogos": 3
+    },
+    {
+     "jogador": "Cristian Fernández",
+     "equipa": "Antequera CF",
+     "valor": 2,
+     "jogos": 3
+    },
+    {
+     "jogador": "Joan Mascaró Amer",
+     "equipa": "CE Europa",
+     "valor": 2,
+     "jogos": 3
+    }
+   ]
   },
   {
    "slug": "ita.coppa_italia",
    "nome": "Coppa Italia",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Joel Pohjanpalo",
+     "equipa": "Palermo",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Tommaso Berti",
+     "equipa": "Cremonese",
+     "valor": 2,
+     "jogos": 3
+    },
+    {
+     "jogador": "Francesco Ruocco",
+     "equipa": "Mantova",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Akor Adams",
+     "equipa": "Venezia",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Giorgi Kvernadze",
+     "equipa": "Frosinone",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Bayo Youssouf",
+     "equipa": "Udinese",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Gustavo Varela",
+     "equipa": "Monza",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Simone Lontani",
+     "equipa": "Parma",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Giuseppe Ambrosino",
+     "equipa": "Modena",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Alessandro Marcandalli",
+     "equipa": "Genoa",
+     "valor": 1,
+     "jogos": 3
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Claudio Gomes",
+     "equipa": "Palermo",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Patrick Cutrone",
+     "equipa": "Monza",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Dennis Johnsen",
+     "equipa": "Palermo",
+     "valor": 2,
+     "jogos": 2
+    },
+    {
+     "jogador": "Simone Cinquegrano",
+     "equipa": "Sassuolo",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Marco Brescianini",
+     "equipa": "Fiorentina",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Radu Dragusin",
+     "equipa": "Fiorentina",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Patryk Peda",
+     "equipa": "Palermo",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Dominic Vavassori",
+     "equipa": "Palermo",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Jacopo Segre",
+     "equipa": "Palermo",
+     "valor": 1,
+     "jogos": 3
+    },
+    {
+     "jogador": "Joao Victor",
+     "equipa": "Fiorentina",
+     "valor": 1,
+     "jogos": 3
+    }
+   ]
   },
   {
    "slug": "ger.dfb_pokal",
    "nome": "Copa da Alemanha",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Jonathan Burkardt",
+     "equipa": "Eintracht Frankfurt",
+     "valor": 5,
+     "jogos": 3
+    },
+    {
+     "jogador": "Younes Ebnoutalib",
+     "equipa": "Eintracht Frankfurt",
+     "valor": 5,
+     "jogos": 3
+    },
+    {
+     "jogador": "Michael Olise",
+     "equipa": "Bayern Munich",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Igor Matanovic",
+     "equipa": "SC Freiburg",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Phillip Tietz",
+     "equipa": "Mainz",
+     "valor": 4,
+     "jogos": 2
+    },
+    {
+     "jogador": "Said El Mala",
+     "equipa": "FC Cologne",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Milan Smit",
+     "equipa": "SV Darmstadt 98",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Patrik Schick",
+     "equipa": "Bayer Leverkusen",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Dzenan Pejcinovic",
+     "equipa": "VfB Stuttgart",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Gyan De Regt",
+     "equipa": "Holstein Kiel",
+     "valor": 3,
+     "jogos": 3
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Can Uzun",
+     "equipa": "Eintracht Frankfurt",
+     "valor": 5,
+     "jogos": 3
+    },
+    {
+     "jogador": "Hennes Behrens",
+     "equipa": "FC Augsburg",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Jonathan Burkardt",
+     "equipa": "Eintracht Frankfurt",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Julian Ryerson",
+     "equipa": "Borussia Dortmund",
+     "valor": 4,
+     "jogos": 3
+    },
+    {
+     "jogador": "Aleix García",
+     "equipa": "Bayer Leverkusen",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "David Raum",
+     "equipa": "RB Leipzig",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Vincenzo Grifo",
+     "equipa": "SC Freiburg",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Keita Kosugi",
+     "equipa": "Eintracht Frankfurt",
+     "valor": 3,
+     "jogos": 2
+    },
+    {
+     "jogador": "Ben Bobzien",
+     "equipa": "Dynamo Dresden",
+     "valor": 2,
+     "jogos": 3
+    },
+    {
+     "jogador": "Michael Olise",
+     "equipa": "Bayern Munich",
+     "valor": 2,
+     "jogos": 3
+    }
+   ]
   },
   {
    "slug": "fra.coupe_de_france",
    "nome": "Copa da França",
    "jogos": [],
    "tabela": null,
-   "artilharia": null,
-   "assistencias": null
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Jacobo Ortega Conde",
+     "equipa": "Strasbourg",
+     "valor": 4,
+     "jogos": 1
+    },
+    {
+     "jogador": "Christ Batola",
+     "equipa": "Troyes",
+     "valor": 3,
+     "jogos": 1
+    },
+    {
+     "jogador": "Alexis Chaillet",
+     "equipa": "Racing Besancon",
+     "valor": 3,
+     "jogos": 1
+    },
+    {
+     "jogador": "Esteban Lepaul",
+     "equipa": "Stade Rennais",
+     "valor": 3,
+     "jogos": 1
+    },
+    {
+     "jogador": "Jimmy Estève",
+     "equipa": "Anglet Genets",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Idrissa Soukouna",
+     "equipa": "Troyes",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Maghnes Akliouche",
+     "equipa": "Paris Saint-Germain",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Ben Old",
+     "equipa": "Saint-Étienne",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Amine Gouiri",
+     "equipa": "Marseille",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Mamadou Camara",
+     "equipa": "Montpellier",
+     "valor": 2,
+     "jogos": 1
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Maidine Douane",
+     "equipa": "Clermont Foot",
+     "valor": 3,
+     "jogos": 1
+    },
+    {
+     "jogador": "Idrissa Soukouna",
+     "equipa": "Troyes",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Dylan Tavares",
+     "equipa": "Sochaux",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Jordan Teze",
+     "equipa": "AS Monaco",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Jérémi Santini",
+     "equipa": "Versailles 78",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Hugo Picard",
+     "equipa": "Troyes",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Dro Fernández",
+     "equipa": "Paris Saint-Germain",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Mateo Del Blanco",
+     "equipa": "Strasbourg",
+     "valor": 2,
+     "jogos": 1
+    },
+    {
+     "jogador": "Ilies Belmokhtar",
+     "equipa": "AS Monaco",
+     "valor": 1,
+     "jogos": 1
+    },
+    {
+     "jogador": "Guillaume Bosca",
+     "equipa": "US Marseille Endoume",
+     "valor": 1,
+     "jogos": 1
+    }
+   ]
+  },
+  {
+   "slug": "uefa.nations",
+   "nome": "Liga das Nações",
+   "jogos": [],
+   "tabela": null,
+   "tabela_grupos": [
+    {
+     "grupo": "Group A1",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "France",
+       "j": 6,
+       "v": 4,
+       "e": 1,
+       "d": 1,
+       "gf": 10,
+       "ga": 6,
+       "sg": 4,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "Belgium",
+       "j": 6,
+       "v": 4,
+       "e": 0,
+       "d": 2,
+       "gf": 12,
+       "ga": 7,
+       "sg": 5,
+       "pts": 12
+      },
+      {
+       "pos": 3,
+       "equipa": "Italy",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 12,
+       "ga": 10,
+       "sg": 2,
+       "pts": 10
+      },
+      {
+       "pos": 4,
+       "equipa": "Türkiye",
+       "j": 6,
+       "v": 0,
+       "e": 0,
+       "d": 6,
+       "gf": 4,
+       "ga": 15,
+       "sg": -11,
+       "pts": 0
+      }
+     ]
+    },
+    {
+     "grupo": "Group A2",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Germany",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 11,
+       "ga": 3,
+       "sg": 8,
+       "pts": 11
+      },
+      {
+       "pos": 2,
+       "equipa": "Netherlands",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 14,
+       "ga": 10,
+       "sg": 4,
+       "pts": 11
+      },
+      {
+       "pos": 3,
+       "equipa": "Greece",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 6,
+       "ga": 10,
+       "sg": -4,
+       "pts": 11
+      },
+      {
+       "pos": 4,
+       "equipa": "Serbia",
+       "j": 6,
+       "v": 0,
+       "e": 0,
+       "d": 6,
+       "gf": 4,
+       "ga": 12,
+       "sg": -8,
+       "pts": 0
+      }
+     ]
+    },
+    {
+     "grupo": "Group A3",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "England",
+       "j": 6,
+       "v": 5,
+       "e": 0,
+       "d": 1,
+       "gf": 19,
+       "ga": 6,
+       "sg": 13,
+       "pts": 15
+      },
+      {
+       "pos": 2,
+       "equipa": "Spain",
+       "j": 6,
+       "v": 5,
+       "e": 0,
+       "d": 1,
+       "gf": 16,
+       "ga": 8,
+       "sg": 8,
+       "pts": 15
+      },
+      {
+       "pos": 3,
+       "equipa": "Croatia",
+       "j": 6,
+       "v": 2,
+       "e": 0,
+       "d": 4,
+       "gf": 7,
+       "ga": 17,
+       "sg": -10,
+       "pts": 6
+      },
+      {
+       "pos": 4,
+       "equipa": "Czechia",
+       "j": 6,
+       "v": 0,
+       "e": 0,
+       "d": 6,
+       "gf": 3,
+       "ga": 14,
+       "sg": -11,
+       "pts": 0
+      }
+     ]
+    },
+    {
+     "grupo": "Group A4",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Portugal",
+       "j": 6,
+       "v": 5,
+       "e": 0,
+       "d": 1,
+       "gf": 13,
+       "ga": 10,
+       "sg": 3,
+       "pts": 15
+      },
+      {
+       "pos": 2,
+       "equipa": "Norway",
+       "j": 6,
+       "v": 3,
+       "e": 0,
+       "d": 3,
+       "gf": 12,
+       "ga": 11,
+       "sg": 1,
+       "pts": 9
+      },
+      {
+       "pos": 3,
+       "equipa": "Denmark",
+       "j": 6,
+       "v": 3,
+       "e": 0,
+       "d": 3,
+       "gf": 13,
+       "ga": 11,
+       "sg": 2,
+       "pts": 9
+      },
+      {
+       "pos": 4,
+       "equipa": "Wales",
+       "j": 6,
+       "v": 1,
+       "e": 0,
+       "d": 5,
+       "gf": 5,
+       "ga": 11,
+       "sg": -6,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group B1",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Switzerland",
+       "j": 6,
+       "v": 5,
+       "e": 1,
+       "d": 0,
+       "gf": 15,
+       "ga": 1,
+       "sg": 14,
+       "pts": 16
+      },
+      {
+       "pos": 2,
+       "equipa": "Slovenia",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 8,
+       "ga": 3,
+       "sg": 5,
+       "pts": 11
+      },
+      {
+       "pos": 3,
+       "equipa": "Scotland",
+       "j": 6,
+       "v": 2,
+       "e": 1,
+       "d": 3,
+       "gf": 5,
+       "ga": 10,
+       "sg": -5,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "North Macedonia",
+       "j": 6,
+       "v": 0,
+       "e": 0,
+       "d": 6,
+       "gf": 1,
+       "ga": 15,
+       "sg": -14,
+       "pts": 0
+      }
+     ]
+    },
+    {
+     "grupo": "Group B2",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Northern Ireland",
+       "j": 6,
+       "v": 3,
+       "e": 3,
+       "d": 0,
+       "gf": 6,
+       "ga": 1,
+       "sg": 5,
+       "pts": 12
+      },
+      {
+       "pos": 2,
+       "equipa": "Hungary",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 6,
+       "ga": 3,
+       "sg": 3,
+       "pts": 11
+      },
+      {
+       "pos": 3,
+       "equipa": "Ukraine",
+       "j": 6,
+       "v": 2,
+       "e": 1,
+       "d": 3,
+       "gf": 3,
+       "ga": 6,
+       "sg": -3,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Georgia",
+       "j": 6,
+       "v": 0,
+       "e": 2,
+       "d": 4,
+       "gf": 0,
+       "ga": 5,
+       "sg": -5,
+       "pts": 2
+      }
+     ]
+    },
+    {
+     "grupo": "Group B3",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Austria",
+       "j": 6,
+       "v": 3,
+       "e": 3,
+       "d": 0,
+       "gf": 11,
+       "ga": 6,
+       "sg": 5,
+       "pts": 12
+      },
+      {
+       "pos": 2,
+       "equipa": "Republic of Ireland",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 9,
+       "ga": 5,
+       "sg": 4,
+       "pts": 8
+      },
+      {
+       "pos": 3,
+       "equipa": "Kosovo",
+       "j": 6,
+       "v": 1,
+       "e": 3,
+       "d": 2,
+       "gf": 3,
+       "ga": 7,
+       "sg": -4,
+       "pts": 6
+      },
+      {
+       "pos": 4,
+       "equipa": "Israel",
+       "j": 6,
+       "v": 0,
+       "e": 4,
+       "d": 2,
+       "gf": 3,
+       "ga": 8,
+       "sg": -5,
+       "pts": 4
+      }
+     ]
+    },
+    {
+     "grupo": "Group B4",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Sweden",
+       "j": 6,
+       "v": 4,
+       "e": 2,
+       "d": 0,
+       "gf": 11,
+       "ga": 6,
+       "sg": 5,
+       "pts": 14
+      },
+      {
+       "pos": 2,
+       "equipa": "Bosnia-Herzegovina",
+       "j": 6,
+       "v": 3,
+       "e": 2,
+       "d": 1,
+       "gf": 10,
+       "ga": 7,
+       "sg": 3,
+       "pts": 11
+      },
+      {
+       "pos": 3,
+       "equipa": "Poland",
+       "j": 6,
+       "v": 1,
+       "e": 2,
+       "d": 3,
+       "gf": 9,
+       "ga": 7,
+       "sg": 2,
+       "pts": 5
+      },
+      {
+       "pos": 4,
+       "equipa": "Romania",
+       "j": 6,
+       "v": 1,
+       "e": 0,
+       "d": 5,
+       "gf": 6,
+       "ga": 16,
+       "sg": -10,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group C1",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Albania",
+       "j": 6,
+       "v": 5,
+       "e": 0,
+       "d": 1,
+       "gf": 12,
+       "ga": 3,
+       "sg": 9,
+       "pts": 15
+      },
+      {
+       "pos": 2,
+       "equipa": "Belarus",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 7,
+       "ga": 4,
+       "sg": 3,
+       "pts": 10
+      },
+      {
+       "pos": 3,
+       "equipa": "Finland",
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2,
+       "gf": 16,
+       "ga": 6,
+       "sg": 10,
+       "pts": 10
+      },
+      {
+       "pos": 4,
+       "equipa": "San Marino",
+       "j": 6,
+       "v": 0,
+       "e": 0,
+       "d": 6,
+       "gf": 3,
+       "ga": 25,
+       "sg": -22,
+       "pts": 0
+      }
+     ]
+    },
+    {
+     "grupo": "Group C2",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Montenegro",
+       "j": 6,
+       "v": 5,
+       "e": 1,
+       "d": 0,
+       "gf": 13,
+       "ga": 6,
+       "sg": 7,
+       "pts": 16
+      },
+      {
+       "pos": 2,
+       "equipa": "Cyprus",
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2,
+       "gf": 7,
+       "ga": 8,
+       "sg": -1,
+       "pts": 8
+      },
+      {
+       "pos": 3,
+       "equipa": "Armenia",
+       "j": 6,
+       "v": 1,
+       "e": 3,
+       "d": 2,
+       "gf": 5,
+       "ga": 6,
+       "sg": -1,
+       "pts": 6
+      },
+      {
+       "pos": 4,
+       "equipa": "Latvia",
+       "j": 6,
+       "v": 0,
+       "e": 2,
+       "d": 4,
+       "gf": 3,
+       "ga": 8,
+       "sg": -5,
+       "pts": 2
+      }
+     ]
+    },
+    {
+     "grupo": "Group C3",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Slovakia",
+       "j": 6,
+       "v": 3,
+       "e": 3,
+       "d": 0,
+       "gf": 13,
+       "ga": 6,
+       "sg": 7,
+       "pts": 12
+      },
+      {
+       "pos": 2,
+       "equipa": "Faroe Islands",
+       "j": 6,
+       "v": 1,
+       "e": 5,
+       "d": 0,
+       "gf": 8,
+       "ga": 7,
+       "sg": 1,
+       "pts": 8
+      },
+      {
+       "pos": 3,
+       "equipa": "Moldova",
+       "j": 6,
+       "v": 2,
+       "e": 1,
+       "d": 3,
+       "gf": 5,
+       "ga": 10,
+       "sg": -5,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Kazakhstan",
+       "j": 6,
+       "v": 0,
+       "e": 3,
+       "d": 3,
+       "gf": 8,
+       "ga": 11,
+       "sg": -3,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group C4",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Iceland",
+       "j": 6,
+       "v": 4,
+       "e": 2,
+       "d": 0,
+       "gf": 15,
+       "ga": 1,
+       "sg": 14,
+       "pts": 14
+      },
+      {
+       "pos": 2,
+       "equipa": "Estonia",
+       "j": 6,
+       "v": 3,
+       "e": 3,
+       "d": 0,
+       "gf": 5,
+       "ga": 2,
+       "sg": 3,
+       "pts": 12
+      },
+      {
+       "pos": 3,
+       "equipa": "Bulgaria",
+       "j": 6,
+       "v": 1,
+       "e": 1,
+       "d": 4,
+       "gf": 4,
+       "ga": 12,
+       "sg": -8,
+       "pts": 4
+      },
+      {
+       "pos": 4,
+       "equipa": "Luxembourg",
+       "j": 6,
+       "v": 1,
+       "e": 0,
+       "d": 5,
+       "gf": 2,
+       "ga": 11,
+       "sg": -9,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group D1",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Malta",
+       "j": 4,
+       "v": 2,
+       "e": 2,
+       "d": 0,
+       "gf": 5,
+       "ga": 3,
+       "sg": 2,
+       "pts": 8
+      },
+      {
+       "pos": 2,
+       "equipa": "Andorra",
+       "j": 4,
+       "v": 1,
+       "e": 1,
+       "d": 2,
+       "gf": 3,
+       "ga": 3,
+       "sg": 0,
+       "pts": 4
+      },
+      {
+       "pos": 3,
+       "equipa": "Gibraltar",
+       "j": 4,
+       "v": 0,
+       "e": 3,
+       "d": 1,
+       "gf": 2,
+       "ga": 4,
+       "sg": -2,
+       "pts": 3
+      }
+     ]
+    },
+    {
+     "grupo": "Group D2",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Azerbaijan",
+       "j": 4,
+       "v": 2,
+       "e": 2,
+       "d": 0,
+       "gf": 3,
+       "ga": 1,
+       "sg": 2,
+       "pts": 8
+      },
+      {
+       "pos": 2,
+       "equipa": "Lithuania",
+       "j": 4,
+       "v": 2,
+       "e": 1,
+       "d": 1,
+       "gf": 5,
+       "ga": 3,
+       "sg": 2,
+       "pts": 7
+      },
+      {
+       "pos": 3,
+       "equipa": "Liechtenstein",
+       "j": 4,
+       "v": 0,
+       "e": 1,
+       "d": 3,
+       "gf": 1,
+       "ga": 5,
+       "sg": -4,
+       "pts": 1
+      }
+     ]
+    }
+   ],
+   "artilharia": [
+    {
+     "jogador": "Erling Haaland",
+     "equipa": "Norway",
+     "valor": 8,
+     "jogos": 8
+    },
+    {
+     "jogador": "Harry Kane",
+     "equipa": "England",
+     "valor": 8,
+     "jogos": 6
+    },
+    {
+     "jogador": "Rasmus Højlund",
+     "equipa": "Denmark",
+     "valor": 7,
+     "jogos": 8
+    },
+    {
+     "jogador": "Troy Parrott",
+     "equipa": "Republic of Ireland",
+     "valor": 6,
+     "jogos": 8
+    },
+    {
+     "jogador": "Viktor Gyökeres",
+     "equipa": "Sweden",
+     "valor": 6,
+     "jogos": 7
+    },
+    {
+     "jogador": "Andri Gudjohnsen",
+     "equipa": "Iceland",
+     "valor": 6,
+     "jogos": 7
+    },
+    {
+     "jogador": "Nikola Krstovic",
+     "equipa": "Montenegro",
+     "valor": 5,
+     "jogos": 7
+    },
+    {
+     "jogador": "Leo Walta",
+     "equipa": "Finland",
+     "valor": 5,
+     "jogos": 7
+    },
+    {
+     "jogador": "Joel Pohjanpalo",
+     "equipa": "Finland",
+     "valor": 5,
+     "jogos": 7
+    },
+    {
+     "jogador": "Pio Esposito",
+     "equipa": "Italy",
+     "valor": 5,
+     "jogos": 6
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Martin Ødegaard",
+     "equipa": "Norway",
+     "valor": 7,
+     "jogos": 8
+    },
+    {
+     "jogador": "Jude Bellingham",
+     "equipa": "England",
+     "valor": 6,
+     "jogos": 6
+    },
+    {
+     "jogador": "Charles De Ketelaere",
+     "equipa": "Belgium",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Kirill Pechenin",
+     "equipa": "Belarus",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Nikola Krstovic",
+     "equipa": "Montenegro",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Hákon Haraldsson",
+     "equipa": "Iceland",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Orri Óskarsson",
+     "equipa": "Iceland",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Dan Ndoye",
+     "equipa": "Switzerland",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Vangelis Pavlidis",
+     "equipa": "Greece",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Rayan Cherki",
+     "equipa": "France",
+     "valor": 3,
+     "jogos": 6
+    }
+   ]
+  },
+  {
+   "slug": "fifa.friendly",
+   "nome": "Data FIFA",
+   "jogos": [],
+   "tabela": null,
+   "tabela_grupos": null,
+   "artilharia": [
+    {
+     "jogador": "Vinícius Júnior",
+     "equipa": "Brazil",
+     "valor": 7,
+     "jogos": 9
+    },
+    {
+     "jogador": "Nico Paz",
+     "equipa": "Argentina",
+     "valor": 6,
+     "jogos": 8
+    },
+    {
+     "jogador": "Son Heung-Min",
+     "equipa": "South Korea",
+     "valor": 5,
+     "jogos": 10
+    },
+    {
+     "jogador": "Jairo Vélez",
+     "equipa": "Peru",
+     "valor": 5,
+     "jogos": 8
+    },
+    {
+     "jogador": "Alexey Miranchuk",
+     "equipa": "Russia",
+     "valor": 5,
+     "jogos": 8
+    },
+    {
+     "jogador": "Julián Álvarez",
+     "equipa": "Argentina",
+     "valor": 5,
+     "jogos": 7
+    },
+    {
+     "jogador": "Lechii Sadulaev",
+     "equipa": "Russia",
+     "valor": 4,
+     "jogos": 9
+    },
+    {
+     "jogador": "Nestory Irankunda",
+     "equipa": "Australia",
+     "valor": 4,
+     "jogos": 8
+    },
+    {
+     "jogador": "Maxi Araújo",
+     "equipa": "Uruguay",
+     "valor": 4,
+     "jogos": 6
+    },
+    {
+     "jogador": "Mehdi Taremi",
+     "equipa": "Iran",
+     "valor": 4,
+     "jogos": 6
+    }
+   ],
+   "assistencias": [
+    {
+     "jogador": "Connor Metcalfe",
+     "equipa": "Australia",
+     "valor": 3,
+     "jogos": 8
+    },
+    {
+     "jogador": "Endrick",
+     "equipa": "Brazil",
+     "valor": 3,
+     "jogos": 8
+    },
+    {
+     "jogador": "Bruno Guimarães",
+     "equipa": "Brazil",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Diego Gómez",
+     "equipa": "Paraguay",
+     "valor": 3,
+     "jogos": 7
+    },
+    {
+     "jogador": "Lautaro Martínez",
+     "equipa": "Argentina",
+     "valor": 3,
+     "jogos": 5
+    },
+    {
+     "jogador": "Estêvão",
+     "equipa": "Brazil",
+     "valor": 3,
+     "jogos": 5
+    },
+    {
+     "jogador": "Gianluca Prestianni",
+     "equipa": "Argentina",
+     "valor": 3,
+     "jogos": 4
+    },
+    {
+     "jogador": "Achraf Hakimi",
+     "equipa": "Morocco",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Marko Jankovic",
+     "equipa": "Montenegro",
+     "valor": 3,
+     "jogos": 3
+    },
+    {
+     "jogador": "Nikola Iliev",
+     "equipa": "Bulgaria",
+     "valor": 3,
+     "jogos": 3
+    }
+   ]
   }
  ],
- "erros": []
+ "erros": [],
+ "nba": {
+  "conferencias": [
+   {
+    "conferencia": "Eastern Conference",
+    "equipas": [
+     {
+      "pos": 1,
+      "equipa": "Boston Celtics",
+      "v": 24,
+      "d": 8
+     },
+     {
+      "pos": 2,
+      "equipa": "Philadelphia 76ers",
+      "v": 22,
+      "d": 11
+     },
+     {
+      "pos": 3,
+      "equipa": "Miami Heat",
+      "v": 20,
+      "d": 13
+     },
+     {
+      "pos": 4,
+      "equipa": "Atlanta Hawks",
+      "v": 19,
+      "d": 13
+     },
+     {
+      "pos": 5,
+      "equipa": "Detroit Pistons",
+      "v": 19,
+      "d": 13
+     },
+     {
+      "pos": 6,
+      "equipa": "Orlando Magic",
+      "v": 17,
+      "d": 15
+     },
+     {
+      "pos": 7,
+      "equipa": "New York Knicks",
+      "v": 16,
+      "d": 16
+     },
+     {
+      "pos": 8,
+      "equipa": "Cleveland Cavaliers",
+      "v": 15,
+      "d": 18
+     },
+     {
+      "pos": 9,
+      "equipa": "Indiana Pacers",
+      "v": 15,
+      "d": 18
+     },
+     {
+      "pos": 10,
+      "equipa": "Charlotte Hornets",
+      "v": 14,
+      "d": 18
+     },
+     {
+      "pos": 11,
+      "equipa": "Toronto Raptors",
+      "v": 13,
+      "d": 19
+     },
+     {
+      "pos": 12,
+      "equipa": "Chicago Bulls",
+      "v": 13,
+      "d": 19
+     },
+     {
+      "pos": 13,
+      "equipa": "Brooklyn Nets",
+      "v": 12,
+      "d": 21
+     },
+     {
+      "pos": 14,
+      "equipa": "Washington Wizards",
+      "v": 12,
+      "d": 21
+     },
+     {
+      "pos": 15,
+      "equipa": "Milwaukee Bucks",
+      "v": 5,
+      "d": 29
+     }
+    ]
+   },
+   {
+    "conferencia": "Western Conference",
+    "equipas": [
+     {
+      "pos": 1,
+      "equipa": "San Antonio Spurs",
+      "v": 29,
+      "d": 6
+     },
+     {
+      "pos": 2,
+      "equipa": "Los Angeles Lakers",
+      "v": 25,
+      "d": 8
+     },
+     {
+      "pos": 3,
+      "equipa": "Houston Rockets",
+      "v": 22,
+      "d": 10
+     },
+     {
+      "pos": 4,
+      "equipa": "Minnesota Timberwolves",
+      "v": 22,
+      "d": 12
+     },
+     {
+      "pos": 5,
+      "equipa": "Dallas Mavericks",
+      "v": 20,
+      "d": 11
+     },
+     {
+      "pos": 6,
+      "equipa": "Memphis Grizzlies",
+      "v": 22,
+      "d": 13
+     },
+     {
+      "pos": 7,
+      "equipa": "Denver Nuggets",
+      "v": 18,
+      "d": 13
+     },
+     {
+      "pos": 8,
+      "equipa": "Oklahoma City Thunder",
+      "v": 19,
+      "d": 14
+     },
+     {
+      "pos": 9,
+      "equipa": "Portland Trail Blazers",
+      "v": 18,
+      "d": 15
+     },
+     {
+      "pos": 10,
+      "equipa": "Phoenix Suns",
+      "v": 16,
+      "d": 16
+     },
+     {
+      "pos": 11,
+      "equipa": "Golden State Warriors",
+      "v": 16,
+      "d": 17
+     },
+     {
+      "pos": 12,
+      "equipa": "Utah Jazz",
+      "v": 9,
+      "d": 24
+     },
+     {
+      "pos": 13,
+      "equipa": "New Orleans Pelicans",
+      "v": 8,
+      "d": 26
+     },
+     {
+      "pos": 14,
+      "equipa": "LA Clippers",
+      "v": 6,
+      "d": 26
+     },
+     {
+      "pos": 15,
+      "equipa": "Sacramento Kings",
+      "v": 4,
+      "d": 27
+     }
+    ]
+   }
+  ],
+  "jogos": [
+   {
+    "casa": "Atlanta Hawks",
+    "fora": "Chicago Bulls",
+    "golos_casa": 112,
+    "golos_fora": 111,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T00:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Charlotte Hornets",
+    "fora": "Orlando Magic",
+    "golos_casa": 102,
+    "golos_fora": 79,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T00:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Indiana Pacers",
+    "fora": "LA Clippers",
+    "golos_casa": 120,
+    "golos_fora": 118,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T00:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Dallas Mavericks",
+    "fora": "Miami Heat",
+    "golos_casa": 115,
+    "golos_fora": 99,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T01:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Memphis Grizzlies",
+    "fora": "San Antonio Spurs",
+    "golos_casa": 104,
+    "golos_fora": 123,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T01:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Oklahoma City Thunder",
+    "fora": "Milwaukee Bucks",
+    "golos_casa": 116,
+    "golos_fora": 104,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T01:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Portland Trail Blazers",
+    "fora": "Brooklyn Nets",
+    "golos_casa": 132,
+    "golos_fora": 118,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T03:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Sacramento Kings",
+    "fora": "Philadelphia 76ers",
+    "golos_casa": 85,
+    "golos_fora": 128,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T03:00Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Los Angeles Lakers",
+    "fora": "Houston Rockets",
+    "golos_casa": 131,
+    "golos_fora": 113,
+    "estado": "post",
+    "inicio_iso": "2026-12-30T03:30Z",
+    "detalhe": "Final"
+   },
+   {
+    "casa": "Detroit Pistons",
+    "fora": "New Orleans Pelicans",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T00:00Z",
+    "detalhe": "12/30 - 7:00 PM EST"
+   },
+   {
+    "casa": "Toronto Raptors",
+    "fora": "Washington Wizards",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T00:30Z",
+    "detalhe": "12/30 - 7:30 PM EST"
+   },
+   {
+    "casa": "Chicago Bulls",
+    "fora": "Boston Celtics",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T01:00Z",
+    "detalhe": "12/30 - 8:00 PM EST"
+   },
+   {
+    "casa": "Phoenix Suns",
+    "fora": "Philadelphia 76ers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T02:00Z",
+    "detalhe": "12/30 - 9:00 PM EST"
+   },
+   {
+    "casa": "Utah Jazz",
+    "fora": "New York Knicks",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T02:00Z",
+    "detalhe": "12/30 - 9:00 PM EST"
+   },
+   {
+    "casa": "Golden State Warriors",
+    "fora": "Houston Rockets",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T03:00Z",
+    "detalhe": "12/30 - 10:00 PM EST"
+   },
+   {
+    "casa": "Charlotte Hornets",
+    "fora": "San Antonio Spurs",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T18:00Z",
+    "detalhe": "12/31 - 1:00 PM EST"
+   },
+   {
+    "casa": "Atlanta Hawks",
+    "fora": "Milwaukee Bucks",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T20:00Z",
+    "detalhe": "12/31 - 3:00 PM EST"
+   },
+   {
+    "casa": "Cleveland Cavaliers",
+    "fora": "LA Clippers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T20:00Z",
+    "detalhe": "12/31 - 3:00 PM EST"
+   },
+   {
+    "casa": "Indiana Pacers",
+    "fora": "Orlando Magic",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T20:00Z",
+    "detalhe": "12/31 - 3:00 PM EST"
+   },
+   {
+    "casa": "Minnesota Timberwolves",
+    "fora": "Denver Nuggets",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T21:00Z",
+    "detalhe": "12/31 - 4:00 PM EST"
+   },
+   {
+    "casa": "Sacramento Kings",
+    "fora": "Brooklyn Nets",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2026-12-31T23:00Z",
+    "detalhe": "12/31 - 6:00 PM EST"
+   },
+   {
+    "casa": "New Orleans Pelicans",
+    "fora": "Los Angeles Lakers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-01T01:00Z",
+    "detalhe": "12/31 - 8:00 PM EST"
+   },
+   {
+    "casa": "Oklahoma City Thunder",
+    "fora": "Miami Heat",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-01T01:00Z",
+    "detalhe": "12/31 - 8:00 PM EST"
+   },
+   {
+    "casa": "Phoenix Suns",
+    "fora": "New York Knicks",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-01T02:00Z",
+    "detalhe": "12/31 - 9:00 PM EST"
+   }
+  ]
+ },
+ "f1": {
+  "pilotos": [
+   {
+    "pos": 1,
+    "nome": "Kimi Antonelli",
+    "pts": 442
+   },
+   {
+    "pos": 2,
+    "nome": "Max Verstappen",
+    "pts": 341
+   },
+   {
+    "pos": 3,
+    "nome": "George Russell",
+    "pts": 294
+   },
+   {
+    "pos": 4,
+    "nome": "Lando Norris",
+    "pts": 284
+   },
+   {
+    "pos": 5,
+    "nome": "Lewis Hamilton",
+    "pts": 283
+   },
+   {
+    "pos": 6,
+    "nome": "Charles Leclerc",
+    "pts": 262
+   },
+   {
+    "pos": 7,
+    "nome": "Oscar Piastri",
+    "pts": 200
+   },
+   {
+    "pos": 8,
+    "nome": "Isack Hadjar",
+    "pts": 130
+   },
+   {
+    "pos": 9,
+    "nome": "Liam Lawson",
+    "pts": 91
+   },
+   {
+    "pos": 10,
+    "nome": "Pierre Gasly",
+    "pts": 54
+   },
+   {
+    "pos": 11,
+    "nome": "Arvid Lindblad",
+    "pts": 38
+   },
+   {
+    "pos": 12,
+    "nome": "Franco Colapinto",
+    "pts": 35
+   },
+   {
+    "pos": 13,
+    "nome": "Oliver Bearman",
+    "pts": 24
+   },
+   {
+    "pos": 14,
+    "nome": "Gabriel Bortoleto",
+    "pts": 15
+   },
+   {
+    "pos": 15,
+    "nome": "Nico Hülkenberg",
+    "pts": 14
+   },
+   {
+    "pos": 16,
+    "nome": "Carlos Sainz",
+    "pts": 11
+   },
+   {
+    "pos": 17,
+    "nome": "Esteban Ocon",
+    "pts": 7
+   },
+   {
+    "pos": 18,
+    "nome": "Fernando Alonso",
+    "pts": 7
+   },
+   {
+    "pos": 19,
+    "nome": "Alexander Albon",
+    "pts": 5
+   },
+   {
+    "pos": 20,
+    "nome": "Yuki Tsunoda",
+    "pts": 1
+   },
+   {
+    "pos": 21,
+    "nome": "Ryo Hirakawa",
+    "pts": 1
+   },
+   {
+    "pos": 22,
+    "nome": "Lance Stroll",
+    "pts": 0
+   },
+   {
+    "pos": 23,
+    "nome": "Valtteri Bottas",
+    "pts": 0
+   },
+   {
+    "pos": 24,
+    "nome": "Sergio Pérez",
+    "pts": 0
+   },
+   {
+    "pos": 25,
+    "nome": "Rafael Câmara",
+    "pts": 0
+   }
+  ],
+  "construtores": [
+   {
+    "pos": 1,
+    "nome": "Mercedes",
+    "pts": 736
+   },
+   {
+    "pos": 2,
+    "nome": "Ferrari",
+    "pts": 545
+   },
+   {
+    "pos": 3,
+    "nome": "Red Bull",
+    "pts": 485
+   },
+   {
+    "pos": 4,
+    "nome": "McLaren",
+    "pts": 484
+   },
+   {
+    "pos": 5,
+    "nome": "Racing Bulls",
+    "pts": 116
+   },
+   {
+    "pos": 6,
+    "nome": "Alpine",
+    "pts": 89
+   },
+   {
+    "pos": 7,
+    "nome": "Haas",
+    "pts": 32
+   },
+   {
+    "pos": 8,
+    "nome": "Audi",
+    "pts": 29
+   },
+   {
+    "pos": 9,
+    "nome": "Williams",
+    "pts": 16
+   },
+   {
+    "pos": 10,
+    "nome": "Aston Martin",
+    "pts": 7
+   },
+   {
+    "pos": 11,
+    "nome": "Cadillac",
+    "pts": 0
+   }
+  ]
+ }
 }
