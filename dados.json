@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T18:45:27+00:00",
+ "atualizado_em": "2026-12-30T00:29:02+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -9,29 +9,29 @@
     {
      "casa": "Hull City",
      "fora": "Leeds United",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 5,
+     "estado": "post",
      "inicio_iso": "2026-12-29T19:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     },
     {
      "casa": "Tottenham Hotspur",
      "fora": "Brighton & Hove Albion",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 1,
+     "golos_fora": 1,
+     "estado": "post",
      "inicio_iso": "2026-12-29T19:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     },
     {
      "casa": "Everton",
      "fora": "Manchester City",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 0,
+     "estado": "post",
      "inicio_iso": "2026-12-29T20:15Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     },
     {
      "casa": "Coventry City",
@@ -113,29 +113,41 @@
     {
      "pos": 2,
      "equipa": "Manchester City",
-     "j": 17,
+     "j": 18,
      "v": 10,
-     "e": 4,
+     "e": 5,
      "d": 3,
      "gf": 34,
      "ga": 22,
      "sg": 12,
-     "pts": 34
+     "pts": 35
     },
     {
      "pos": 3,
      "equipa": "Brighton & Hove Albion",
-     "j": 17,
+     "j": 18,
      "v": 10,
-     "e": 3,
+     "e": 4,
      "d": 4,
-     "gf": 36,
-     "ga": 11,
+     "gf": 37,
+     "ga": 12,
      "sg": 25,
-     "pts": 33
+     "pts": 34
     },
     {
      "pos": 4,
+     "equipa": "Leeds United",
+     "j": 18,
+     "v": 8,
+     "e": 6,
+     "d": 4,
+     "gf": 27,
+     "ga": 14,
+     "sg": 13,
+     "pts": 30
+    },
+    {
+     "pos": 5,
      "equipa": "Liverpool",
      "j": 17,
      "v": 8,
@@ -147,7 +159,7 @@
      "pts": 30
     },
     {
-     "pos": 5,
+     "pos": 6,
      "equipa": "Aston Villa",
      "j": 17,
      "v": 7,
@@ -157,18 +169,6 @@
      "ga": 23,
      "sg": 8,
      "pts": 28
-    },
-    {
-     "pos": 6,
-     "equipa": "Leeds United",
-     "j": 17,
-     "v": 7,
-     "e": 6,
-     "d": 4,
-     "gf": 22,
-     "ga": 14,
-     "sg": 8,
-     "pts": 27
     },
     {
      "pos": 7,
@@ -196,18 +196,6 @@
     },
     {
      "pos": 9,
-     "equipa": "Hull City",
-     "j": 17,
-     "v": 6,
-     "e": 7,
-     "d": 4,
-     "gf": 23,
-     "ga": 17,
-     "sg": 6,
-     "pts": 25
-    },
-    {
-     "pos": 10,
      "equipa": "Newcastle United",
      "j": 17,
      "v": 7,
@@ -219,16 +207,28 @@
      "pts": 25
     },
     {
+     "pos": 10,
+     "equipa": "Hull City",
+     "j": 18,
+     "v": 6,
+     "e": 7,
+     "d": 5,
+     "gf": 23,
+     "ga": 22,
+     "sg": 1,
+     "pts": 25
+    },
+    {
      "pos": 11,
      "equipa": "Tottenham Hotspur",
-     "j": 17,
+     "j": 18,
      "v": 6,
-     "e": 5,
+     "e": 6,
      "d": 6,
-     "gf": 18,
-     "ga": 17,
+     "gf": 19,
+     "ga": 18,
      "sg": 1,
-     "pts": 23
+     "pts": 24
     },
     {
      "pos": 12,
@@ -244,6 +244,18 @@
     },
     {
      "pos": 13,
+     "equipa": "Everton",
+     "j": 18,
+     "v": 4,
+     "e": 7,
+     "d": 7,
+     "gf": 18,
+     "ga": 25,
+     "sg": -7,
+     "pts": 19
+    },
+    {
+     "pos": 14,
      "equipa": "Nottingham Forest",
      "j": 17,
      "v": 4,
@@ -252,18 +264,6 @@
      "gf": 17,
      "ga": 23,
      "sg": -6,
-     "pts": 18
-    },
-    {
-     "pos": 14,
-     "equipa": "Everton",
-     "j": 17,
-     "v": 4,
-     "e": 6,
-     "d": 7,
-     "gf": 18,
-     "ga": 25,
-     "sg": -7,
      "pts": 18
     },
     {
@@ -2252,49 +2252,22 @@
    "nome": "Liga Portugal",
    "jogos": [
     {
-     "casa": "Maritimo",
-     "fora": "Braga",
-     "golos_casa": 0,
-     "golos_fora": 2,
-     "estado": "post",
-     "inicio_iso": "2026-12-28T18:00Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Gil Vicente",
-     "fora": "Arouca",
-     "golos_casa": 1,
-     "golos_fora": 1,
-     "estado": "post",
-     "inicio_iso": "2026-12-28T18:45Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "FC Porto",
-     "fora": "C.D. Nacional",
-     "golos_casa": 3,
-     "golos_fora": 1,
-     "estado": "post",
-     "inicio_iso": "2026-12-28T20:45Z",
-     "detalhe": "FT"
-    },
-    {
      "casa": "Casa Pia",
      "fora": "FC Famalicao",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 2,
+     "golos_fora": 2,
+     "estado": "post",
      "inicio_iso": "2026-12-29T18:45Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     },
     {
      "casa": "Benfica",
      "fora": "Sporting CP",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 3,
+     "golos_fora": 1,
+     "estado": "post",
      "inicio_iso": "2026-12-29T20:45Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     },
     {
      "casa": "Estoril",
@@ -2322,25 +2295,25 @@
     {
      "pos": 2,
      "equipa": "Benfica",
-     "j": 15,
-     "v": 13,
+     "j": 16,
+     "v": 14,
      "e": 1,
      "d": 1,
-     "gf": 46,
-     "ga": 14,
-     "sg": 32,
-     "pts": 40
+     "gf": 49,
+     "ga": 15,
+     "sg": 34,
+     "pts": 43
     },
     {
      "pos": 3,
      "equipa": "Sporting CP",
-     "j": 15,
+     "j": 16,
      "v": 10,
      "e": 3,
-     "d": 2,
-     "gf": 34,
-     "ga": 16,
-     "sg": 18,
+     "d": 3,
+     "gf": 35,
+     "ga": 19,
+     "sg": 16,
      "pts": 33
     },
     {
@@ -2418,14 +2391,14 @@
     {
      "pos": 10,
      "equipa": "FC Famalicao",
-     "j": 15,
+     "j": 16,
      "v": 4,
-     "e": 5,
+     "e": 6,
      "d": 6,
-     "gf": 23,
-     "ga": 25,
+     "gf": 25,
+     "ga": 27,
      "sg": -2,
-     "pts": 17
+     "pts": 18
     },
     {
      "pos": 11,
@@ -2477,6 +2450,18 @@
     },
     {
      "pos": 15,
+     "equipa": "Casa Pia",
+     "j": 16,
+     "v": 2,
+     "e": 6,
+     "d": 8,
+     "gf": 12,
+     "ga": 27,
+     "sg": -15,
+     "pts": 12
+    },
+    {
+     "pos": 16,
      "equipa": "Rio Ave",
      "j": 15,
      "v": 3,
@@ -2486,18 +2471,6 @@
      "ga": 32,
      "sg": -17,
      "pts": 12
-    },
-    {
-     "pos": 16,
-     "equipa": "Casa Pia",
-     "j": 15,
-     "v": 2,
-     "e": 5,
-     "d": 8,
-     "gf": 10,
-     "ga": 25,
-     "sg": -15,
-     "pts": 11
     },
     {
      "pos": 17,
@@ -4752,7 +4725,17 @@
   {
    "slug": "por.taca.portugal",
    "nome": "Taça de Portugal",
-   "jogos": [],
+   "jogos": [
+    {
+     "casa": "Felgueiras 1932",
+     "fora": "Estrela",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2026-12-31T11:00Z",
+     "detalhe": "Scheduled"
+    }
+   ],
    "tabela": null,
    "artilharia": null,
    "assistencias": null
