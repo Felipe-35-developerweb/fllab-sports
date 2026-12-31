@@ -1,38 +1,11 @@
 {
- "atualizado_em": "2026-12-30T22:00:12+00:00",
+ "atualizado_em": "2026-12-31T02:32:45+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
    "slug": "eng.1",
    "nome": "Premier League",
    "jogos": [
-    {
-     "casa": "Hull City",
-     "fora": "Leeds United",
-     "golos_casa": 0,
-     "golos_fora": 5,
-     "estado": "post",
-     "inicio_iso": "2026-12-29T19:30Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Tottenham Hotspur",
-     "fora": "Brighton & Hove Albion",
-     "golos_casa": 1,
-     "golos_fora": 1,
-     "estado": "post",
-     "inicio_iso": "2026-12-29T19:30Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Everton",
-     "fora": "Manchester City",
-     "golos_casa": 0,
-     "golos_fora": 0,
-     "estado": "post",
-     "inicio_iso": "2026-12-29T20:15Z",
-     "detalhe": "FT"
-    },
     {
      "casa": "Coventry City",
      "fora": "Brentford",
@@ -82,19 +55,28 @@
      "casa": "Aston Villa",
      "fora": "Liverpool",
      "golos_casa": 2,
-     "golos_fora": 3,
-     "estado": "in",
+     "golos_fora": 5,
+     "estado": "post",
      "inicio_iso": "2026-12-30T20:15Z",
-     "detalhe": "80'"
+     "detalhe": "FT"
     },
     {
      "casa": "Ipswich Town",
      "fora": "Chelsea",
      "golos_casa": 0,
      "golos_fora": 4,
-     "estado": "in",
+     "estado": "post",
      "inicio_iso": "2026-12-30T20:15Z",
-     "detalhe": "88'"
+     "detalhe": "FT"
+    },
+    {
+     "casa": "Leeds United",
+     "fora": "Everton",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-01T20:00Z",
+     "detalhe": "Scheduled"
     }
    ],
    "tabela": [
@@ -136,6 +118,18 @@
     },
     {
      "pos": 4,
+     "equipa": "Liverpool",
+     "j": 18,
+     "v": 9,
+     "e": 6,
+     "d": 3,
+     "gf": 29,
+     "ga": 19,
+     "sg": 10,
+     "pts": 33
+    },
+    {
+     "pos": 5,
      "equipa": "Leeds United",
      "j": 18,
      "v": 8,
@@ -144,18 +138,6 @@
      "gf": 27,
      "ga": 14,
      "sg": 13,
-     "pts": 30
-    },
-    {
-     "pos": 5,
-     "equipa": "Liverpool",
-     "j": 17,
-     "v": 8,
-     "e": 6,
-     "d": 3,
-     "gf": 24,
-     "ga": 17,
-     "sg": 7,
      "pts": 30
     },
     {
@@ -172,27 +154,27 @@
     },
     {
      "pos": 7,
-     "equipa": "Aston Villa",
-     "j": 17,
-     "v": 7,
-     "e": 7,
-     "d": 3,
-     "gf": 31,
-     "ga": 23,
-     "sg": 8,
-     "pts": 28
+     "equipa": "Chelsea",
+     "j": 18,
+     "v": 9,
+     "e": 2,
+     "d": 7,
+     "gf": 37,
+     "ga": 30,
+     "sg": 7,
+     "pts": 29
     },
     {
      "pos": 8,
-     "equipa": "Chelsea",
-     "j": 17,
-     "v": 8,
-     "e": 2,
-     "d": 7,
+     "equipa": "Aston Villa",
+     "j": 18,
+     "v": 7,
+     "e": 7,
+     "d": 4,
      "gf": 33,
-     "ga": 30,
-     "sg": 3,
-     "pts": 26
+     "ga": 28,
+     "sg": 5,
+     "pts": 28
     },
     {
      "pos": 9,
@@ -316,18 +298,6 @@
     },
     {
      "pos": 19,
-     "equipa": "Ipswich Town",
-     "j": 17,
-     "v": 3,
-     "e": 4,
-     "d": 10,
-     "gf": 18,
-     "ga": 35,
-     "sg": -17,
-     "pts": 13
-    },
-    {
-     "pos": 20,
      "equipa": "Crystal Palace",
      "j": 18,
      "v": 3,
@@ -336,6 +306,18 @@
      "gf": 23,
      "ga": 41,
      "sg": -18,
+     "pts": 13
+    },
+    {
+     "pos": 20,
+     "equipa": "Ipswich Town",
+     "j": 18,
+     "v": 3,
+     "e": 4,
+     "d": 11,
+     "gf": 18,
+     "ga": 39,
+     "sg": -21,
      "pts": 13
     }
    ],
@@ -2258,31 +2240,13 @@
    "nome": "Liga Portugal",
    "jogos": [
     {
-     "casa": "Casa Pia",
-     "fora": "FC Famalicao",
-     "golos_casa": 2,
-     "golos_fora": 2,
-     "estado": "post",
-     "inicio_iso": "2026-12-29T18:45Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Benfica",
-     "fora": "Sporting CP",
-     "golos_casa": 3,
-     "golos_fora": 1,
-     "estado": "post",
-     "inicio_iso": "2026-12-29T20:45Z",
-     "detalhe": "FT"
-    },
-    {
      "casa": "Estoril",
      "fora": "Alverca",
      "golos_casa": 1,
      "golos_fora": 1,
-     "estado": "in",
+     "estado": "post",
      "inicio_iso": "2026-12-30T20:15Z",
-     "detalhe": "86'"
+     "detalhe": "FT"
     }
    ],
    "tabela": [
@@ -2385,14 +2349,14 @@
     {
      "pos": 9,
      "equipa": "Alverca",
-     "j": 15,
+     "j": 16,
      "v": 5,
-     "e": 3,
+     "e": 4,
      "d": 7,
-     "gf": 21,
-     "ga": 21,
+     "gf": 22,
+     "ga": 22,
      "sg": 0,
-     "pts": 18
+     "pts": 19
     },
     {
      "pos": 10,
@@ -2493,14 +2457,14 @@
     {
      "pos": 18,
      "equipa": "Estoril",
-     "j": 14,
+     "j": 15,
      "v": 1,
-     "e": 3,
+     "e": 4,
      "d": 10,
-     "gf": 9,
-     "ga": 26,
+     "gf": 10,
+     "ga": 27,
      "sg": -17,
-     "pts": 6
+     "pts": 7
     }
    ],
    "tabela_grupos": null,
@@ -7889,130 +7853,49 @@
   ],
   "jogos": [
    {
-    "casa": "Atlanta Hawks",
-    "fora": "Chicago Bulls",
-    "golos_casa": 112,
-    "golos_fora": 111,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T00:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Charlotte Hornets",
-    "fora": "Orlando Magic",
-    "golos_casa": 102,
-    "golos_fora": 79,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T00:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Indiana Pacers",
-    "fora": "LA Clippers",
-    "golos_casa": 120,
-    "golos_fora": 118,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T00:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Dallas Mavericks",
-    "fora": "Miami Heat",
-    "golos_casa": 115,
-    "golos_fora": 99,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T01:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Memphis Grizzlies",
-    "fora": "San Antonio Spurs",
-    "golos_casa": 104,
-    "golos_fora": 123,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T01:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Oklahoma City Thunder",
-    "fora": "Milwaukee Bucks",
-    "golos_casa": 116,
-    "golos_fora": 104,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T01:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Portland Trail Blazers",
-    "fora": "Brooklyn Nets",
-    "golos_casa": 132,
-    "golos_fora": 118,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T03:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Sacramento Kings",
-    "fora": "Philadelphia 76ers",
-    "golos_casa": 85,
-    "golos_fora": 128,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T03:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Los Angeles Lakers",
-    "fora": "Houston Rockets",
-    "golos_casa": 131,
-    "golos_fora": 113,
-    "estado": "post",
-    "inicio_iso": "2026-12-30T03:30Z",
-    "detalhe": "Final"
-   },
-   {
     "casa": "Detroit Pistons",
     "fora": "New Orleans Pelicans",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 113,
+    "golos_fora": 91,
+    "estado": "in",
     "inicio_iso": "2026-12-31T00:00Z",
-    "detalhe": "12/30 - 7:00 PM EST"
+    "detalhe": "1:08 - 4th"
    },
    {
     "casa": "Toronto Raptors",
     "fora": "Washington Wizards",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 88,
+    "golos_fora": 74,
+    "estado": "in",
     "inicio_iso": "2026-12-31T00:30Z",
-    "detalhe": "12/30 - 7:30 PM EST"
+    "detalhe": "End of 3rd"
    },
    {
     "casa": "Chicago Bulls",
     "fora": "Boston Celtics",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 70,
+    "golos_fora": 69,
+    "estado": "in",
     "inicio_iso": "2026-12-31T01:00Z",
-    "detalhe": "12/30 - 8:00 PM EST"
+    "detalhe": "6:32 - 3rd"
    },
    {
     "casa": "Phoenix Suns",
     "fora": "Philadelphia 76ers",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 22,
+    "golos_fora": 25,
+    "estado": "in",
     "inicio_iso": "2026-12-31T02:00Z",
-    "detalhe": "12/30 - 9:00 PM EST"
+    "detalhe": "2:06 - 1st"
    },
    {
     "casa": "Utah Jazz",
     "fora": "New York Knicks",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 21,
+    "golos_fora": 31,
+    "estado": "in",
     "inicio_iso": "2026-12-31T02:00Z",
-    "detalhe": "12/30 - 9:00 PM EST"
+    "detalhe": "4:00 - 1st"
    },
    {
     "casa": "Golden State Warriors",
@@ -8103,6 +7986,60 @@
     "estado": "pre",
     "inicio_iso": "2027-01-01T02:00Z",
     "detalhe": "12/31 - 9:00 PM EST"
+   },
+   {
+    "casa": "Washington Wizards",
+    "fora": "San Antonio Spurs",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-01T22:00Z",
+    "detalhe": "1/1 - 5:00 PM EST"
+   },
+   {
+    "casa": "Detroit Pistons",
+    "fora": "Orlando Magic",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-02T00:30Z",
+    "detalhe": "1/1 - 7:30 PM EST"
+   },
+   {
+    "casa": "Toronto Raptors",
+    "fora": "LA Clippers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-02T00:30Z",
+    "detalhe": "1/1 - 7:30 PM EST"
+   },
+   {
+    "casa": "Milwaukee Bucks",
+    "fora": "Philadelphia 76ers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-02T01:00Z",
+    "detalhe": "1/1 - 8:00 PM EST"
+   },
+   {
+    "casa": "Houston Rockets",
+    "fora": "Dallas Mavericks",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-02T01:30Z",
+    "detalhe": "1/1 - 8:30 PM EST"
+   },
+   {
+    "casa": "Utah Jazz",
+    "fora": "Boston Celtics",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-02T02:30Z",
+    "detalhe": "1/1 - 9:30 PM EST"
    }
   ]
  },
