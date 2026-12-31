@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T02:32:45+00:00",
+ "atualizado_em": "2026-12-31T10:39:28+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -330,6 +330,12 @@
      "jogos": 18
     },
     {
+     "jogador": "Harvey Barnes",
+     "equipa": "Newcastle United",
+     "valor": 10,
+     "jogos": 18
+    },
+    {
      "jogador": "Dominic Calvert-Lewin",
      "equipa": "Leeds United",
      "valor": 10,
@@ -339,11 +345,17 @@
      "jogador": "Nicolas Jackson",
      "equipa": "Aston Villa",
      "valor": 10,
-     "jogos": 16
+     "jogos": 17
     },
     {
-     "jogador": "Harvey Barnes",
-     "equipa": "Newcastle United",
+     "jogador": "João Pedro",
+     "equipa": "Chelsea",
+     "valor": 9,
+     "jogos": 9
+    },
+    {
+     "jogador": "Bruno Fernandes",
+     "equipa": "Manchester United",
      "valor": 8,
      "jogos": 17
     },
@@ -351,13 +363,13 @@
      "jogador": "Alysson",
      "equipa": "Aston Villa",
      "valor": 8,
-     "jogos": 15
+     "jogos": 16
     },
     {
-     "jogador": "João Pedro",
+     "jogador": "Morgan Rogers",
      "equipa": "Chelsea",
-     "valor": 8,
-     "jogos": 8
+     "valor": 7,
+     "jogos": 18
     },
     {
      "jogador": "Thierno Barry",
@@ -369,27 +381,21 @@
      "jogador": "Kai Havertz",
      "equipa": "Arsenal",
      "valor": 7,
-     "jogos": 17
-    },
-    {
-     "jogador": "Bruno Fernandes",
-     "equipa": "Manchester United",
-     "valor": 7,
-     "jogos": 16
-    },
-    {
-     "jogador": "Alexander Isak",
-     "equipa": "Liverpool",
-     "valor": 7,
-     "jogos": 16
+     "jogos": 18
     }
    ],
    "assistencias": [
     {
+     "jogador": "Florian Wirtz",
+     "equipa": "Liverpool",
+     "valor": 8,
+     "jogos": 18
+    },
+    {
      "jogador": "Johan Manzambi",
      "equipa": "Aston Villa",
      "valor": 8,
-     "jogos": 14
+     "jogos": 15
     },
     {
      "jogador": "Maxim De Cuyper",
@@ -398,8 +404,8 @@
      "jogos": 18
     },
     {
-     "jogador": "Florian Wirtz",
-     "equipa": "Liverpool",
+     "jogador": "Declan Rice",
+     "equipa": "Arsenal",
      "valor": 6,
      "jogos": 17
     },
@@ -410,14 +416,14 @@
      "jogos": 17
     },
     {
-     "jogador": "Declan Rice",
-     "equipa": "Arsenal",
-     "valor": 6,
-     "jogos": 16
-    },
-    {
      "jogador": "Pascal Gross",
      "equipa": "Brighton & Hove Albion",
+     "valor": 5,
+     "jogos": 18
+    },
+    {
+     "jogador": "John McGinn",
+     "equipa": "Aston Villa",
      "valor": 5,
      "jogos": 18
     },
@@ -425,25 +431,19 @@
      "jogador": "Evanilson",
      "equipa": "AFC Bournemouth",
      "valor": 5,
-     "jogos": 17
-    },
-    {
-     "jogador": "John McGinn",
-     "equipa": "Aston Villa",
-     "valor": 5,
-     "jogos": 17
+     "jogos": 18
     },
     {
      "jogador": "Pedro Neto",
      "equipa": "Chelsea",
      "valor": 5,
-     "jogos": 17
+     "jogos": 18
     },
     {
      "jogador": "Bruno Fernandes",
      "equipa": "Manchester United",
      "valor": 5,
-     "jogos": 16
+     "jogos": 17
     }
    ]
   },
@@ -2544,16 +2544,16 @@
      "jogos": 16
     },
     {
+     "jogador": "Chiquinho",
+     "equipa": "Alverca",
+     "valor": 7,
+     "jogos": 13
+    },
+    {
      "jogador": "Näis Djouahra",
      "equipa": "Arouca",
      "valor": 6,
      "jogos": 16
-    },
-    {
-     "jogador": "Chiquinho",
-     "equipa": "Alverca",
-     "valor": 6,
-     "jogos": 12
     },
     {
      "jogador": "Vangelis Pavlidis",
@@ -7666,14 +7666,14 @@
      {
       "pos": 1,
       "equipa": "Boston Celtics",
-      "v": 24,
+      "v": 25,
       "d": 8
      },
      {
       "pos": 2,
       "equipa": "Philadelphia 76ers",
       "v": 22,
-      "d": 11
+      "d": 12
      },
      {
       "pos": 3,
@@ -7683,13 +7683,13 @@
      },
      {
       "pos": 4,
-      "equipa": "Atlanta Hawks",
-      "v": 19,
+      "equipa": "Detroit Pistons",
+      "v": 20,
       "d": 13
      },
      {
       "pos": 5,
-      "equipa": "Detroit Pistons",
+      "equipa": "Atlanta Hawks",
       "v": 19,
       "d": 13
      },
@@ -7702,7 +7702,7 @@
      {
       "pos": 7,
       "equipa": "New York Knicks",
-      "v": 16,
+      "v": 17,
       "d": 16
      },
      {
@@ -7726,14 +7726,14 @@
      {
       "pos": 11,
       "equipa": "Toronto Raptors",
-      "v": 13,
+      "v": 14,
       "d": 19
      },
      {
       "pos": 12,
       "equipa": "Chicago Bulls",
       "v": 13,
-      "d": 19
+      "d": 20
      },
      {
       "pos": 13,
@@ -7745,7 +7745,7 @@
       "pos": 14,
       "equipa": "Washington Wizards",
       "v": 12,
-      "d": 21
+      "d": 22
      },
      {
       "pos": 15,
@@ -7774,7 +7774,7 @@
       "pos": 3,
       "equipa": "Houston Rockets",
       "v": 22,
-      "d": 10
+      "d": 11
      },
      {
       "pos": 4,
@@ -7815,26 +7815,26 @@
      {
       "pos": 10,
       "equipa": "Phoenix Suns",
-      "v": 16,
+      "v": 17,
       "d": 16
      },
      {
       "pos": 11,
       "equipa": "Golden State Warriors",
-      "v": 16,
+      "v": 17,
       "d": 17
      },
      {
       "pos": 12,
       "equipa": "Utah Jazz",
       "v": 9,
-      "d": 24
+      "d": 25
      },
      {
       "pos": 13,
       "equipa": "New Orleans Pelicans",
       "v": 8,
-      "d": 26
+      "d": 27
      },
      {
       "pos": 14,
@@ -7855,56 +7855,56 @@
    {
     "casa": "Detroit Pistons",
     "fora": "New Orleans Pelicans",
-    "golos_casa": 113,
-    "golos_fora": 91,
-    "estado": "in",
+    "golos_casa": 115,
+    "golos_fora": 97,
+    "estado": "post",
     "inicio_iso": "2026-12-31T00:00Z",
-    "detalhe": "1:08 - 4th"
+    "detalhe": "Final"
    },
    {
     "casa": "Toronto Raptors",
     "fora": "Washington Wizards",
-    "golos_casa": 88,
-    "golos_fora": 74,
-    "estado": "in",
+    "golos_casa": 113,
+    "golos_fora": 100,
+    "estado": "post",
     "inicio_iso": "2026-12-31T00:30Z",
-    "detalhe": "End of 3rd"
+    "detalhe": "Final"
    },
    {
     "casa": "Chicago Bulls",
     "fora": "Boston Celtics",
-    "golos_casa": 70,
-    "golos_fora": 69,
-    "estado": "in",
+    "golos_casa": 100,
+    "golos_fora": 115,
+    "estado": "post",
     "inicio_iso": "2026-12-31T01:00Z",
-    "detalhe": "6:32 - 3rd"
+    "detalhe": "Final"
    },
    {
     "casa": "Phoenix Suns",
     "fora": "Philadelphia 76ers",
-    "golos_casa": 22,
-    "golos_fora": 25,
-    "estado": "in",
+    "golos_casa": 123,
+    "golos_fora": 117,
+    "estado": "post",
     "inicio_iso": "2026-12-31T02:00Z",
-    "detalhe": "2:06 - 1st"
+    "detalhe": "Final"
    },
    {
     "casa": "Utah Jazz",
     "fora": "New York Knicks",
-    "golos_casa": 21,
-    "golos_fora": 31,
-    "estado": "in",
+    "golos_casa": 111,
+    "golos_fora": 115,
+    "estado": "post",
     "inicio_iso": "2026-12-31T02:00Z",
-    "detalhe": "4:00 - 1st"
+    "detalhe": "Final"
    },
    {
     "casa": "Golden State Warriors",
     "fora": "Houston Rockets",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 106,
+    "golos_fora": 105,
+    "estado": "post",
     "inicio_iso": "2026-12-31T03:00Z",
-    "detalhe": "12/30 - 10:00 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Charlotte Hornets",
