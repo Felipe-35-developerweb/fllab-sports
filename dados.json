@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T10:39:28+00:00",
+ "atualizado_em": "2026-12-31T18:38:32+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -6139,11 +6139,11 @@
     {
      "casa": "Felgueiras 1932",
      "fora": "Estrela",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 2,
+     "golos_fora": 0,
+     "estado": "post",
      "inicio_iso": "2026-12-31T11:00Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     }
    ],
    "tabela": null,
@@ -6406,7 +6406,7 @@
      "jogos": 3
     },
     {
-     "jogador": "Joao Victor",
+     "jogador": "João Mário",
      "equipa": "Fiorentina",
      "valor": 1,
      "jogos": 3
@@ -7909,11 +7909,11 @@
    {
     "casa": "Charlotte Hornets",
     "fora": "San Antonio Spurs",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 29,
+    "golos_fora": 24,
+    "estado": "in",
     "inicio_iso": "2026-12-31T18:00Z",
-    "detalhe": "12/31 - 1:00 PM EST"
+    "detalhe": "End of 1st"
    },
    {
     "casa": "Atlanta Hawks",
