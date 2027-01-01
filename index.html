@@ -623,6 +623,7 @@ html.js-rv .rv{opacity:1!important;transform:none!important;transition:none!impo
 <aside class="rail" aria-label="Últimas">
 <h2>Últimas</h2>
 <ul class="ult-lista">
+<li><a href="#artigo/nova-elite-seis-clubes"><time>01/01</time><span><span class="t">A nova elite: seis clubes que estão mudando o futebol europeu</span><span class="s">Clubes surpresa</span></span></a></li>
 <li><a href="#artigo/mbappe-globe-soccer"><time>28/12</time><span><span class="t">Mbappé é o melhor do mundo — e CR7 entregou-lhe o troféu</span><span class="s">Globe Soccer Awards 2026</span></span></a></li>
 <li><a href="#artigo/arsenal-premier"><time>28/12</time><span><span class="t">Arsenal segura a liderança, City não descola</span><span class="s">Premier League</span></span></a></li>
 <li><a href="#artigo/nba-natal-wembanyama"><time>25/12</time><span><span class="t">Wembanyama faz 41 e cala o Garden no Natal da NBA</span><span class="s">NBA</span></span></a></li>
@@ -653,6 +654,19 @@ html.js-rv .rv{opacity:1!important;transform:none!important;transition:none!impo
 <li><a href="#artigo/cr7-selecao"><span class="t">CR7 deixa a seleção: o legado do maior da história de Portugal</span><small>Seleções · Portugal</small></a></li>
 <li><button type="button" data-go="Hoje"><span class="t">PSG campeão mundial: 2–0 ao Mamelodi Sundowns na final</span><small>Copa Intercontinental · 16/12</small></button></li>
 </ul>
+</div>
+</div>
+
+<div class="bloco surpresa">
+<div class="bloco-h"><span class="tag">Futebol · Clubes surpresa</span><h2>A nova elite</h2><a class="vertudo" href="#artigo/nova-elite-seis-clubes" style="text-decoration:none">Ler o artigo →</a></div>
+<p class="hint" style="margin:0 0 12px">Seis projetos a desafiar a ordem antiga. Posição e pontos pelo coletor, de hora a hora — toque num cartão para abrir a liga.</p>
+<div class="leaders" id="clubesSurpresa">
+<button class="lcard" type="button" data-go="Serie A"><small>Serie A · manual 1/1</small><div class="who">Como</div><span class="pts">5.º · 33 pontos</span> <span class="sub2">· 16 jogos</span></button>
+<button class="lcard" type="button" data-go="Bundesliga"><small>Bundesliga · manual 1/1</small><div class="who">Elversberg</div><span class="pts">7.º · 20 pontos</span> <span class="sub2">· 14 jogos</span></button>
+<button class="lcard" type="button" data-go="Premier League"><small>Premier League · manual 1/1</small><div class="who">Hull City</div><span class="pts">11.º · 25 pontos</span> <span class="sub2">· 18 jogos</span></button>
+<button class="lcard" type="button" data-go="Serie A"><small>Serie A · manual 1/1</small><div class="who">Frosinone</div><span class="pts">7.º · 27 pontos</span> <span class="sub2">· 16 jogos</span></button>
+<button class="lcard" type="button" data-go="Ligue 1"><small>Ligue 1 · manual 1/1</small><div class="who">Paris FC</div><span class="pts">3.º · 24 pontos</span> <span class="sub2">· 14 jogos</span></button>
+<button class="lcard" type="button" data-go="Premier League"><small>Premier League · manual 1/1</small><div class="who">Aston Villa</div><span class="pts">8.º · 28 pontos</span> <span class="sub2">· 18 jogos</span></button>
 </div>
 </div>
 
@@ -749,7 +763,7 @@ html.js-rv .rv{opacity:1!important;transform:none!important;transition:none!impo
 <li aria-label="24 recolhas do coletor por dia, de hora a hora"><span aria-hidden="true"><span class="num" data-v="24">24</span><span class="lab">recolhas do coletor por dia</span></span></li>
 <li aria-label="37 abas de navegação no site"><span aria-hidden="true"><span class="num" data-v="37">37</span><span class="lab">abas de navegação no site</span></span></li>
 <li aria-label="23 competições com artilharia e assistências automáticas"><span aria-hidden="true"><span class="num" data-v="23">23</span><span class="lab">competições com artilharia e assistências</span></span></li>
-<li aria-label="15 artigos completos publicados no Blog"><span aria-hidden="true"><span class="num" data-v="15">15</span><span class="lab">artigos completos no Blog</span></span></li>
+<li aria-label="16 artigos completos publicados no Blog"><span aria-hidden="true"><span class="num" data-v="16">16</span><span class="lab">artigos completos no Blog</span></span></li>
 <li aria-label="10 episódios do podcast Noite de Champions"><span aria-hidden="true"><span class="num" data-v="10">10</span><span class="lab">episódios do podcast Noite de Champions</span></span></li>
 </ul>
 <p class="sobre-nota">Números conferidos no próprio site a 1/1/2027: competições e recolhas do coletor, abas da navegação, artigos publicados e episódios na aba Podcast.</p>
@@ -1359,6 +1373,19 @@ C.push({n:"Hoje",g:"hoje",h:hojeH},{n:"Prémios",g:"blog",h:premiosH});
 function empty(x){return '<div class="empty"><strong>'+x.n+'</strong>'+(x.e||'Tabela, jogos e resultados chegam aqui quando o script de coleta estiver ligado a esta competição.')+'</div>'}
 /* ===== Artigos internos + carrossel da capa (hash routing #artigo/slug) ===== */
 var ARTIGOS=[
+{slug:"nova-elite-seis-clubes",seccao:"Clubes",data:"01/01/2027",kick:"Clubes surpresa · Europa",
+ titulo:"A nova elite: seis clubes que estão mudando o futebol europeu",
+ sub:"Como, Elversberg, Hull City, Frosinone, Paris FC e Aston Villa — dono, fórmula do sucesso e o risco de cada projeto.",
+ img:"img/parc-des-princes.jpg",alt:"Parc des Princes à noite, em Paris, em frente ao Stade Jean-Bouin do Paris FC",cred:"Parc des Princes à noite, 2021 — o Jean-Bouin do Paris FC fica em frente · Foto: Zakarie Faibis · CC BY-SA 4.0",
+ corpo:["Seis clubes, quatro ligas e um padrão: dinheiro novo, método e paciência a desafiar a ordem antiga. A pauta veio do vídeo “Esses times estão MUDANDO o Futebol Europeu”, do canal Futebol Fora do Comum (20/12/2026), que citamos como inspiração — os factos abaixo foram confirmados por nós em fontes independentes e as posições vêm do coletor do site, a 1/1/2027.",
+ "<b>Como 1907 — o lago e o cheque.</b> Dono: família Hartono, do grupo indonésio Djarum, desde 2019, quando o clube estava na 4.ª divisão. Fórmula: recrutamento por dados e Cesc Fàbregas, que chegou como jogador em 2022 e hoje treina a equipa; subida à Serie A em 2024, 4.º lugar e estreia na Champions, onde soma 13 pontos em 6 jogos, com 4–1 ao Manchester United e 9–1 em Lens. Na Serie A é 5.º, com 33 pontos. Risco: a conta — prejuízo de €105 milhões em 2024-25, com receita de €55,4 milhões (Calcio e Finanza). O projeto vive do dono até a receita acompanhar.",
+ "<b>Elversberg — a vila na Bundesliga.</b> Dono: família Holzer, da farmacêutica Ursapharm, apoio de décadas sem se chamar investidor. Fórmula: continuidade, empréstimos certeiros e futebol de ataque — 64 golos na subida. Perdeu o play-off com o Heidenheim nos descontos em 2025, perdeu treinador e artilheiro, e subiu direto um ano depois, estreando-se com 3–2 ao Leverkusen. É 7.º na Bundesliga, com 20 pontos. Risco: escala — município de cerca de 13 mil habitantes e estádio de 10 mil lugares em obras; cada época na elite é uma final.",
+ "<b>Hull City — o produtor de TV.</b> Dono: Acun Ilıcalı, produtor de televisão turco, desde janeiro de 2022. Fórmula: ambição com travão forçado — escapou à descida à 3.ª divisão por saldo de golos em 2025, sofreu restrições de contratação e mesmo assim subiu em Wembley, 1–0 ao Middlesbrough com golo de McBurnie nos descontos, fim de 9 anos fora da Premier League. Estreou-se a vencer o Manchester United por 2–0 e é 11.º, com 25 pontos. Risco: a fatura do regresso e a dependência de um dono só.",
+ "<b>Frosinone — o fundo americano.</b> Dono: Clara Vista Investment Partners comprou 80% em julho de 2026, investimento total reportado de €41,5 milhões, com Maurizio Stirpe a manter 20% e a presidência por dois anos. Fórmula: subir primeiro, vender depois — 5–0 ao Mantova garantiu a quarta subida à elite e o fundo entrou com liquidez para a Serie A. É 7.º, com 27 pontos em 16 jornadas, empatado com a Juventus. Risco: histórico de sobe-e-desce (2015, 2018, 2023) e um dono que também está no Ipswich Town — a independência prometida vai ser testada.",
+ "<b>Paris FC — o luxo do outro lado da rua.</b> Dono: família Arnault (LVMH), 52,4% via Agache Sport desde novembro de 2024, com a Red Bull sócia minoritária (10,6%) a trazer o método. Fórmula: capital, academia e paciência — regresso à Ligue 1 após 46 anos, casa nova no Stade Jean-Bouin, em frente ao Parc des Princes, e Otávio contratado ao FC Porto. Bateu o PSG por 1–0 na Coupe de France em janeiro de 2026 e é 3.º na Ligue 1, com 24 pontos. Risco: viver à sombra do vizinho mais rico e transformar orçamento de elite em hábito de elite.",
+ "<b>Aston Villa — o gigante acordado.</b> Donos: Nassef Sawiris e Wes Edens desde 2018, quando o clube estava na 2.ª divisão e em crise. Fórmula: treinador certo e tempo — Unai Emery desde 2022, Champions em 2024 com 1–0 ao Bayern 42 anos depois da final europeia de 1982, quartas de final, Liga Europa conquistada em 2026 (3–0 ao Freiburg) e Emery renovado até 2031. É 8.º na Premier League, com 28 pontos, e segue na Champions. Risco: as regras financeiras — a UEFA já multou o clube e impôs limites ao custo do plantel.",
+ "Qual destes seis continua no topo daqui a 10 anos? É a pergunta que fecha o vídeo e que levamos para o Noite de Champions: o dinheiro do Como, o método do Paris FC, a vila do Elversberg ou a estrutura do Villa? A posição de cada um, atualizada pelo coletor, está no bloco Clubes surpresa da capa."],
+ fontes:[["Futebol Fora do Comum, 20/12/2026 (inspiração)","https://youtu.be/ECXhm46zJ5o"],["Calcio e Finanza via The Football Ledger (contas do Como)","https://thefootballledger.co/posts/l3-como-1907"],["Bundesliga.com, 17/05/2026 (subida do Elversberg)","https://www.bundesliga.com/en/bundesliga/news/welcome-elversberg-promotion-first-time-second-tier-top-flight-37231"],["talkSPORT (final de Wembley do Hull)","https://talksport.com/football/4279453/hull-premier-league-return-oli-mcburnie-winner-middlesbrough/"],["TWTD, 01/07/2026 (Clara Vista/Frosinone)","http://www.twtd.co.uk/ipswich-town-news/52292/"],["Boardroom (Arnault/Paris FC)","https://www.instagram.com/p/Dfk5NVAF3gY/"],["Billionaires.Africa, 11/12/2026 (Emery até 2031)","https://www.billionaires.africa/2026/12/11/egyptian-billionaire-nassef-sawiriss-aston-villa-keeps-manager-unai-emery-until-2031/"]],rel:["lazio-lider-supercoppa","arsenal-premier"]},
 {slug:"cr7-1000-golos",seccao:"Liga Saudita",data:"01/01/2027",kick:"Liga Saudita · CR7",
  titulo:"992 golos: faltam 8 para Cristiano Ronaldo chegar aos 1.000",
  sub:"A contagem Liga Saudita/Reuters, clube a clube, e porque Opta e Lusa contam diferente.",
@@ -1713,6 +1740,12 @@ if(cards.length){
  $("#leaders").innerHTML=cards.join("");
  $$("#leaders [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})});
 }
+/* Clubes surpresa: posição atual dos seis pelo coletor */
+var SURP=[["ita.1","Serie A","Como"],["ger.1","Bundesliga","SV Elversberg"],["eng.1","Premier League","Hull City"],["ita.1","Serie A","Frosinone"],["fra.1","Ligue 1","Paris FC"],["eng.1","Premier League","Aston Villa"]];
+var scards=SURP.map(function(o){var c=porSlug[o[0]];if(!c||!c.tabela)return null;var r=c.tabela.find(function(x){return x.equipa===o[2]});if(!r)return null;
+ return '<button class="lcard" type="button" data-go="'+o[1]+'"><small>'+o[1]+' · automático · '+quando+'</small><div class="who">'+crest(r.equipa)+esc(curto(r.equipa))+'</div><span class="pts">'+esc(r.pos)+'.º · '+esc(r.pts)+' pontos</span> <span class="sub2">· '+esc(r.j)+' jogos · '+esc(r.v)+'V '+esc(r.e)+'E '+esc(r.d)+'D</span></button>'});
+if(scards.every(Boolean)&&$("#clubesSurpresa")){$("#clubesSurpresa").innerHTML=scards.join("");
+ $$("#clubesSurpresa [data-go]").forEach(function(b){b.addEventListener("click",function(){goTo(b.dataset.go)})})}
 }).catch(function(){/* fallback: conteúdo manual já está na página */});
 })();
 function abrirArtigo(slug){
