@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T08:07:06+00:00",
+ "atualizado_em": "2027-01-01T17:17:18+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -7304,130 +7304,8 @@
    ],
    "tabela": null,
    "tabela_grupos": null,
-   "artilharia": [
-    {
-     "jogador": "Vinícius Júnior",
-     "equipa": "Brazil",
-     "valor": 7,
-     "jogos": 9
-    },
-    {
-     "jogador": "Nico Paz",
-     "equipa": "Argentina",
-     "valor": 6,
-     "jogos": 8
-    },
-    {
-     "jogador": "Son Heung-Min",
-     "equipa": "South Korea",
-     "valor": 5,
-     "jogos": 10
-    },
-    {
-     "jogador": "Jairo Vélez",
-     "equipa": "Peru",
-     "valor": 5,
-     "jogos": 8
-    },
-    {
-     "jogador": "Alexey Miranchuk",
-     "equipa": "Russia",
-     "valor": 5,
-     "jogos": 8
-    },
-    {
-     "jogador": "Julián Álvarez",
-     "equipa": "Argentina",
-     "valor": 5,
-     "jogos": 7
-    },
-    {
-     "jogador": "Lechii Sadulaev",
-     "equipa": "Russia",
-     "valor": 4,
-     "jogos": 9
-    },
-    {
-     "jogador": "Nestory Irankunda",
-     "equipa": "Australia",
-     "valor": 4,
-     "jogos": 8
-    },
-    {
-     "jogador": "Maxi Araújo",
-     "equipa": "Uruguay",
-     "valor": 4,
-     "jogos": 6
-    },
-    {
-     "jogador": "Mehdi Taremi",
-     "equipa": "Iran",
-     "valor": 4,
-     "jogos": 6
-    }
-   ],
-   "assistencias": [
-    {
-     "jogador": "Connor Metcalfe",
-     "equipa": "Australia",
-     "valor": 3,
-     "jogos": 8
-    },
-    {
-     "jogador": "Endrick",
-     "equipa": "Brazil",
-     "valor": 3,
-     "jogos": 8
-    },
-    {
-     "jogador": "Bruno Guimarães",
-     "equipa": "Brazil",
-     "valor": 3,
-     "jogos": 7
-    },
-    {
-     "jogador": "Diego Gómez",
-     "equipa": "Paraguay",
-     "valor": 3,
-     "jogos": 7
-    },
-    {
-     "jogador": "Lautaro Martínez",
-     "equipa": "Argentina",
-     "valor": 3,
-     "jogos": 5
-    },
-    {
-     "jogador": "Estêvão",
-     "equipa": "Brazil",
-     "valor": 3,
-     "jogos": 5
-    },
-    {
-     "jogador": "Gianluca Prestianni",
-     "equipa": "Argentina",
-     "valor": 3,
-     "jogos": 4
-    },
-    {
-     "jogador": "Achraf Hakimi",
-     "equipa": "Morocco",
-     "valor": 3,
-     "jogos": 3
-    },
-    {
-     "jogador": "Marko Jankovic",
-     "equipa": "Montenegro",
-     "valor": 3,
-     "jogos": 3
-    },
-    {
-     "jogador": "Nikola Iliev",
-     "equipa": "Bulgaria",
-     "valor": 3,
-     "jogos": 3
-    }
-   ]
+   "artilharia": null,
+   "assistencias": null
   }
  ],
  "erros": [],
