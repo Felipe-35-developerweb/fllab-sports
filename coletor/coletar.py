@@ -46,6 +46,7 @@ COMPETICOES = [
     ("fra.1", "Ligue 1"),
     ("ned.1", "Eredivisie"),
     ("por.1", "Liga Portugal"),
+    ("ksa.1", "Liga Saudita"),  # testado 1/1/2027: scoreboard/standings/statistics 200
     ("bra.1", "Brasileirão"),
     ("uefa.champions", "Champions League"),
     ("uefa.europa", "Europa League"),

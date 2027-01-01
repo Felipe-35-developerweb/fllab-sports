@@ -66,9 +66,9 @@ A partir daí corre sozinho de hora a hora.
 - Novo endpoint `statistics`: `artilharia` e `assistencias` (top 10: jogador, equipa, valor, jogos) nas 11 ligas/competições europeias + Brasileirão. Falha parcial devolve null sem deitar o resto.
 
 ## Atualização 29/12/2026 (noite) — auditoria e preenchimento
-- `statistics` testado nas 23 competições: todas respondem 200 com líderes reais. Artilharia/assistências automáticas sobem de 11 para 22 competições (entram Libertadores, Sul-Americana, Intercontinental, FA Cup, Carabao, Copa del Rey, Coppa Italia, DFB-Pokal, Coupe de France, Liga das Nações e Data FIFA/amistosos). Exceção: Taça de Portugal — cobertura ESPN parcial (só Benfica–Tondela dos oitavos), por isso fica em `SEM_STATS` e a artilharia entra manual/datada (FotMob) no index.
+- `statistics` testado nas 24 competições: todas respondem 200 com líderes reais. Artilharia/assistências automáticas sobem de 11 para 22 competições (entram Libertadores, Sul-Americana, Intercontinental, FA Cup, Carabao, Copa del Rey, Coppa Italia, DFB-Pokal, Coupe de France, Liga das Nações e Data FIFA/amistosos). Exceção: Taça de Portugal — cobertura ESPN parcial (só Benfica–Tondela dos oitavos), por isso fica em `SEM_STATS` e a artilharia entra manual/datada (FotMob) no index.
 - Líderes com valor 0 são filtrados (copas curtas tinham cauda de zeros no top 10).
 - Novas competições no coletor: `uefa.nations` (Liga das Nações) e `fifa.friendly` (Data FIFA), ambas com statistics e jogos.
 - Tabelas por grupos: novo campo `tabela_grupos` (Libertadores 8 grupos, Sul-Americana 8, Liga das Nações 14).
 - NBA: novo bloco `nba` (classificação por conferência ordenada por playoffSeed + jogos ontem–amanhã). F1: novo bloco `f1` (pilotos 25 + construtores 11, rank/pontos). Falha de NBA/F1 vai para `erros` sem deitar o futebol abaixo.
-- Teste local 29/12 20:10 Lisboa: 23 competições, 16 jogos, 0 erros; NBA Celtics 24-8 / Spurs 28-6 no topo; F1 Antonelli 442, Mercedes 736.
+- Teste local 29/12 20:10 Lisboa: 24 competições, 16 jogos, 0 erros; NBA Celtics 24-8 / Spurs 28-6 no topo; F1 Antonelli 442, Mercedes 736.
