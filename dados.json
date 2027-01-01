@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T00:21:27+00:00",
+ "atualizado_em": "2027-01-01T08:07:06+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -2729,370 +2729,248 @@
    "tabela": [
     {
      "pos": 1,
-     "equipa": "Flamengo",
-     "j": 38,
-     "v": 24,
-     "e": 10,
-     "d": 4,
-     "gf": 76,
-     "ga": 33,
-     "sg": 43,
-     "pts": 82
+     "equipa": "Athletico Paranaense",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 2,
-     "equipa": "Palmeiras",
-     "j": 38,
-     "v": 21,
-     "e": 12,
-     "d": 5,
-     "gf": 65,
-     "ga": 30,
-     "sg": 35,
-     "pts": 75
+     "equipa": "Atlético-MG",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 3,
-     "equipa": "Cruzeiro",
-     "j": 38,
-     "v": 22,
-     "e": 6,
-     "d": 10,
-     "gf": 63,
-     "ga": 52,
-     "sg": 11,
-     "pts": 72
+     "equipa": "Bahia",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 4,
-     "equipa": "Fluminense",
-     "j": 38,
-     "v": 18,
-     "e": 9,
-     "d": 11,
-     "gf": 58,
-     "ga": 45,
-     "sg": 13,
-     "pts": 63
+     "equipa": "Corinthians",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 5,
-     "equipa": "Bahia",
-     "j": 38,
-     "v": 16,
-     "e": 12,
-     "d": 10,
-     "gf": 54,
-     "ga": 48,
-     "sg": 6,
-     "pts": 60
+     "equipa": "Coritiba",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 6,
-     "equipa": "Athletico Paranaense",
-     "j": 38,
-     "v": 16,
-     "e": 10,
-     "d": 12,
-     "gf": 57,
-     "ga": 51,
-     "sg": 6,
-     "pts": 58
+     "equipa": "Cruzeiro",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 7,
-     "equipa": "Santos",
-     "j": 38,
-     "v": 15,
-     "e": 11,
-     "d": 12,
-     "gf": 58,
-     "ga": 53,
-     "sg": 5,
-     "pts": 56
+     "equipa": "Flamengo",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 8,
-     "equipa": "Red Bull Bragantino",
-     "j": 38,
-     "v": 15,
-     "e": 8,
-     "d": 15,
-     "gf": 48,
-     "ga": 43,
-     "sg": 5,
-     "pts": 53
+     "equipa": "Fluminense",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 9,
-     "equipa": "Vasco da Gama",
-     "j": 38,
-     "v": 15,
-     "e": 8,
-     "d": 15,
-     "gf": 52,
-     "ga": 52,
+     "equipa": "Fortaleza",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
      "sg": 0,
-     "pts": 53
+     "pts": 0
     },
     {
      "pos": 10,
-     "equipa": "Atlético-MG",
-     "j": 38,
-     "v": 14,
-     "e": 10,
-     "d": 14,
-     "gf": 46,
-     "ga": 45,
-     "sg": 1,
-     "pts": 52
+     "equipa": "Grêmio",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 11,
-     "equipa": "São Paulo",
-     "j": 38,
-     "v": 13,
-     "e": 10,
-     "d": 15,
-     "gf": 44,
-     "ga": 43,
-     "sg": 1,
-     "pts": 49
+     "equipa": "Juventude",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 12,
-     "equipa": "Corinthians",
-     "j": 38,
-     "v": 12,
-     "e": 11,
-     "d": 15,
-     "gf": 47,
-     "ga": 44,
-     "sg": 3,
-     "pts": 47
+     "equipa": "Mirassol",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 13,
-     "equipa": "Coritiba",
-     "j": 38,
-     "v": 12,
-     "e": 11,
-     "d": 15,
-     "gf": 44,
-     "ga": 55,
-     "sg": -11,
-     "pts": 47
+     "equipa": "Novorizontino",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 14,
-     "equipa": "Vitória",
-     "j": 38,
-     "v": 12,
-     "e": 8,
-     "d": 18,
-     "gf": 44,
-     "ga": 60,
-     "sg": -16,
-     "pts": 44
+     "equipa": "Palmeiras",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 15,
-     "equipa": "Mirassol",
-     "j": 38,
-     "v": 11,
-     "e": 11,
-     "d": 16,
-     "gf": 42,
-     "ga": 50,
-     "sg": -8,
-     "pts": 44
+     "equipa": "Red Bull Bragantino",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 16,
-     "equipa": "Grêmio",
-     "j": 38,
-     "v": 11,
-     "e": 11,
-     "d": 16,
-     "gf": 42,
-     "ga": 50,
-     "sg": -8,
-     "pts": 44
+     "equipa": "Santos",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 17,
-     "equipa": "Botafogo",
-     "j": 38,
-     "v": 11,
-     "e": 10,
-     "d": 17,
-     "gf": 48,
-     "ga": 64,
-     "sg": -16,
-     "pts": 43
+     "equipa": "São Paulo",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 18,
-     "equipa": "Internacional",
-     "j": 38,
-     "v": 10,
-     "e": 11,
-     "d": 17,
-     "gf": 44,
-     "ga": 52,
-     "sg": -8,
-     "pts": 41
+     "equipa": "Vasco da Gama",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 19,
-     "equipa": "Remo",
-     "j": 38,
-     "v": 7,
-     "e": 11,
-     "d": 20,
-     "gf": 42,
-     "ga": 67,
-     "sg": -25,
-     "pts": 32
+     "equipa": "Vila Nova",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     },
     {
      "pos": 20,
-     "equipa": "Chapecoense",
-     "j": 38,
-     "v": 5,
-     "e": 10,
-     "d": 23,
-     "gf": 37,
-     "ga": 74,
-     "sg": -37,
-     "pts": 25
+     "equipa": "Vitória",
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gf": 0,
+     "ga": 0,
+     "sg": 0,
+     "pts": 0
     }
    ],
    "tabela_grupos": null,
-   "artilharia": [
-    {
-     "jogador": "Pedro",
-     "equipa": "Flamengo",
-     "valor": 21,
-     "jogos": 38
-    },
-    {
-     "jogador": "Kevin Viveros",
-     "equipa": "Athletico Paranaense",
-     "valor": 21,
-     "jogos": 32
-    },
-    {
-     "jogador": "Kaio Jorge",
-     "equipa": "Cruzeiro",
-     "valor": 16,
-     "jogos": 30
-    },
-    {
-     "jogador": "Gabriel Barbosa",
-     "equipa": "Santos",
-     "valor": 16,
-     "jogos": 30
-    },
-    {
-     "jogador": "Samuel Lino",
-     "equipa": "Flamengo",
-     "valor": 14,
-     "jogos": 37
-    },
-    {
-     "jogador": "Renê",
-     "equipa": "Vitória",
-     "valor": 13,
-     "jogos": 30
-    },
-    {
-     "jogador": "Jonathan Calleri",
-     "equipa": "São Paulo",
-     "valor": 12,
-     "jogos": 31
-    },
-    {
-     "jogador": "Carlos Vinícius",
-     "equipa": "Grêmio",
-     "valor": 11,
-     "jogos": 36
-    },
-    {
-     "jogador": "Matheus Pereira",
-     "equipa": "Cruzeiro",
-     "valor": 11,
-     "jogos": 34
-    },
-    {
-     "jogador": "Luciano Juba",
-     "equipa": "Bahia",
-     "valor": 11,
-     "jogos": 34
-    }
-   ],
-   "assistencias": [
-    {
-     "jogador": "Josué Pesqueira",
-     "equipa": "Coritiba",
-     "valor": 12,
-     "jogos": 35
-    },
-    {
-     "jogador": "Andreas Pereira",
-     "equipa": "Palmeiras",
-     "valor": 10,
-     "jogos": 35
-    },
-    {
-     "jogador": "Samuel Lino",
-     "equipa": "Flamengo",
-     "valor": 9,
-     "jogos": 37
-    },
-    {
-     "jogador": "Jorge Carrascal",
-     "equipa": "Flamengo",
-     "valor": 9,
-     "jogos": 31
-    },
-    {
-     "jogador": "Rodrigo Garro",
-     "equipa": "Corinthians",
-     "valor": 8,
-     "jogos": 34
-    },
-    {
-     "jogador": "Giovanni Augusto",
-     "equipa": "Chapecoense",
-     "valor": 8,
-     "jogos": 28
-    },
-    {
-     "jogador": "Erick",
-     "equipa": "Vitória",
-     "valor": 7,
-     "jogos": 36
-    },
-    {
-     "jogador": "Matheus Pereira",
-     "equipa": "Cruzeiro",
-     "valor": 7,
-     "jogos": 34
-    },
-    {
-     "jogador": "José Manuel López",
-     "equipa": "Palmeiras",
-     "valor": 7,
-     "jogos": 33
-    },
-    {
-     "jogador": "João Cruz",
-     "equipa": "Athletico Paranaense",
-     "valor": 7,
-     "jogos": 31
-    }
-   ]
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "uefa.champions",
@@ -5217,130 +5095,8 @@
      ]
     }
    ],
-   "artilharia": [
-    {
-     "jogador": "Alex Arce",
-     "equipa": "Independiente Rivadavia",
-     "valor": 8,
-     "jogos": 5
-    },
-    {
-     "jogador": "Carlos González",
-     "equipa": "Independiente del Valle",
-     "valor": 6,
-     "jogos": 7
-    },
-    {
-     "jogador": "Bruno Henrique",
-     "equipa": "Flamengo",
-     "valor": 5,
-     "jogos": 10
-    },
-    {
-     "jogador": "Matheus Pereira",
-     "equipa": "Cruzeiro",
-     "valor": 4,
-     "jogos": 6
-    },
-    {
-     "jogador": "Lorenzo Melgarejo",
-     "equipa": "Libertad",
-     "valor": 4,
-     "jogos": 5
-    },
-    {
-     "jogador": "Jhon Arias",
-     "equipa": "Palmeiras",
-     "valor": 3,
-     "jogos": 11
-    },
-    {
-     "jogador": "José Manuel López",
-     "equipa": "Palmeiras",
-     "valor": 3,
-     "jogos": 11
-    },
-    {
-     "jogador": "Gustavo Henrique",
-     "equipa": "Corinthians",
-     "valor": 3,
-     "jogos": 8
-    },
-    {
-     "jogador": "Tiago Palacios",
-     "equipa": "Estudiantes de La Plata",
-     "valor": 3,
-     "jogos": 8
-    },
-    {
-     "jogador": "Franco Zapiola",
-     "equipa": "Platense",
-     "valor": 3,
-     "jogos": 8
-    }
-   ],
-   "assistencias": [
-    {
-     "jogador": "Rodrigo Garro",
-     "equipa": "Corinthians",
-     "valor": 5,
-     "jogos": 8
-    },
-    {
-     "jogador": "José Manuel López",
-     "equipa": "Palmeiras",
-     "valor": 4,
-     "jogos": 11
-    },
-    {
-     "jogador": "Matías Fernández",
-     "equipa": "Colo Colo",
-     "valor": 4,
-     "jogos": 6
-    },
-    {
-     "jogador": "Guido Mainero",
-     "equipa": "Platense",
-     "valor": 3,
-     "jogos": 7
-    },
-    {
-     "jogador": "Lautaro Blanco",
-     "equipa": "Boca Juniors",
-     "valor": 3,
-     "jogos": 6
-    },
-    {
-     "jogador": "Sebastián Villa",
-     "equipa": "Boca Juniors",
-     "valor": 3,
-     "jogos": 6
-    },
-    {
-     "jogador": "Alesson",
-     "equipa": "Mirassol",
-     "valor": 3,
-     "jogos": 5
-    },
-    {
-     "jogador": "Jhon Arias",
-     "equipa": "Palmeiras",
-     "valor": 2,
-     "jogos": 11
-    },
-    {
-     "jogador": "Bruno Henrique",
-     "equipa": "Flamengo",
-     "valor": 2,
-     "jogos": 10
-    },
-    {
-     "jogador": "Layan Loor",
-     "equipa": "Independiente del Valle",
-     "valor": 2,
-     "jogos": 8
-    }
-   ]
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "conmebol.sudamericana",
@@ -5773,130 +5529,8 @@
      ]
     }
    ],
-   "artilharia": [
-    {
-     "jogador": "Salomón Rodríguez",
-     "equipa": "Montevideo City Torque",
-     "valor": 7,
-     "jogos": 12
-    },
-    {
-     "jogador": "Gabriel Barbosa",
-     "equipa": "Santos",
-     "valor": 6,
-     "jogos": 9
-    },
-    {
-     "jogador": "Bernard",
-     "equipa": "Atlético-MG",
-     "valor": 5,
-     "jogos": 13
-    },
-    {
-     "jogador": "Adson",
-     "equipa": "Vasco da Gama",
-     "valor": 5,
-     "jogos": 11
-    },
-    {
-     "jogador": "Miguel Merentiel",
-     "equipa": "Boca Juniors",
-     "valor": 5,
-     "jogos": 9
-    },
-    {
-     "jogador": "Carlos Garcés",
-     "equipa": "Cienciano del Cusco",
-     "valor": 4,
-     "jogos": 11
-    },
-    {
-     "jogador": "Alejandro Hohberg",
-     "equipa": "Cienciano del Cusco",
-     "valor": 3,
-     "jogos": 11
-    },
-    {
-     "jogador": "Franco Pizzichillo",
-     "equipa": "Montevideo City Torque",
-     "valor": 3,
-     "jogos": 11
-    },
-    {
-     "jogador": "Gabriel Bontempo",
-     "equipa": "Santos",
-     "valor": 3,
-     "jogos": 11
-    },
-    {
-     "jogador": "Claudio Spinelli",
-     "equipa": "Vasco da Gama",
-     "valor": 3,
-     "jogos": 11
-    }
-   ],
-   "assistencias": [
-    {
-     "jogador": "Cristian Souza",
-     "equipa": "Cienciano del Cusco",
-     "valor": 5,
-     "jogos": 11
-    },
-    {
-     "jogador": "Tomás Cuello",
-     "equipa": "Atlético-MG",
-     "valor": 4,
-     "jogos": 9
-    },
-    {
-     "jogador": "Gabriel Barbosa",
-     "equipa": "Santos",
-     "valor": 4,
-     "jogos": 9
-    },
-    {
-     "jogador": "Sebastián Villa",
-     "equipa": "Boca Juniors",
-     "valor": 4,
-     "jogos": 9
-    },
-    {
-     "jogador": "Francisco González",
-     "equipa": "O'Higgins",
-     "valor": 4,
-     "jogos": 8
-    },
-    {
-     "jogador": "Alejo Cruz Techera",
-     "equipa": "Juventud",
-     "valor": 4,
-     "jogos": 4
-    },
-    {
-     "jogador": "Esteban Obregon",
-     "equipa": "Montevideo City Torque",
-     "valor": 3,
-     "jogos": 12
-    },
-    {
-     "jogador": "Alejandro Hohberg",
-     "equipa": "Cienciano del Cusco",
-     "valor": 3,
-     "jogos": 11
-    },
-    {
-     "jogador": "Adson",
-     "equipa": "Vasco da Gama",
-     "valor": 3,
-     "jogos": 11
-    },
-    {
-     "jogador": "José Luis Rodríguez",
-     "equipa": "Vasco da Gama",
-     "valor": 3,
-     "jogos": 10
-    }
-   ]
+   "artilharia": null,
+   "assistencias": null
   },
   {
    "slug": "fifa.intercontinental_cup",
@@ -7816,7 +7450,7 @@
      },
      {
       "pos": 3,
-      "equipa": "Miami Heat",
+      "equipa": "Atlanta Hawks",
       "v": 20,
       "d": 13
      },
@@ -7828,9 +7462,9 @@
      },
      {
       "pos": 5,
-      "equipa": "Atlanta Hawks",
+      "equipa": "Miami Heat",
       "v": 20,
-      "d": 13
+      "d": 14
      },
      {
       "pos": 6,
@@ -7842,7 +7476,7 @@
       "pos": 7,
       "equipa": "New York Knicks",
       "v": 17,
-      "d": 16
+      "d": 17
      },
      {
       "pos": 8,
@@ -7877,7 +7511,7 @@
      {
       "pos": 13,
       "equipa": "Brooklyn Nets",
-      "v": 12,
+      "v": 13,
       "d": 21
      },
      {
@@ -7906,7 +7540,7 @@
      {
       "pos": 2,
       "equipa": "Los Angeles Lakers",
-      "v": 25,
+      "v": 26,
       "d": 8
      },
      {
@@ -7942,7 +7576,7 @@
      {
       "pos": 8,
       "equipa": "Oklahoma City Thunder",
-      "v": 19,
+      "v": 20,
       "d": 14
      },
      {
@@ -7954,7 +7588,7 @@
      {
       "pos": 10,
       "equipa": "Phoenix Suns",
-      "v": 17,
+      "v": 18,
       "d": 16
      },
      {
@@ -7973,7 +7607,7 @@
       "pos": 13,
       "equipa": "New Orleans Pelicans",
       "v": 8,
-      "d": 27
+      "d": 28
      },
      {
       "pos": 14,
@@ -7985,7 +7619,7 @@
       "pos": 15,
       "equipa": "Sacramento Kings",
       "v": 4,
-      "d": 27
+      "d": 28
      }
     ]
    }
@@ -8039,38 +7673,38 @@
    {
     "casa": "Sacramento Kings",
     "fora": "Brooklyn Nets",
-    "golos_casa": 52,
-    "golos_fora": 66,
-    "estado": "in",
+    "golos_casa": 105,
+    "golos_fora": 129,
+    "estado": "post",
     "inicio_iso": "2026-12-31T23:00Z",
-    "detalhe": "Halftime"
+    "detalhe": "Final"
    },
    {
     "casa": "New Orleans Pelicans",
     "fora": "Los Angeles Lakers",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 111,
+    "golos_fora": 116,
+    "estado": "post",
     "inicio_iso": "2027-01-01T01:00Z",
-    "detalhe": "12/31 - 8:00 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Oklahoma City Thunder",
     "fora": "Miami Heat",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 114,
+    "golos_fora": 109,
+    "estado": "post",
     "inicio_iso": "2027-01-01T01:00Z",
-    "detalhe": "12/31 - 8:00 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Phoenix Suns",
     "fora": "New York Knicks",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 121,
+    "golos_fora": 102,
+    "estado": "post",
     "inicio_iso": "2027-01-01T02:00Z",
-    "detalhe": "12/31 - 9:00 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Washington Wizards",
