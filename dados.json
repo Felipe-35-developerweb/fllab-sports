@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T19:24:53+00:00",
+ "atualizado_em": "2027-01-01T23:29:56+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -9,11 +9,11 @@
     {
      "casa": "Leeds United",
      "fora": "Everton",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 3,
+     "golos_fora": 1,
+     "estado": "post",
      "inicio_iso": "2027-01-01T20:00Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     },
     {
      "casa": "Brighton & Hove Albion",
@@ -118,6 +118,18 @@
     },
     {
      "pos": 4,
+     "equipa": "Leeds United",
+     "j": 19,
+     "v": 9,
+     "e": 6,
+     "d": 4,
+     "gf": 30,
+     "ga": 15,
+     "sg": 15,
+     "pts": 33
+    },
+    {
+     "pos": 5,
      "equipa": "Liverpool",
      "j": 18,
      "v": 9,
@@ -127,18 +139,6 @@
      "ga": 19,
      "sg": 10,
      "pts": 33
-    },
-    {
-     "pos": 5,
-     "equipa": "Leeds United",
-     "j": 18,
-     "v": 8,
-     "e": 6,
-     "d": 4,
-     "gf": 27,
-     "ga": 14,
-     "sg": 13,
-     "pts": 30
     },
     {
      "pos": 6,
@@ -239,13 +239,13 @@
     {
      "pos": 14,
      "equipa": "Everton",
-     "j": 18,
+     "j": 19,
      "v": 4,
      "e": 7,
-     "d": 7,
-     "gf": 18,
-     "ga": 25,
-     "sg": -7,
+     "d": 8,
+     "gf": 19,
+     "ga": 28,
+     "sg": -9,
      "pts": 19
     },
     {
@@ -8017,11 +8017,11 @@
    {
     "casa": "Washington Wizards",
     "fora": "San Antonio Spurs",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 55,
+    "golos_fora": 79,
+    "estado": "in",
     "inicio_iso": "2027-01-01T22:00Z",
-    "detalhe": "1/1 - 5:00 PM EST"
+    "detalhe": "7:34 - 3rd"
    },
    {
     "casa": "Detroit Pistons",
