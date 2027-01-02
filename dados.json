@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T23:29:56+00:00",
+ "atualizado_em": "2027-01-02T05:55:45+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -76,6 +76,24 @@
      "golos_fora": null,
      "estado": "pre",
      "inicio_iso": "2027-01-02T17:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Chelsea",
+     "fora": "Newcastle United",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T14:00Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Manchester City",
+     "fora": "Tottenham Hotspur",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T16:30Z",
      "detalhe": "Scheduled"
     }
    ],
@@ -485,6 +503,51 @@
      "golos_fora": null,
      "estado": "pre",
      "inicio_iso": "2027-01-02T20:00Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Villarreal",
+     "fora": "Sevilla",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T13:00Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Real Madrid",
+     "fora": "Getafe",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T15:15Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Málaga",
+     "fora": "Elche",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T17:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Racing Santander",
+     "fora": "Athletic Club",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T17:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Celta Vigo",
+     "fora": "Deportivo",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T20:00Z",
      "detalhe": "Scheduled"
     }
    ],
@@ -903,6 +966,51 @@
      "golos_fora": null,
      "estado": "pre",
      "inicio_iso": "2027-01-02T19:45Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Internazionale",
+     "fora": "Sassuolo",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T11:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Como",
+     "fora": "Lecce",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T14:00Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Udinese",
+     "fora": "Atalanta",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T14:00Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Parma",
+     "fora": "Napoli",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T17:00Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Bologna",
+     "fora": "Juventus",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T19:45Z",
      "detalhe": "Scheduled"
     }
    ],
@@ -1670,6 +1778,42 @@
      "estado": "pre",
      "inicio_iso": "2027-01-02T20:00Z",
      "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Le Mans",
+     "fora": "Lyon",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T14:00Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Lille",
+     "fora": "Strasbourg",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T16:15Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Paris FC",
+     "fora": "Le Havre AC",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T16:15Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Lens",
+     "fora": "Paris Saint-Germain",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T19:45Z",
+     "detalhe": "Scheduled"
     }
    ],
    "tabela": [
@@ -2376,6 +2520,24 @@
      "estado": "pre",
      "inicio_iso": "2027-01-02T20:30Z",
      "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Moreirense",
+     "fora": "Académico de Viseu",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T15:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Vitória de Guimaraes",
+     "fora": "Rio Ave",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T20:30Z",
+     "detalhe": "Scheduled"
     }
    ],
    "tabela": [
@@ -2726,33 +2888,6 @@
    "slug": "ksa.1",
    "nome": "Liga Saudita",
    "jogos": [
-    {
-     "casa": "Al Ettifaq",
-     "fora": "Al Fayha",
-     "golos_casa": 2,
-     "golos_fora": 1,
-     "estado": "post",
-     "inicio_iso": "2026-12-31T13:10Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Al Kholood",
-     "fora": "Al Hazem",
-     "golos_casa": 1,
-     "golos_fora": 3,
-     "estado": "post",
-     "inicio_iso": "2026-12-31T15:10Z",
-     "detalhe": "FT"
-    },
-    {
-     "casa": "Al Ittihad",
-     "fora": "Al Taawoun",
-     "golos_casa": 2,
-     "golos_fora": 2,
-     "estado": "post",
-     "inicio_iso": "2026-12-31T17:00Z",
-     "detalhe": "FT"
-    },
     {
      "casa": "Abha",
      "fora": "Al Fateh",
@@ -6330,13 +6465,22 @@
    "nome": "Taça de Portugal",
    "jogos": [
     {
-     "casa": "Felgueiras 1932",
-     "fora": "Estrela",
-     "golos_casa": 2,
-     "golos_fora": 0,
-     "estado": "post",
-     "inicio_iso": "2026-12-31T11:00Z",
-     "detalhe": "FT"
+     "casa": "SC Farense",
+     "fora": "Académica de Coimbra",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T15:30Z",
+     "detalhe": "Scheduled"
+    },
+    {
+     "casa": "Gil Vicente",
+     "fora": "Braga",
+     "golos_casa": null,
+     "golos_fora": null,
+     "estado": "pre",
+     "inicio_iso": "2027-01-03T18:00Z",
+     "detalhe": "Scheduled"
     }
    ],
    "tabela": null,
@@ -6599,7 +6743,7 @@
      "jogos": 3
     },
     {
-     "jogador": "João Mário",
+     "jogador": "Joao Victor",
      "equipa": "Fiorentina",
      "valor": 1,
      "jogos": 3
@@ -7747,24 +7891,24 @@
      {
       "pos": 1,
       "equipa": "Boston Celtics",
-      "v": 25,
+      "v": 26,
       "d": 8
      },
      {
       "pos": 2,
       "equipa": "Philadelphia 76ers",
-      "v": 22,
+      "v": 23,
       "d": 12
      },
      {
       "pos": 3,
-      "equipa": "Atlanta Hawks",
-      "v": 20,
+      "equipa": "Detroit Pistons",
+      "v": 21,
       "d": 13
      },
      {
       "pos": 4,
-      "equipa": "Detroit Pistons",
+      "equipa": "Atlanta Hawks",
       "v": 20,
       "d": 13
      },
@@ -7778,7 +7922,7 @@
       "pos": 6,
       "equipa": "Orlando Magic",
       "v": 18,
-      "d": 15
+      "d": 16
      },
      {
       "pos": 7,
@@ -7794,19 +7938,19 @@
      },
      {
       "pos": 9,
-      "equipa": "Indiana Pacers",
+      "equipa": "Toronto Raptors",
       "v": 15,
       "d": 19
      },
      {
       "pos": 10,
-      "equipa": "Charlotte Hornets",
-      "v": 14,
+      "equipa": "Indiana Pacers",
+      "v": 15,
       "d": 19
      },
      {
       "pos": 11,
-      "equipa": "Toronto Raptors",
+      "equipa": "Charlotte Hornets",
       "v": 14,
       "d": 19
      },
@@ -7826,13 +7970,13 @@
       "pos": 14,
       "equipa": "Washington Wizards",
       "v": 12,
-      "d": 22
+      "d": 23
      },
      {
       "pos": 15,
       "equipa": "Milwaukee Bucks",
       "v": 5,
-      "d": 30
+      "d": 31
      }
     ]
    },
@@ -7842,7 +7986,7 @@
      {
       "pos": 1,
       "equipa": "San Antonio Spurs",
-      "v": 30,
+      "v": 31,
       "d": 6
      },
      {
@@ -7853,15 +7997,15 @@
      },
      {
       "pos": 3,
-      "equipa": "Houston Rockets",
-      "v": 22,
+      "equipa": "Dallas Mavericks",
+      "v": 21,
       "d": 11
      },
      {
       "pos": 4,
-      "equipa": "Dallas Mavericks",
-      "v": 20,
-      "d": 11
+      "equipa": "Houston Rockets",
+      "v": 22,
+      "d": 12
      },
      {
       "pos": 5,
@@ -7909,7 +8053,7 @@
       "pos": 12,
       "equipa": "Utah Jazz",
       "v": 9,
-      "d": 25
+      "d": 26
      },
      {
       "pos": 13,
@@ -7921,7 +8065,7 @@
       "pos": 14,
       "equipa": "LA Clippers",
       "v": 6,
-      "d": 27
+      "d": 28
      },
      {
       "pos": 15,
@@ -7934,139 +8078,58 @@
   ],
   "jogos": [
    {
-    "casa": "Charlotte Hornets",
-    "fora": "San Antonio Spurs",
-    "golos_casa": 93,
-    "golos_fora": 115,
-    "estado": "post",
-    "inicio_iso": "2026-12-31T18:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Atlanta Hawks",
-    "fora": "Milwaukee Bucks",
-    "golos_casa": 128,
-    "golos_fora": 111,
-    "estado": "post",
-    "inicio_iso": "2026-12-31T20:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Cleveland Cavaliers",
-    "fora": "LA Clippers",
-    "golos_casa": 135,
-    "golos_fora": 123,
-    "estado": "post",
-    "inicio_iso": "2026-12-31T20:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Indiana Pacers",
-    "fora": "Orlando Magic",
-    "golos_casa": 110,
-    "golos_fora": 135,
-    "estado": "post",
-    "inicio_iso": "2026-12-31T20:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Minnesota Timberwolves",
-    "fora": "Denver Nuggets",
-    "golos_casa": 114,
-    "golos_fora": 123,
-    "estado": "post",
-    "inicio_iso": "2026-12-31T21:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Sacramento Kings",
-    "fora": "Brooklyn Nets",
-    "golos_casa": 105,
-    "golos_fora": 129,
-    "estado": "post",
-    "inicio_iso": "2026-12-31T23:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "New Orleans Pelicans",
-    "fora": "Los Angeles Lakers",
-    "golos_casa": 111,
-    "golos_fora": 116,
-    "estado": "post",
-    "inicio_iso": "2027-01-01T01:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Oklahoma City Thunder",
-    "fora": "Miami Heat",
-    "golos_casa": 114,
-    "golos_fora": 109,
-    "estado": "post",
-    "inicio_iso": "2027-01-01T01:00Z",
-    "detalhe": "Final"
-   },
-   {
-    "casa": "Phoenix Suns",
-    "fora": "New York Knicks",
-    "golos_casa": 121,
-    "golos_fora": 102,
-    "estado": "post",
-    "inicio_iso": "2027-01-01T02:00Z",
-    "detalhe": "Final"
-   },
-   {
     "casa": "Washington Wizards",
     "fora": "San Antonio Spurs",
-    "golos_casa": 55,
-    "golos_fora": 79,
-    "estado": "in",
+    "golos_casa": 101,
+    "golos_fora": 120,
+    "estado": "post",
     "inicio_iso": "2027-01-01T22:00Z",
-    "detalhe": "7:34 - 3rd"
+    "detalhe": "Final"
    },
    {
     "casa": "Detroit Pistons",
     "fora": "Orlando Magic",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 119,
+    "golos_fora": 104,
+    "estado": "post",
     "inicio_iso": "2027-01-02T00:30Z",
-    "detalhe": "1/1 - 7:30 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Toronto Raptors",
     "fora": "LA Clippers",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 130,
+    "golos_fora": 95,
+    "estado": "post",
     "inicio_iso": "2027-01-02T00:30Z",
-    "detalhe": "1/1 - 7:30 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Milwaukee Bucks",
     "fora": "Philadelphia 76ers",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 101,
+    "golos_fora": 113,
+    "estado": "post",
     "inicio_iso": "2027-01-02T01:00Z",
-    "detalhe": "1/1 - 8:00 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Houston Rockets",
     "fora": "Dallas Mavericks",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 104,
+    "golos_fora": 114,
+    "estado": "post",
     "inicio_iso": "2027-01-02T01:30Z",
-    "detalhe": "1/1 - 8:30 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Utah Jazz",
     "fora": "Boston Celtics",
-    "golos_casa": null,
-    "golos_fora": null,
-    "estado": "pre",
+    "golos_casa": 107,
+    "golos_fora": 121,
+    "estado": "post",
     "inicio_iso": "2027-01-02T02:30Z",
-    "detalhe": "1/1 - 9:30 PM EST"
+    "detalhe": "Final"
    },
    {
     "casa": "Charlotte Hornets",
@@ -8157,6 +8220,78 @@
     "estado": "pre",
     "inicio_iso": "2027-01-03T03:00Z",
     "detalhe": "1/2 - 10:00 PM EST"
+   },
+   {
+    "casa": "Denver Nuggets",
+    "fora": "Detroit Pistons",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-03T22:00Z",
+    "detalhe": "1/3 - 5:00 PM EST"
+   },
+   {
+    "casa": "Milwaukee Bucks",
+    "fora": "Charlotte Hornets",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-03T22:30Z",
+    "detalhe": "1/3 - 5:30 PM EST"
+   },
+   {
+    "casa": "Orlando Magic",
+    "fora": "Memphis Grizzlies",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-03T23:00Z",
+    "detalhe": "1/3 - 6:00 PM EST"
+   },
+   {
+    "casa": "Toronto Raptors",
+    "fora": "Los Angeles Lakers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-04T00:00Z",
+    "detalhe": "1/3 - 7:00 PM EST"
+   },
+   {
+    "casa": "Washington Wizards",
+    "fora": "LA Clippers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-04T00:00Z",
+    "detalhe": "1/3 - 7:00 PM EST"
+   },
+   {
+    "casa": "Houston Rockets",
+    "fora": "Cleveland Cavaliers",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-04T00:00Z",
+    "detalhe": "1/3 - 7:00 PM EST"
+   },
+   {
+    "casa": "Minnesota Timberwolves",
+    "fora": "San Antonio Spurs",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-04T00:00Z",
+    "detalhe": "1/3 - 7:00 PM EST"
+   },
+   {
+    "casa": "Oklahoma City Thunder",
+    "fora": "Sacramento Kings",
+    "golos_casa": null,
+    "golos_fora": null,
+    "estado": "pre",
+    "inicio_iso": "2027-01-04T01:00Z",
+    "detalhe": "1/3 - 8:00 PM EST"
    }
   ]
  },
