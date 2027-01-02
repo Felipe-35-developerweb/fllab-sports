@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T05:55:45+00:00",
+ "atualizado_em": "2027-01-02T13:30:17+00:00",
  "fonte": "ESPN (endpoints públicos)",
  "competicoes": [
   {
@@ -18,11 +18,11 @@
     {
      "casa": "Brighton & Hove Albion",
      "fora": "Manchester United",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 1,
+     "golos_fora": 0,
+     "estado": "in",
      "inicio_iso": "2027-01-02T12:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "HT"
     },
     {
      "casa": "Arsenal",
@@ -348,14 +348,14 @@
      "jogos": 18
     },
     {
-     "jogador": "Harvey Barnes",
-     "equipa": "Newcastle United",
-     "valor": 10,
-     "jogos": 18
-    },
-    {
      "jogador": "Dominic Calvert-Lewin",
      "equipa": "Leeds United",
+     "valor": 11,
+     "jogos": 19
+    },
+    {
+     "jogador": "Harvey Barnes",
+     "equipa": "Newcastle United",
      "valor": 10,
      "jogos": 18
     },
@@ -384,14 +384,14 @@
      "jogos": 16
     },
     {
-     "jogador": "Morgan Rogers",
-     "equipa": "Chelsea",
-     "valor": 7,
-     "jogos": 18
-    },
-    {
      "jogador": "Thierno Barry",
      "equipa": "Everton",
+     "valor": 7,
+     "jogos": 19
+    },
+    {
+     "jogador": "Morgan Rogers",
+     "equipa": "Chelsea",
      "valor": 7,
      "jogos": 18
     },
@@ -472,11 +472,11 @@
     {
      "casa": "Rayo Vallecano",
      "fora": "Atlético Madrid",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 1,
+     "estado": "in",
      "inicio_iso": "2027-01-02T13:00Z",
-     "detalhe": "Scheduled"
+     "detalhe": "30'"
     },
     {
      "casa": "Levante",
@@ -926,11 +926,11 @@
     {
      "casa": "Cagliari",
      "fora": "Genoa",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 2,
+     "golos_fora": 1,
+     "estado": "post",
      "inicio_iso": "2027-01-02T11:30Z",
-     "detalhe": "Scheduled"
+     "detalhe": "FT"
     },
     {
      "casa": "Fiorentina",
@@ -1137,6 +1137,18 @@
     },
     {
      "pos": 11,
+     "equipa": "Cagliari",
+     "j": 17,
+     "v": 6,
+     "e": 2,
+     "d": 9,
+     "gf": 13,
+     "ga": 23,
+     "sg": -10,
+     "pts": 20
+    },
+    {
+     "pos": 12,
      "equipa": "Torino",
      "j": 16,
      "v": 5,
@@ -1148,7 +1160,7 @@
      "pts": 19
     },
     {
-     "pos": 12,
+     "pos": 13,
      "equipa": "Monza",
      "j": 16,
      "v": 6,
@@ -1160,27 +1172,15 @@
      "pts": 19
     },
     {
-     "pos": 13,
-     "equipa": "Cagliari",
-     "j": 16,
-     "v": 5,
-     "e": 2,
-     "d": 9,
-     "gf": 11,
-     "ga": 22,
-     "sg": -11,
-     "pts": 17
-    },
-    {
      "pos": 14,
      "equipa": "Genoa",
-     "j": 16,
+     "j": 17,
      "v": 5,
      "e": 2,
-     "d": 9,
-     "gf": 15,
-     "ga": 27,
-     "sg": -12,
+     "d": 10,
+     "gf": 16,
+     "ga": 29,
+     "sg": -13,
      "pts": 17
     },
     {
@@ -3179,13 +3179,13 @@
      "jogador": "Cristiano Ronaldo",
      "equipa": "Al Nassr",
      "valor": 12,
-     "jogos": 15
+     "jogos": 16
     },
     {
      "jogador": "Ollie Watkins",
      "equipa": "Al Hilal",
      "valor": 11,
-     "jogos": 13
+     "jogos": 14
     },
     {
      "jogador": "Julien Domingues",
@@ -3221,7 +3221,7 @@
      "jogador": "Gabriel Martinelli",
      "equipa": "Al Hilal",
      "valor": 9,
-     "jogos": 11
+     "jogos": 12
     }
    ],
    "assistencias": [
@@ -3229,6 +3229,12 @@
      "jogador": "João Félix",
      "equipa": "Al Nassr",
      "valor": 8,
+     "jogos": 16
+    },
+    {
+     "jogador": "Crysencio Summerville",
+     "equipa": "Al Hilal",
+     "valor": 6,
      "jogos": 15
     },
     {
@@ -3241,17 +3247,23 @@
      "jogador": "Mourad Batna",
      "equipa": "Al Fateh",
      "valor": 5,
-     "jogos": 15
-    },
-    {
-     "jogador": "Julián Quiñones",
-     "equipa": "Al Qadsiah",
-     "valor": 5,
-     "jogos": 15
+     "jogos": 16
     },
     {
      "jogador": "Eduard Spertsyan",
      "equipa": "Al Ahli",
+     "valor": 5,
+     "jogos": 16
+    },
+    {
+     "jogador": "Sultan Mandash",
+     "equipa": "Al Hilal",
+     "valor": 5,
+     "jogos": 16
+    },
+    {
+     "jogador": "Julián Quiñones",
+     "equipa": "Al Qadsiah",
      "valor": 5,
      "jogos": 15
     },
@@ -3262,22 +3274,10 @@
      "jogos": 15
     },
     {
-     "jogador": "Sultan Mandash",
-     "equipa": "Al Hilal",
-     "valor": 5,
-     "jogos": 15
-    },
-    {
-     "jogador": "Crysencio Summerville",
-     "equipa": "Al Hilal",
-     "valor": 5,
-     "jogos": 14
-    },
-    {
      "jogador": "Ollie Watkins",
      "equipa": "Al Hilal",
      "valor": 5,
-     "jogos": 13
+     "jogos": 14
     },
     {
      "jogador": "Iker Kortajarena",
@@ -7869,11 +7869,11 @@
     {
      "casa": "Saudi Arabia",
      "fora": "Jordan",
-     "golos_casa": null,
-     "golos_fora": null,
-     "estado": "pre",
+     "golos_casa": 0,
+     "golos_fora": 0,
+     "estado": "post",
      "inicio_iso": "2027-01-02T15:00Z",
-     "detalhe": "Scheduled"
+     "detalhe": "Canceled"
     }
    ],
    "tabela": null,
